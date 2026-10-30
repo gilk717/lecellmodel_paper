@@ -1,0 +1,3009 @@
+ENSG_ID,Symbol,Full_Name
+ENSG00000188389,PDCD1,programmed cell death 1
+ENSG00000185591,HELIOS,IKAROS family zinc finger 2
+ENSG00000181847,TIGIT,T cell immunoreceptor with Ig and ITIM domains
+ENSG00000175899,A2M,alpha-2-macroglobulin
+ENSG00000240602,AADACP1,arylacetamide deacetylase pseudogene 1
+ENSG00000165029,ABCA1,ATP binding cassette subfamily A member 1
+ENSG00000154258,ABCA9,ATP binding cassette subfamily A member 9
+ENSG00000150967,ABCB9,ATP binding cassette subfamily B member 9
+ENSG00000103222,ABCC1,ATP binding cassette subfamily C member 1 (ABCC1 blood group)
+ENSG00000172350,ABCG4,ATP binding cassette subfamily G member 4
+ENSG00000264031,ABHD15-AS1,ABHD15 antisense RNA 1
+ENSG00000097007,ABL1,"ABL proto-oncogene 1, non-receptor tyrosine kinase"
+ENSG00000166016,ABTB2,ankyrin repeat and BTB domain containing 2
+ENSG00000213088,ACKR1,atypical chemokine receptor 1 (Duffy blood group)
+ENSG00000153093,ACOXL,acyl-CoA oxidase like
+ENSG00000102575,ACP5,"acid phosphatase 5, tartrate resistant"
+ENSG00000151726,ACSL1,acyl-CoA synthetase long chain family member 1
+ENSG00000005187,ACSM3,acyl-CoA synthetase medium chain family member 3
+ENSG00000107796,ACTA2,"actin alpha 2, smooth muscle"
+ENSG00000075624,ACTB,actin beta
+ENSG00000184009,ACTG1,actin gamma 1
+ENSG00000163017,ACTG2,"actin gamma 2, smooth muscle"
+ENSG00000121989,ACVR2A,activin A receptor type 2A
+ENSG00000132744,ACY3,aminoacylase 3
+ENSG00000164113,ADAD1,adenosine deaminase domain containing 1
+ENSG00000148848,ADAM12,ADAM metallopeptidase domain 12
+ENSG00000135074,ADAM19,ADAM metallopeptidase domain 19
+ENSG00000114948,ADAM23,ADAM metallopeptidase domain 23
+ENSG00000042980,ADAM28,ADAM metallopeptidase domain 28
+ENSG00000168594,ADAM29,ADAM metallopeptidase domain 29
+ENSG00000253535,ADAM7-AS1,"ADAM7, ADAMDEC1 and ADAM28 antisense RNA 1"
+ENSG00000154734,ADAMTS1,ADAM metallopeptidase with thrombospondin type 1 motif 1
+ENSG00000140470,ADAMTS17,ADAM metallopeptidase with thrombospondin type 1 motif 17
+ENSG00000163638,ADAMTS9,ADAM metallopeptidase with thrombospondin type 1 motif 9
+ENSG00000203804,ADAMTSL4-AS1,ADAMTSL4 antisense RNA 1
+ENSG00000185736,ADARB2,adenosine deaminase RNA specific B2 (inactive)
+ENSG00000162104,ADCY9,adenylate cyclase 9
+ENSG00000141433,ADCYAP1,adenylate cyclase activating polypeptide 1
+ENSG00000135298,ADGRB3,adhesion G protein-coupled receptor B3
+ENSG00000248692,ADGRL3-AS1,ADGRL3 antisense RNA 1
+ENSG00000148671,ADIRF,adipogenesis regulatory factor
+ENSG00000148926,ADM,adrenomedullin
+ENSG00000188778,ADRB3,adrenoceptor beta 3
+ENSG00000111863,ADTRP,androgen dependent TFPI regulating protein
+ENSG00000172493,AFF1,ALF transcription elongation factor 1
+ENSG00000155966,AFF2,ALF transcription elongation factor 2
+ENSG00000144218,AFF3,ALF transcription elongation factor 3
+ENSG00000157985,AGAP1,"ArfGAP with GTPase domain, ankyrin repeat and PH domain 1"
+ENSG00000186094,AGBL4,AGBL carboxypeptidase 4
+ENSG00000204305,AGER,advanced glycosylation end-product specific receptor
+ENSG00000106541,AGR2,"anterior gradient 2, protein disulphide isomerase family member"
+ENSG00000101444,AHCY,adenosylhomocysteinase
+ENSG00000158467,AHCYL2,adenosylhomocysteinase like 2
+ENSG00000169877,AHSP,alpha hemoglobin stabilizing protein
+ENSG00000111732,AICDA,activation induced cytidine deaminase
+ENSG00000204472,AIF1,allograft inflammatory factor 1
+ENSG00000160224,AIRE,autoimmune regulator
+ENSG00000231824,AKAIN1,A-kinase anchor inhibitor 1
+ENSG00000131016,AKAP12,A-kinase anchoring protein 12
+ENSG00000151320,AKAP6,A-kinase anchoring protein 6
+ENSG00000122787,AKR1D1,aldo-keto reductase family 1 member D1
+ENSG00000117020,AKT3,AKT serine/threonine kinase 3
+ENSG00000158578,ALAS2,5'-aminolevulinate synthase 2
+ENSG00000170017,ALCAM,activated leukocyte cell adhesion molecule
+ENSG00000136010,ALDH1L2,aldehyde dehydrogenase 1 family member L2
+ENSG00000111275,ALDH2,aldehyde dehydrogenase 2 family member
+ENSG00000012779,ALOX5,arachidonate 5-lipoxygenase
+ENSG00000162551,ALPL,"alkaline phosphatase, biomineralization associated"
+ENSG00000183684,ALYREF,Aly/REF export factor
+ENSG00000110497,AMBRA1,autophagy and beclin 1 regulator 1
+ENSG00000165566,AMER2,APC membrane recruitment protein 2
+ENSG00000116748,AMPD1,adenosine monophosphate deaminase 1
+ENSG00000275597,ANAPC1P5,ANAPC1 pseudogene 5
+ENSG00000116194,ANGPTL1,angiopoietin like 1
+ENSG00000145362,ANK2,ankyrin 2
+ENSG00000151150,ANK3,ankyrin 3
+ENSG00000148677,ANKRD1,ankyrin repeat domain 1
+ENSG00000206560,ANKRD28,ankyrin repeat domain 28
+ENSG00000164236,ANKRD33B,ankyrin repeat domain 33B
+ENSG00000189127,ANKRD34B,ankyrin repeat domain 34B
+ENSG00000230006,ANKRD36BP2,ankyrin repeat domain 36B pseudogene 2
+ENSG00000186352,ANKRD37,ankyrin repeat domain 37
+ENSG00000164512,ANKRD55,ankyrin repeat domain 55
+ENSG00000124227,ANKRD60,ankyrin repeat domain 60
+ENSG00000206199,ANKUB1,ankyrin repeat and ubiquitin domain containing 1
+ENSG00000011426,ANLN,"anillin, actin binding protein"
+ENSG00000136938,ANP32B,acidic nuclear phosphoprotein 32 family member B
+ENSG00000136250,AOAH,acyloxyacyl hydrolase
+ENSG00000034053,APBA2,amyloid beta precursor protein binding family A member 2
+ENSG00000128383,APOBEC3A,apolipoprotein B mRNA editing enzyme catalytic subunit 3A
+ENSG00000179750,APOBEC3B,apolipoprotein B mRNA editing enzyme catalytic subunit 3B
+ENSG00000130208,APOC1,apolipoprotein C1
+ENSG00000234906,APOC2,apolipoprotein C2
+ENSG00000189058,APOD,apolipoprotein D
+ENSG00000130203,APOE,apolipoprotein E
+ENSG00000184831,APOO,apolipoprotein O
+ENSG00000165272,AQP3,aquaporin 3 (Gill blood group)
+ENSG00000186466,AQP7P1,aquaporin 7 pseudogene 1
+ENSG00000198576,ARC,activity regulated cytoskeleton associated protein
+ENSG00000109321,AREG,amphiregulin
+ENSG00000118520,ARG1,arginase 1
+ENSG00000081181,ARG2,arginase 2
+ENSG00000071205,ARHGAP10,Rho GTPase activating protein 10
+ENSG00000075884,ARHGAP15,Rho GTPase activating protein 15
+ENSG00000138639,ARHGAP24,Rho GTPase activating protein 24
+ENSG00000145819,ARHGAP26,Rho GTPase activating protein 26
+ENSG00000165895,ARHGAP42,Rho GTPase activating protein 42
+ENSG00000047648,ARHGAP6,Rho GTPase activating protein 6
+ENSG00000104880,ARHGEF18,Rho/Rac guanine nucleotide exchange factor 18
+ENSG00000224276,ARHGEF2-AS1,ARHGEF2 antisense RNA 1
+ENSG00000166233,ARIH1,ariadne RBR E3 ubiquitin protein ligase 1
+ENSG00000185305,ARL15,ARF like GTPase 15
+ENSG00000170540,ARL6IP1,ARL6 interacting reticulophagy regulator 1
+ENSG00000135931,ARMC9,armadillo repeat containing 9
+ENSG00000198520,ARMH1,armadillo like helical domain containing 1
+ENSG00000139971,ARMH4,armadillo like helical domain containing 4
+ENSG00000172995,ARPP21,cAMP regulated phosphoprotein 21
+ENSG00000153317,ASAP1,"ArfGAP with SH3 domain, ankyrin repeat and PH domain 1"
+ENSG00000196372,ASB13,ankyrin repeat and SOCS box containing 13
+ENSG00000139352,ASCL1,achaete-scute family bHLH transcription factor 1
+ENSG00000066279,ASPM,assembly factor for spindle microtubules
+ENSG00000106819,ASPN,asporin
+ENSG00000188886,ASTL,astacin like metalloendopeptidase
+ENSG00000156802,ATAD2,ATPase family AAA domain containing 2
+ENSG00000162772,ATF3,activating transcription factor 3
+ENSG00000169136,ATF5,activating transcription factor 5
+ENSG00000118217,ATF6,activating transcription factor 6
+ENSG00000206190,ATP10A,ATPase phospholipid transporting 10A (putative)
+ENSG00000225473,ATP13A4-AS1,ATP13A4 antisense RNA 1
+ENSG00000069849,ATP1B3,ATPase Na+/K+ transporting subunit beta 3
+ENSG00000154518,ATP5MC3,ATP synthase membrane subunit c locus 3
+ENSG00000104043,ATP8B4,ATPase phospholipid transporting 8B4 (putative)
+ENSG00000107518,ATRNL1,attractin like 1
+ENSG00000124788,ATXN1,ataxin 1
+ENSG00000087586,AURKA,aurora kinase A
+ENSG00000178999,AURKB,aurora kinase B
+ENSG00000158321,AUTS2,activator of transcription and developmental regulator AUTS2
+ENSG00000101200,AVP,arginine vasopressin
+ENSG00000198049,AVPR1B,arginine vasopressin receptor 1B
+ENSG00000167601,AXL,AXL receptor tyrosine kinase
+ENSG00000160862,AZGP1,"alpha-2-glycoprotein 1, zinc-binding"
+ENSG00000156966,B3GNT7,"UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase 7"
+ENSG00000158470,B4GALT5,"beta-1,4-galactosyltransferase 5"
+ENSG00000151929,BAG3,BAG cochaperone 3
+ENSG00000006453,BAIAP2L1,BAR/IMD domain containing adaptor protein 2 like 1
+ENSG00000274840,BALR6,B-cell acute lymphoblastic leukemia associated long RNA 6
+ENSG00000153064,BANK1,B cell scaffold protein with ankyrin repeats 1
+ENSG00000043039,BARX2,BARX homeobox 2
+ENSG00000176788,BASP1,brain abundant membrane attached signal protein 1
+ENSG00000123685,BATF3,basic leucine zipper ATF-like transcription factor 3
+ENSG00000137936,BCAR3,"BCAR3 adaptor protein, NSP family member"
+ENSG00000141376,BCAS3,BCAS3 microtubule associated cell migration factor
+ENSG00000124243,BCAS4,breast carcinoma amplified sequence 4
+ENSG00000060982,BCAT1,branched chain amino acid transaminase 1
+ENSG00000223653,BCL10-AS1,BCL10 antisense RNA 1
+ENSG00000119866,BCL11A,BCL11 transcription factor A
+ENSG00000171791,BCL2,BCL2 apoptosis regulator
+ENSG00000140379,BCL2A1,BCL2 related protein A1
+ENSG00000153094,BCL2L11,BCL2 like 11
+ENSG00000121380,BCL2L14,BCL2 like 14
+ENSG00000236824,BCYRN1,brain cytoplasmic RNA 1
+ENSG00000133169,BEX1,brain expressed X-linked 1
+ENSG00000170819,BFSP2,beaded filament structural protein 2
+ENSG00000242252,BGLAP,bone gamma-carboxyglutamate protein
+ENSG00000182492,BGN,biglycan
+ENSG00000123095,BHLHE41,basic helix-loop-helix family member e41
+ENSG00000135127,BICDL1,BICD family like cargo adaptor 1
+ENSG00000100290,BIK,BCL2 interacting killer
+ENSG00000089685,BIRC5,baculoviral IAP repeat containing 5
+ENSG00000136573,BLK,"BLK proto-oncogene, Src family tyrosine kinase"
+ENSG00000095585,BLNK,B cell linker
+ENSG00000138756,BMP2K,BMP2 inducible kinase
+ENSG00000153162,BMP6,bone morphogenetic protein 6
+ENSG00000204217,BMPR2,bone morphogenetic protein receptor type 2
+ENSG00000276500,BMS1P14,BMS1 pseudogene 14
+ENSG00000173068,BNC2,basonuclin zinc finger protein 2
+ENSG00000169627,BOLA2B,bolA family member 2B
+ENSG00000165714,BORCS5,BLOC-1 related complex subunit 5
+ENSG00000198183,BPIFA1,BPI fold containing family A member 1
+ENSG00000125999,BPIFB1,BPI fold containing family B member 1
+ENSG00000012048,BRCA1,BRCA1 DNA repair associated
+ENSG00000184992,BRI3BP,BRI3 binding protein
+ENSG00000257675,BTBD10P1,BTB domain containing 10 pseudogene 1
+ENSG00000151136,ABTB3,ankyrin repeat and BTB domain containing 3
+ENSG00000183826,BTBD9,BTB domain containing 9
+ENSG00000256720,BTG1P1,BTG anti-proliferation factor 1 pseudogene 1
+ENSG00000169679,BUB1,BUB1 mitotic checkpoint serine/threonine kinase
+ENSG00000156970,BUB1B,BUB1 mitotic checkpoint serine/threonine kinase B
+ENSG00000112182,BACH2,BACH transcriptional regulator 2
+ENSG00000187479,C11orf96,chromosome 11 open reading frame 96
+ENSG00000166920,COXFA4L3,cytochrome c oxidase associated subunit FA4L3
+ENSG00000154102,CLMB,calcimembrin
+ENSG00000167747,C19orf48P,"chromosome 19 open reading frame 48, pseudogene"
+ENSG00000257818,C1GALT1P1,C1GALT1 pseudogene 1
+ENSG00000173372,C1QA,complement C1q A chain
+ENSG00000173369,C1QB,complement C1q B chain
+ENSG00000159189,C1QC,complement C1q C chain
+ENSG00000273294,C1QTNF3-AMACR,C1QTNF3-AMACR readthrough (NMD candidate)
+ENSG00000172247,C1QTNF4,C1q and TNF related 4
+ENSG00000249252,C1QTNF7-AS1,C1QTNF7 antisense RNA 1
+ENSG00000224462,C4BPAP1,C4BPA pseudogene 1
+ENSG00000197405,C5AR1,complement C5a receptor 1
+ENSG00000133742,CA1,carbonic anhydrase 1
+ENSG00000154975,CA10,carbonic anhydrase 10 (inactive)
+ENSG00000104267,CA2,carbonic anhydrase 2
+ENSG00000167434,CA4,carbonic anhydrase 4
+ENSG00000178538,CA8,carbonic anhydrase 8 (inactive)
+ENSG00000134508,CABLES1,Cdk5 and Abl enzyme substrate 1
+ENSG00000153956,CACNA2D1,calcium voltage-gated channel auxiliary subunit alpha2delta 1
+ENSG00000165995,CACNB2,calcium voltage-gated channel auxiliary subunit beta 2
+ENSG00000182985,CADM1,cell adhesion molecule 1
+ENSG00000256315,CADM1-AS1,CADM1 antisense RNA 1
+ENSG00000175161,CADM2,cell adhesion molecule 2
+ENSG00000081803,CADPS2,calcium dependent secretion activator 2
+ENSG00000104327,CALB1,calbindin 1
+ENSG00000110680,CALCA,calcitonin related polypeptide alpha
+ENSG00000064989,CALCRL,calcitonin receptor like receptor
+ENSG00000224063,CALCRL-AS1,CALCRL and TFPI antisense RNA 1
+ENSG00000122786,CALD1,caldesmon 1
+ENSG00000179218,CALR,calreticulin
+ENSG00000227742,CALR4P,"calreticulin 4, pseudogene"
+ENSG00000134072,CAMK1,calcium/calmodulin dependent protein kinase I
+ENSG00000183049,CAMK1D,calcium/calmodulin dependent protein kinase ID
+ENSG00000145349,CAMK2D,calcium/calmodulin dependent protein kinase II delta
+ENSG00000152495,CAMK4,calcium/calmodulin dependent protein kinase IV
+ENSG00000143919,CAMKMT,calmodulin-lysine N-methyltransferase
+ENSG00000164076,CAMKV,CaM kinase like vesicle associated
+ENSG00000164047,CAMP,cathelicidin antimicrobial peptide
+ENSG00000198286,CARD11,caspase recruitment domain family member 11
+ENSG00000227835,CARM1P1,coactivator associated arginine methyltransferase 1 pseudogene 1
+ENSG00000079691,CARMIL1,capping protein regulator and myosin 1 linker 1
+ENSG00000272168,LOC105374971,uncharacterized LOC105374971
+ENSG00000254166,PCAT2,prostate cancer associated transcript 2
+ENSG00000147044,CASK,calcium/calmodulin dependent serine protein kinase
+ENSG00000105974,CAV1,caveolin 1
+ENSG00000225611,CCDC13-AS2,CCDC13 antisense RNA 2
+ENSG00000163006,CCDC138,coiled-coil domain containing 138
+ENSG00000170160,CCDC144A,coiled-coil domain containing 144A
+ENSG00000154874,CCDC144BP,"coiled-coil domain containing 144B, pseudogene"
+ENSG00000154898,CCDC144CP,"coiled-coil domain containing 144C, pseudogene"
+ENSG00000175820,LRTM3,leucine rich repeat transmembrane protein 3
+ENSG00000175699,CCDC197,coiled-coil domain containing 197
+ENSG00000236383,CCDC200,coiled-coil domain containing 200
+ENSG00000229140,CCDC26,CCDC26 long non-coding RNA
+ENSG00000186409,CCDC30,coiled-coil domain containing 30
+ENSG00000152492,CCDC50,coiled-coil domain containing 50
+ENSG00000239828,CCDC54-AS1,CCDC54 antisense RNA 1
+ENSG00000115355,CCDC88A,coiled-coil and HOOK domain protein 88A
+ENSG00000108702,CCL1,C-C motif chemokine ligand 1
+ENSG00000181374,CCL13,C-C motif chemokine ligand 13
+ENSG00000276409,CCL14,C-C motif chemokine ligand 14
+ENSG00000102970,CCL17,C-C motif chemokine ligand 17
+ENSG00000108691,CCL2,C-C motif chemokine ligand 2
+ENSG00000115009,CCL20,C-C motif chemokine ligand 20
+ENSG00000102962,CCL22,C-C motif chemokine ligand 22
+ENSG00000277632,CCL3,C-C motif chemokine ligand 3
+ENSG00000277089,CCL3-AS1,CCL3 antisense RNA 1
+ENSG00000275302,CCL4,C-C motif chemokine ligand 4
+ENSG00000276070,CCL4L2,C-C motif chemokine ligand 4 like 2
+ENSG00000108688,CCL7,C-C motif chemokine ligand 7
+ENSG00000108700,CCL8,C-C motif chemokine ligand 8
+ENSG00000142871,CCN1,cellular communication network factor 1
+ENSG00000118523,CCN2,cellular communication network factor 2
+ENSG00000064205,CCN5,cellular communication network factor 5
+ENSG00000145386,CCNA2,cyclin A2
+ENSG00000134057,CCNB1,cyclin B1
+ENSG00000157456,CCNB2,cyclin B2
+ENSG00000118971,CCND2,cyclin D2
+ENSG00000205089,CCNI2,cyclin I family member 2
+ENSG00000184451,CCR10,C-C motif chemokine receptor 10
+ENSG00000112486,CCR6,C-C motif chemokine receptor 6
+ENSG00000126353,CCR7,C-C motif chemokine receptor 7
+ENSG00000179934,CCR8,C-C motif chemokine receptor 8
+ENSG00000173585,CCR9,C-C motif chemokine receptor 9
+ENSG00000184305,CCSER1,coiled-coil serine rich protein 1
+ENSG00000156535,CD109,CD109 molecule
+ENSG00000170458,CD14,CD14 molecule
+ENSG00000117281,CD160,CD160 molecule
+ENSG00000177575,CD163,CD163 molecule
+ENSG00000204936,CD177,CD177 molecule
+ENSG00000177455,CD19,CD19 molecule
+ENSG00000158477,CD1A,CD1a molecule
+ENSG00000158481,CD1C,CD1c molecule
+ENSG00000158488,CD1E,CD1e molecule
+ENSG00000091972,CD200,CD200 molecule
+ENSG00000116031,CD207,CD207 molecule
+ENSG00000012124,CD22,CD22 molecule
+ENSG00000272398,CD24,CD24 molecule
+ENSG00000139193,CD27,CD27 molecule
+ENSG00000135218,CD36,CD36 molecule (CD36 blood group)
+ENSG00000004468,CD38,CD38 molecule
+ENSG00000101017,CD40,CD40 molecule
+ENSG00000102245,CD40LG,CD40 ligand
+ENSG00000085063,CD59,CD59 molecule (CD59 blood group)
+ENSG00000073754,CD5L,CD5 molecule like
+ENSG00000129226,CD68,CD68 molecule
+ENSG00000125726,CD70,CD70 molecule
+ENSG00000137101,CD72,CD72 molecule
+ENSG00000019582,CD74,CD74 molecule
+ENSG00000105369,CD79A,CD79a molecule
+ENSG00000007312,CD79B,CD79b molecule
+ENSG00000110651,CD81,CD81 molecule
+ENSG00000112149,CD83,CD83 molecule
+ENSG00000114013,CD86,CD86 molecule
+ENSG00000153563,CD8A,CD8 subunit alpha
+ENSG00000172116,CD8B,CD8 subunit beta
+ENSG00000254126,CD8B2,CD8B family member 2
+ENSG00000010278,CD9,CD9 molecule
+ENSG00000079335,CDC14A,cell division cycle 14A
+ENSG00000117399,CDC20,cell division cycle 20
+ENSG00000093009,CDC45,cell division cycle 45
+ENSG00000094804,CDC6,cell division cycle 6
+ENSG00000184661,CDCA2,cell division cycle associated 2
+ENSG00000111665,CDCA3,cell division cycle associated 3
+ENSG00000146670,CDCA5,cell division cycle associated 5
+ENSG00000144354,CDCA7,cell division cycle associated 7
+ENSG00000134690,CDCA8,cell division cycle associated 8
+ENSG00000039068,CDH1,cadherin 1
+ENSG00000079112,CDH17,cadherin 17
+ENSG00000101542,CDH20,cadherin 20
+ENSG00000107736,CDH23,cadherin related 23
+ENSG00000179242,CDH4,cadherin 4
+ENSG00000170312,CDK1,cyclin dependent kinase 1
+ENSG00000058091,CDK14,cyclin dependent kinase 14
+ENSG00000237819,CDK6-AS1,CDK6 antisense RNA 1
+ENSG00000145996,CDKAL1,CDKAL1 threonylcarbamoyladenosine tRNA methylthiotransferase
+ENSG00000124762,CDKN1A,cyclin dependent kinase inhibitor 1A
+ENSG00000129757,CDKN1C,cyclin dependent kinase inhibitor 1C
+ENSG00000100526,CDKN3,cyclin dependent kinase inhibitor 3
+ENSG00000129596,CDO1,cysteine dioxygenase type 1
+ENSG00000167513,CDT1,chromatin licensing and DNA replication factor 1
+ENSG00000165556,CDX2,caudal type homeobox 2
+ENSG00000086548,CEACAM6,CEA cell adhesion molecule 6
+ENSG00000221869,CEBPD,CCAAT enhancer binding protein delta
+ENSG00000170835,CEL,carboxyl ester lipase
+ENSG00000237986,CELF2-AS2,CELF2 antisense RNA 2
+ENSG00000159409,CELF3,CUGBP Elav-like family member 3
+ENSG00000135048,CEMIP2,cell migration inducing hyaluronidase 2
+ENSG00000115163,CENPA,centromere protein A
+ENSG00000138778,CENPE,centromere protein E
+ENSG00000117724,CENPF,centromere protein F
+ENSG00000100162,CENPM,centromere protein M
+ENSG00000188312,CENPP,centromere protein P
+ENSG00000151725,CENPU,centromere protein U
+ENSG00000203760,CENPW,centromere protein W
+ENSG00000100629,CEP128,centrosomal protein 128
+ENSG00000138180,CEP55,centrosomal protein 55
+ENSG00000249650,CEP72-DT,CEP72 divergent transcript
+ENSG00000154227,CERS3,ceramide synthase 3
+ENSG00000172292,CERS6,ceramide synthase 6
+ENSG00000197826,CFAP299,cilia and flagella associated protein 299
+ENSG00000188596,CFAP54,cilia and flagella associated protein 54
+ENSG00000197766,CFD,complement factor D
+ENSG00000135346,CGA,"glycoprotein hormones, alpha polypeptide"
+ENSG00000138135,CH25H,cholesterol 25-hydroxylase
+ENSG00000128965,CHAC1,ChaC glutathione specific gamma-glutamylcyclotransferase 1
+ENSG00000136457,CHAD,chondroadherin
+ENSG00000106554,CHCHD3,coiled-coil-helix-coiled-coil-helix domain containing 3
+ENSG00000225222,CHCHD4P5,coiled-coil-helix-coiled-coil-helix domain containing 4 pseudogene 5
+ENSG00000100604,CHGA,chromogranin A
+ENSG00000089199,CHGB,chromogranin B
+ENSG00000236040,CHIAP1,"chitinase, acidic pseudogene 1"
+ENSG00000133063,CHIT1,chitinase 1
+ENSG00000110721,CHKA,choline kinase alpha
+ENSG00000128656,CHN1,chimerin 1
+ENSG00000106069,CHN2,chimerin 2
+ENSG00000154645,CHODL,chondrolectin
+ENSG00000123989,CHPF,chondroitin polymerizing factor
+ENSG00000171310,CHST11,carbohydrate sulfotransferase 11
+ENSG00000198108,CHSY3,chondroitin sulfate synthase 3
+ENSG00000179583,CIITA,class II major histocompatibility complex transactivator
+ENSG00000114737,CISH,cytokine inducible SH2 containing protein
+ENSG00000164442,CITED2,Cbp/p300 interacting transactivator with Glu/Asp rich carboxy-terminal domain 2
+ENSG00000169607,CKAP2L,cytoskeleton associated protein 2 like
+ENSG00000136026,CKAP4,cytoskeleton associated protein 4
+ENSG00000166165,CKB,creatine kinase B
+ENSG00000173207,CKS1B,CDC28 protein kinase regulatory subunit 1B
+ENSG00000123975,CKS2,CDC28 protein kinase regulatory subunit 2
+ENSG00000105205,CLC,Charcot-Leyden crystal galectin
+ENSG00000188037,CLCN1,chloride voltage-gated channel 1
+ENSG00000184908,CLCNKB,chloride voltage-gated channel Kb
+ENSG00000159261,CLDN14,claudin 14
+ENSG00000066405,CLDN18,claudin 18
+ENSG00000184113,CLDN5,claudin 5
+ENSG00000132514,CLEC10A,C-type lectin domain containing 10A
+ENSG00000176435,CLEC14A,C-type lectin domain containing 14A
+ENSG00000197992,CLEC9A,C-type lectin domain containing 9A
+ENSG00000184293,CLECL1P,"C-type lectin like 1, pseudogene"
+ENSG00000169583,CLIC3,chloride intracellular channel 3
+ENSG00000169504,CLIC4,chloride intracellular channel 4
+ENSG00000112782,CLIC5,chloride intracellular channel 5
+ENSG00000109684,CLNK,cytokine dependent hematopoietic cell linker
+ENSG00000049656,CLPTM1L,CLPTM1 like
+ENSG00000092853,CLSPN,claspin
+ENSG00000120885,CLU,clusterin
+ENSG00000177182,CLVS1,clavesin 1
+ENSG00000153815,CMIP,c-Maf inducing protein
+ENSG00000184220,CMSS1,cms1 ribosomal small subunit homolog
+ENSG00000170293,CMTM8,CKLF like MARVEL transmembrane domain containing 8
+ENSG00000130176,CNN1,calponin 1
+ENSG00000119946,CNNM1,cyclin and CBS domain divalent metal cation transport mediator 1
+ENSG00000138767,CNOT6L,CCR4-NOT transcription complex subunit 6 like
+ENSG00000082438,COBLL1,cordon-bleu WH2 repeat protein like 1
+ENSG00000082293,COL19A1,collagen type XIX alpha 1 chain
+ENSG00000108821,COL1A1,collagen type I alpha 1 chain
+ENSG00000164692,COL1A2,collagen type I alpha 2 chain
+ENSG00000171502,COL24A1,collagen type XXIV alpha 1 chain
+ENSG00000168542,COL3A1,collagen type III alpha 1 chain
+ENSG00000092758,COL9A3,collagen type IX alpha 3 chain
+ENSG00000118004,COLEC11,collectin subfamily member 11
+ENSG00000253364,COPDA1,chronic obstructive pulmonary disease associated lncRNA 1
+ENSG00000145244,CORIN,"corin, serine peptidase"
+ENSG00000103426,CORO7-PAM16,CORO7-PAM16 readthrough
+ENSG00000103187,COTL1,coactosin like F-actin binding protein 1
+ENSG00000236088,COX10-DT,COX10 divergent transcript
+ENSG00000131055,COX4I2,cytochrome c oxidase subunit 4I2
+ENSG00000255010,COX5BP4,cytochrome c oxidase subunit 5B pseudogene 4
+ENSG00000226976,COX6A1P2,COX6A1 pseudogene 2
+ENSG00000156885,COX6A2,cytochrome c oxidase subunit 6A2
+ENSG00000163751,CPA3,carboxypeptidase A3
+ENSG00000107864,CPEB3,cytoplasmic polyadenylation element binding protein 3
+ENSG00000113742,CPEB4,cytoplasmic polyadenylation element binding protein 4
+ENSG00000106034,CPED1,cadherin like and PC-esterase domain containing 1
+ENSG00000135678,CPM,carboxypeptidase M
+ENSG00000124772,CPNE5,copine 5
+ENSG00000106066,CPVL,carboxypeptidase vitellogenic like
+ENSG00000203710,CR1,complement C3b/C4b receptor 1 (Knops blood group)
+ENSG00000117322,CR2,complement C3d receptor 2
+ENSG00000169372,CRADD,CARD and death domain containing adaptor protein
+ENSG00000182158,CREB3L2,cAMP responsive element binding protein 3 like 2
+ENSG00000184164,CRELD2,CRELD disulfide isomerase 2
+ENSG00000145708,CRHBP,corticotropin releasing hormone binding protein
+ENSG00000150938,CRIM1,cysteine rich transmembrane BMP regulator 1
+ENSG00000213145,CRIP1,cysteine rich protein 1
+ENSG00000182351,CRIP1P4,cysteine rich protein 1 pseudogene 4
+ENSG00000058453,CROCC,"ciliary rootlet coiled-coil, rootletin"
+ENSG00000109943,CRTAM,cytotoxic and regulatory T cell molecule
+ENSG00000109846,CRYAB,crystallin alpha B
+ENSG00000196431,CRYBA4,crystallin beta A4
+ENSG00000112297,CRYBG1,crystallin beta-gamma domain containing 1
+ENSG00000182187,CRYGB,crystallin gamma B
+ENSG00000118231,CRYGD,crystallin gamma D
+ENSG00000184371,CSF1,colony stimulating factor 1
+ENSG00000164400,CSF2,colony stimulating factor 2
+ENSG00000198223,CSF2RA,colony stimulating factor 2 receptor subunit alpha
+ENSG00000108342,CSF3,colony stimulating factor 3
+ENSG00000119535,CSF3R,colony stimulating factor 3 receptor
+ENSG00000147408,CSGALNACT1,chondroitin sulfate N-acetylgalactosaminyltransferase 1
+ENSG00000170373,CST1,cystatin SN
+ENSG00000101439,CST3,cystatin C
+ENSG00000121552,CSTA,cystatin A
+ENSG00000231971,CT69,cancer/testis associated transcript 69
+ENSG00000268651,CTAG1A,cancer/testis antigen 1A
+ENSG00000164932,CTHRC1,collagen triple helix repeat containing 1
+ENSG00000163599,CTLA4,cytotoxic T-lymphocyte associated protein 4
+ENSG00000164733,CTSB,cathepsin B
+ENSG00000100448,CTSG,cathepsin G
+ENSG00000103811,CTSH,cathepsin H
+ENSG00000143387,CTSK,cathepsin K
+ENSG00000135047,CTSL,cathepsin L
+ENSG00000101160,CTSZ,cathepsin Z
+ENSG00000257923,CUX1,cut like homeobox 1
+ENSG00000168329,CX3CR1,C-X3-C motif chemokine receptor 1
+ENSG00000169245,CXCL10,C-X-C motif chemokine ligand 10
+ENSG00000169248,CXCL11,C-X-C motif chemokine ligand 11
+ENSG00000156234,CXCL13,C-X-C motif chemokine ligand 13
+ENSG00000161921,CXCL16,C-X-C motif chemokine ligand 16
+ENSG00000081041,CXCL2,C-X-C motif chemokine ligand 2
+ENSG00000163734,CXCL3,C-X-C motif chemokine ligand 3
+ENSG00000169429,CXCL8,C-X-C motif chemokine ligand 8
+ENSG00000138755,CXCL9,C-X-C motif chemokine ligand 9
+ENSG00000160683,CXCR5,C-X-C motif chemokine receptor 5
+ENSG00000172215,CXCR6,C-X-C motif chemokine receptor 6
+ENSG00000245384,CXXC4-AS1,CXXC4 antisense RNA 1
+ENSG00000162144,CYB561A3,cytochrome b561 family member A3
+ENSG00000167740,CYB5D2,cytochrome b5 domain containing 2
+ENSG00000165168,CYBB,cytochrome b-245 beta chain
+ENSG00000140465,CYP1A1,cytochrome P450 family 1 subfamily A member 1
+ENSG00000095596,CYP26A1,cytochrome P450 family 26 subfamily A member 1
+ENSG00000135929,CYP27A1,cytochrome P450 family 27 subfamily A member 1
+ENSG00000256612,CYP2B7P,"cytochrome P450 family 2 subfamily B member 7, pseudogene"
+ENSG00000268529,CYP2T3P,"cytochrome P450 family 2 subfamily T member 3, pseudogene"
+ENSG00000154198,CYP4Z2P,"cytochrome P450 family 4 subfamily Z member 2, pseudogene"
+ENSG00000197872,CYRIA,CYFIP related Rac1 interactor A
+ENSG00000008256,CYTH3,cytohesin 3
+ENSG00000170891,CYTL1,cytokine like 1
+ENSG00000222041,CYTOR,cytoskeleton regulator RNA
+ENSG00000173406,DAB1,DAB adaptor protein 1
+ENSG00000276644,DACH1,dachshund family transcription factor 1
+ENSG00000164535,DAGLB,diacylglycerol lipase beta
+ENSG00000235244,DANT2,"DXZ4 associated non-coding transcript 2, distal"
+ENSG00000196730,DAPK1,death associated protein kinase 1
+ENSG00000092345,DAZL,deleted in azoospermia like
+ENSG00000271635,DBF4P2,DBF4 pseudogene 2
+ENSG00000187323,DCC,DCC netrin 1 receptor
+ENSG00000133083,DCLK1,doublecortin like kinase 1
+ENSG00000011465,DCN,decorin
+ENSG00000140995,DEF8,differentially expressed in FDCP 8 homolog
+ENSG00000239839,DEFA3,defensin alpha 3
+ENSG00000174485,DENND4A,DENN domain containing 4A
+ENSG00000184014,DENND5A,DENN domain containing 5A
+ENSG00000170456,DENND5B,DENN domain containing 5B
+ENSG00000024526,DEPDC1,DEP domain containing 1
+ENSG00000035499,DEPDC1B,DEP domain containing 1B
+ENSG00000232486,DEPDC1P2,DEP domain containing 1 pseudogene 2
+ENSG00000165507,DEPP1,DEPP autophagy regulator 1
+ENSG00000155792,DEPTOR,DEP domain containing MTOR interacting protein
+ENSG00000099958,DERL3,derlin 3
+ENSG00000175084,DES,desmin
+ENSG00000205267,DGAT2L7P,"diacylglycerol O-acyltransferase 2 like 7, pseudogene"
+ENSG00000102780,DGKH,diacylglycerol kinase eta
+ENSG00000157680,DGKI,diacylglycerol kinase iota
+ENSG00000228716,DHFR,dihydrofolate reductase
+ENSG00000073737,DHRS9,dehydrogenase/reductase 9
+ENSG00000262099,DHX33-DT,DHX33 divergent transcript
+ENSG00000147202,DIAPH2,diaphanous related formin 2
+ENSG00000139734,DIAPH3,diaphanous related formin 3
+ENSG00000211448,DIO2,iodothyronine deiodinase 2
+ENSG00000066084,DIP2B,DIP2 acetate--CoA ligase B (putative)
+ENSG00000151240,DIP2C,DIP2 acetate--CoA ligase C (putative)
+ENSG00000154511,DIPK1A,divergent protein kinase domain 1A
+ENSG00000162595,DIRAS3,DIRAS family GTPase 3
+ENSG00000231672,DIRC3,disrupted in renal carcinoma 3
+ENSG00000162946,DISC1,DISC1 scaffold protein
+ENSG00000261645,DISC1FP1,DISC1 fusion partner 1
+ENSG00000231607,DLEU2,deleted in lymphocytic leukemia 2
+ENSG00000150672,DLG2,discs large MAGUK scaffold protein 2
+ENSG00000255311,DLG2-AS2,DLG2 antisense RNA 2
+ENSG00000170579,DLGAP1,DLG associated protein 1
+ENSG00000126787,DLGAP5,DLG associated protein 5
+ENSG00000187908,DMBT1,deleted in malignant brain tumors 1
+ENSG00000132837,DMGDH,dimethylglycine dehydrogenase
+ENSG00000154099,DNAAF1,dynein axonemal assembly factor 1
+ENSG00000140403,DNAJA4,DnaJ heat shock protein family (Hsp40) member A4
+ENSG00000132002,DNAJB1,DnaJ heat shock protein family (Hsp40) member B1
+ENSG00000162616,DNAJB4,DnaJ heat shock protein family (Hsp40) member B4
+ENSG00000137976,DNASE2B,deoxyribonuclease 2 beta
+ENSG00000107554,DNMBP,dynamin binding protein
+ENSG00000130816,DNMT1,DNA methyltransferase 1
+ENSG00000088538,DOCK3,dedicator of cytokinesis 3
+ENSG00000128512,DOCK4,dedicator of cytokinesis 4
+ENSG00000147459,DOCK5,dedicator of cytokinesis 5
+ENSG00000088387,DOCK9,dedicator of cytokinesis 9
+ENSG00000146094,DOK3,docking protein 3
+ENSG00000142197,DOP1B,DOP1 leucine zipper like protein B
+ENSG00000015413,DPEP1,dipeptidase 1
+ENSG00000188641,DPYD,dihydropyrimidine dehydrogenase
+ENSG00000136048,DRAM1,DNA damage regulated autophagy modulator 1
+ENSG00000177103,DSCAML1,DS cell adhesion molecule like 1
+ENSG00000151914,DST,dystonin
+ENSG00000134769,DTNA,dystrobrevin alpha
+ENSG00000169570,DTWD2,DTW motif tRNA-uridine aminocarboxypropyltransferase 2
+ENSG00000135144,DTX1,deltex E3 ubiquitin ligase 1
+ENSG00000120129,DUSP1,dual specificity phosphatase 1
+ENSG00000111266,DUSP16,dual specificity phosphatase 16
+ENSG00000120875,DUSP4,dual specificity phosphatase 4
+ENSG00000138166,DUSP5,dual specificity phosphatase 5
+ENSG00000128951,DUT,deoxyuridine triphosphatase
+ENSG00000129173,E2F8,E2F transcription factor 8
+ENSG00000145088,EAF2,ELL associated factor 2
+ENSG00000164330,EBF1,EBF transcription factor 1
+ENSG00000105246,EBI3,Epstein-Barr virus induced 3
+ENSG00000171551,ECEL1,endothelin converting enzyme like 1
+ENSG00000158813,EDA,ectodysplasin A
+ENSG00000078401,EDN1,endothelin 1
+ENSG00000228502,EEF1A1P11,eukaryotic translation elongation factor 1 alpha 1 pseudogene 11
+ENSG00000250182,EEF1A1P13,eukaryotic translation elongation factor 1 alpha 1 pseudogene 13
+ENSG00000196205,EEF1A1P5,eukaryotic translation elongation factor 1 alpha 1 pseudogene 5
+ENSG00000249264,EEF1A1P9,eukaryotic translation elongation factor 1 alpha 1 pseudogene 9
+ENSG00000284917,EEF1AKMT4-ECE2,EEF1AKMT4-ECE2 readthrough
+ENSG00000213261,EEF1B2P6,eukaryotic translation elongation factor 1 beta 2 pseudogene 6
+ENSG00000229715,EEF1DP3,eukaryotic translation elongation factor 1 delta pseudogene 3
+ENSG00000254772,EEF1G,eukaryotic translation elongation factor 1 gamma
+ENSG00000236290,EEF1GP7,eukaryotic translation elongation factor 1 gamma pseudogene 7
+ENSG00000184349,EFNA5,ephrin A5
+ENSG00000120738,EGR1,early growth response 1
+ENSG00000122877,EGR2,early growth response 2
+ENSG00000179388,EGR3,early growth response 3
+ENSG00000135625,EGR4,early growth response 4
+ENSG00000225037,EIF1AX-AS1,EIF1AX antisense RNA 1
+ENSG00000172071,EIF2AK3,eukaryotic translation initiation factor 2 alpha kinase 3
+ENSG00000197561,ELANE,"elastase, neutrophil expressed"
+ENSG00000234402,ELK2BP,"ETS transcription factor ELK2B, pseudogene"
+ENSG00000118985,ELL2,elongation factor for RNA polymerase II 2
+ENSG00000128886,ELL3,elongation factor for RNA polymerase II 3
+ENSG00000164035,EMCN,endomucin
+ENSG00000214595,EML6,EMAP like 6
+ENSG00000134531,EMP1,epithelial membrane protein 1
+ENSG00000213853,EMP2,epithelial membrane protein 2
+ENSG00000132464,ENAM,enamelin
+ENSG00000108515,ENO3,enolase 3
+ENSG00000120658,ENOX1,ecto-NOX disulfide-thiol exchanger 1
+ENSG00000197594,ENPP1,ectonucleotide pyrophosphatase/phosphodiesterase 1
+ENSG00000136960,ENPP2,ectonucleotide pyrophosphatase/phosphodiesterase 2
+ENSG00000167633,KIR3DL1,"killer cell immunoglobulin like receptor, three Ig domains and long cytoplasmic tail 1"
+ENSG00000176320,NOT_FOUND,N/A
+ENSG00000185641,NOT_FOUND,N/A
+ENSG00000189013,KIR2DL4,"killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 4"
+ENSG00000189229,LOC105376944,uncharacterized LOC105376944
+ENSG00000197550,NOT_FOUND,N/A
+ENSG00000197585,NOT_FOUND,N/A
+ENSG00000199349,Y_RNA,Y RNA
+ENSG00000199392,LOC124900408,uncharacterized LOC124900408
+ENSG00000200664,Y_RNA,Y RNA
+ENSG00000202279,Y_RNA,Y RNA
+ENSG00000205794,NOT_FOUND,N/A
+ENSG00000206705,Y_RNA,Y RNA
+ENSG00000207303,Y_RNA,Y RNA
+ENSG00000212397,NOT_FOUND,N/A
+ENSG00000212664,RPL17P39,ribosomal protein L17 pseudogene 39
+ENSG00000213598,RPL31P4,ribosomal protein L31 pseudogene 4
+ENSG00000215409,NOT_FOUND,N/A
+ENSG00000215765,NOT_FOUND,N/A
+ENSG00000216775,NOT_FOUND,N/A
+ENSG00000217801,PTPN11BP,"protein tyrosine phosphatase non-receptor type 11B, pseudogene"
+ENSG00000218175,NOT_FOUND,N/A
+ENSG00000218227,RPL19P9,ribosomal protein L19 pseudogene 9
+ENSG00000218426,RPL27AP6,ribosomal protein L27a pseudogene 6
+ENSG00000219023,RPS15AP19,ribosomal protein S15a pseudogene 19
+ENSG00000222042,NOT_FOUND,N/A
+ENSG00000223271,Y_RNA,Y RNA
+ENSG00000223583,RPL17P9,ribosomal protein L17 pseudogene 9
+ENSG00000223711,NOT_FOUND,N/A
+ENSG00000223727,NOT_FOUND,N/A
+ENSG00000223829,NOT_FOUND,N/A
+ENSG00000223930,NOT_FOUND,N/A
+ENSG00000223931,NOT_FOUND,N/A
+ENSG00000224099,NOT_FOUND,N/A
+ENSG00000224579,NOT_FOUND,N/A
+ENSG00000224610,LOC105373175,uncharacterized LOC105373175
+ENSG00000224810,NOT_FOUND,N/A
+ENSG00000225078,NOT_FOUND,N/A
+ENSG00000225107,NOT_FOUND,N/A
+ENSG00000225420,EIF2AK3-AS1,EIF2AK3 antisense RNA 1
+ENSG00000225616,RPL27P4,ribosomal protein L27 pseudogene 4
+ENSG00000225885,NOT_FOUND,N/A
+ENSG00000225889,NOT_FOUND,N/A
+ENSG00000226025,NOT_FOUND,N/A
+ENSG00000226084,RPL17P6,ribosomal protein L17 pseudogene 6
+ENSG00000226097,LOC101927769,uncharacterized LOC101927769
+ENSG00000226149,NOT_FOUND,N/A
+ENSG00000226506,LOC101929861,uncharacterized LOC101929861
+ENSG00000226506,LOC101929551,uncharacterized LOC101929551
+ENSG00000226640,NOT_FOUND,N/A
+ENSG00000226756,SERTAD2-AS1,SERTAD2 antisense RNA 1
+ENSG00000226798,NOT_FOUND,N/A
+ENSG00000226963,NOT_FOUND,N/A
+ENSG00000227033,NOT_FOUND,N/A
+ENSG00000227081,RPS27P3,ribosomal protein S27 pseudogene 3
+ENSG00000227240,NOT_FOUND,N/A
+ENSG00000227598,NOT_FOUND,N/A
+ENSG00000227615,NOT_FOUND,N/A
+ENSG00000227619,LOC105376292,uncharacterized LOC105376292
+ENSG00000227706,ERVH-3,endogenous retrovirus group H member 3
+ENSG00000227803,NOT_FOUND,N/A
+ENSG00000228007,RPL36AP7,ribosomal protein L36a pseudogene 7
+ENSG00000228033,LOC105369165,uncharacterized LOC105369165
+ENSG00000228079,NOT_FOUND,N/A
+ENSG00000228430,NOT_FOUND,N/A
+ENSG00000228484,LOC101927692,uncharacterized LOC101927692
+ENSG00000229672,NOT_FOUND,N/A
+ENSG00000229846,NOT_FOUND,N/A
+ENSG00000229858,NOT_FOUND,N/A
+ENSG00000229925,NOT_FOUND,N/A
+ENSG00000229961,NOT_FOUND,N/A
+ENSG00000230021,NOT_FOUND,N/A
+ENSG00000230202,RPL29P4,ribosomal protein L29 pseudogene 4
+ENSG00000230404,NOT_FOUND,N/A
+ENSG00000230499,NOT_FOUND,N/A
+ENSG00000230569,NOT_FOUND,N/A
+ENSG00000230637,NOT_FOUND,N/A
+ENSG00000230709,LOC284191,uncharacterized LOC284191
+ENSG00000230735,NOT_FOUND,N/A
+ENSG00000230782,LOC340512,uncharacterized LOC340512
+ENSG00000230979,RPL18AP6,ribosomal protein L18a pseudogene 6
+ENSG00000231010,NOT_FOUND,N/A
+ENSG00000231409,RPL36AP8,ribosomal protein L36a pseudogene 8
+ENSG00000231412,LINC03078,long intergenic non-protein coding RNA 3078
+ENSG00000231557,NOT_FOUND,N/A
+ENSG00000231724,NOT_FOUND,N/A
+ENSG00000231873,LOC105377043,uncharacterized LOC105377043
+ENSG00000231880,NOT_FOUND,N/A
+ENSG00000232027,NOT_FOUND,N/A
+ENSG00000232037,RPL21P29,ribosomal protein L21 pseudogene 29
+ENSG00000232252,NOT_FOUND,N/A
+ENSG00000232346,RPS17P16,ribosomal protein S17 pseudogene 16
+ENSG00000232633,NOT_FOUND,N/A
+ENSG00000232668,NOT_FOUND,N/A
+ENSG00000232682,NOT_FOUND,N/A
+ENSG00000232789,NOT_FOUND,N/A
+ENSG00000232985,NOT_FOUND,N/A
+ENSG00000233170,NOT_FOUND,N/A
+ENSG00000233635,NOT_FOUND,N/A
+ENSG00000233674,NOT_FOUND,N/A
+ENSG00000233820,MKRN10P,"makorin ring finger protein 10, pseudogene"
+ENSG00000233836,NOT_FOUND,N/A
+ENSG00000233995,NOT_FOUND,N/A
+ENSG00000234050,NOT_FOUND,N/A
+ENSG00000234073,CBX3P10,CBX3 pseudogene 10
+ENSG00000234210,LOC101927914,uncharacterized LOC101927914
+ENSG00000234287,RPS27P4,ribosomal protein S27 pseudogene 4
+ENSG00000234424,LOC100419824,kinesin family member 27 pseudogene
+ENSG00000234818,NOT_FOUND,N/A
+ENSG00000234913,NOT_FOUND,N/A
+ENSG00000234961,NOT_FOUND,N/A
+ENSG00000235236,NOT_FOUND,N/A
+ENSG00000235820,NOT_FOUND,N/A
+ENSG00000235837,NOT_FOUND,N/A
+ENSG00000235861,NOT_FOUND,N/A
+ENSG00000235979,LOC105371574,uncharacterized LOC105371574
+ENSG00000236069,NOT_FOUND,N/A
+ENSG00000236114,LOC100130881,zinc finger protein 12 pseudogene
+ENSG00000236248,TMEM258P1,TMEM258 pseudogene 1
+ENSG00000236283,NOT_FOUND,N/A
+ENSG00000236356,NOT_FOUND,N/A
+ENSG00000236449,NOT_FOUND,N/A
+ENSG00000236504,NOT_FOUND,N/A
+ENSG00000236800,NOT_FOUND,N/A
+ENSG00000236924,LINC02851,long intergenic non-protein coding RNA 2851
+ENSG00000236990,NOT_FOUND,N/A
+ENSG00000237076,NOT_FOUND,N/A
+ENSG00000237167,NOT_FOUND,N/A
+ENSG00000237525,NOT_FOUND,N/A
+ENSG00000237596,PDE7B-AS1,PDE7B antisense RNA 1
+ENSG00000238140,NOT_FOUND,N/A
+ENSG00000239268,LINC03051,long intergenic non-protein coding RNA 3051
+ENSG00000239470,RPL21P97,ribosomal protein L21 pseudogene 97
+ENSG00000240040,NOT_FOUND,N/A
+ENSG00000240403,KIR3DL2,"killer cell immunoglobulin like receptor, three Ig domains and long cytoplasmic tail 2"
+ENSG00000240499,NOT_FOUND,N/A
+ENSG00000241269,NOT_FOUND,N/A
+ENSG00000242029,NOT_FOUND,N/A
+ENSG00000242197,RPL37P14,ribosomal protein L37 pseudogene 14
+ENSG00000242299,RPS18P5,ribosomal protein S18 pseudogene 5
+ENSG00000242318,RPL21P48,ribosomal protein L21 pseudogene 48
+ENSG00000243038,NOT_FOUND,N/A
+ENSG00000243071,RPL21P98,ribosomal protein L21 pseudogene 98
+ENSG00000243772,KIR2DL3,"killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 3"
+ENSG00000244245,NOT_FOUND,N/A
+ENSG00000244313,NOT_FOUND,N/A
+ENSG00000244398,RPL36AP37,ribosomal protein L36a pseudogene 37
+ENSG00000244716,RPL17P7,ribosomal protein L17 pseudogene 7
+ENSG00000246316,NOT_FOUND,N/A
+ENSG00000247925,NOT_FOUND,N/A
+ENSG00000248452,NOT_FOUND,N/A
+ENSG00000248571,NOT_FOUND,N/A
+ENSG00000248701,NOT_FOUND,N/A
+ENSG00000248898,PELO-AS1,PELO antisense RNA 1
+ENSG00000248943,NOT_FOUND,N/A
+ENSG00000248969,NOT_FOUND,N/A
+ENSG00000248993,NOT_FOUND,N/A
+ENSG00000249061,NOT_FOUND,N/A
+ENSG00000249084,NOT_FOUND,N/A
+ENSG00000249141,NOT_FOUND,N/A
+ENSG00000249209,NOT_FOUND,N/A
+ENSG00000249236,ANKRD55-AS1,ANKRD55 antisense RNA 1
+ENSG00000249806,NOT_FOUND,N/A
+ENSG00000250111,LOC101929141,coiled-coil domain-containing protein 144A-like
+ENSG00000250214,NOT_FOUND,N/A
+ENSG00000250362,NOT_FOUND,N/A
+ENSG00000250403,RPL7L1P14,RPL7L1 pseudogene 14
+ENSG00000250596,LOC100419741,zinc finger protein 772 pseudogene
+ENSG00000250644,NOT_FOUND,N/A
+ENSG00000250696,UGT2B11-AS1,UGT2B11 antisense RNA 1
+ENSG00000250994,NOT_FOUND,N/A
+ENSG00000251002,TRD-AS1,TRD antisense RNA 1
+ENSG00000251062,NOT_FOUND,N/A
+ENSG00000251309,NOT_FOUND,N/A
+ENSG00000251409,NOT_FOUND,N/A
+ENSG00000251598,NOT_FOUND,N/A
+ENSG00000251675,NOT_FOUND,N/A
+ENSG00000251779,Y_RNA,Y RNA
+ENSG00000253194,NOT_FOUND,N/A
+ENSG00000253295,LOC101928093,uncharacterized LOC101928093
+ENSG00000253300,NOT_FOUND,N/A
+ENSG00000253424,NOT_FOUND,N/A
+ENSG00000253496,NOT_FOUND,N/A
+ENSG00000253557,LOC100128993,uncharacterized LOC100128993
+ENSG00000253627,NOT_FOUND,N/A
+ENSG00000253632,LOC105379350,uncharacterized LOC105379350
+ENSG00000253633,LINC03047,long intergenic non-protein coding RNA 3047
+ENSG00000253652,NOT_FOUND,N/A
+ENSG00000253690,NOT_FOUND,N/A
+ENSG00000253736,LOC105377730,uncharacterized LOC105377730
+ENSG00000253796,LOC101927413,uncharacterized LOC101927413
+ENSG00000253926,NOT_FOUND,N/A
+ENSG00000254163,NOT_FOUND,N/A
+ENSG00000254332,TPM4P3,TPM4 pseudogene 3
+ENSG00000254367,NOT_FOUND,N/A
+ENSG00000254409,NOT_FOUND,N/A
+ENSG00000254459,NOT_FOUND,N/A
+ENSG00000254488,NOT_FOUND,N/A
+ENSG00000254551,NOT_FOUND,N/A
+ENSG00000254595,LOC644169,voltage dependent anion channel 1 pseudogene
+ENSG00000254649,NOT_FOUND,N/A
+ENSG00000254687,NOT_FOUND,N/A
+ENSG00000254698,NOT_FOUND,N/A
+ENSG00000254839,LOC101929269,uncharacterized LOC101929269
+ENSG00000254987,PDGFDDN,PDGFD downstream neighbor
+ENSG00000254990,NOT_FOUND,N/A
+ENSG00000255093,NOT_FOUND,N/A
+ENSG00000255240,GLYATL1-AS1,GLYATL1 antisense RNA 1
+ENSG00000255482,LOC102723838,uncharacterized LOC102723838
+ENSG00000255516,NOT_FOUND,N/A
+ENSG00000255595,LINC02350,long intergenic non-protein coding RNA 2350
+ENSG00000255801,NOT_FOUND,N/A
+ENSG00000255910,NOT_FOUND,N/A
+ENSG00000255921,BCAT1-DT,BCAT1 divergent transcript
+ENSG00000255933,SFSWAP-AS1,SFSWAP antisense RNA 1
+ENSG00000256640,NOT_FOUND,N/A
+ENSG00000257113,NOT_FOUND,N/A
+ENSG00000257221,NOT_FOUND,N/A
+ENSG00000257275,NOT_FOUND,N/A
+ENSG00000257764,NOT_FOUND,N/A
+ENSG00000257860,C12orf42-AS1,C12orf42 antisense RNA 1
+ENSG00000258210,NOT_FOUND,N/A
+ENSG00000258308,DRAM1-AS1,DRAM1 antisense RNA 1
+ENSG00000258344,NOT_FOUND,N/A
+ENSG00000258377,NOT_FOUND,N/A
+ENSG00000258539,NOT_FOUND,N/A
+ENSG00000258559,NOT_FOUND,N/A
+ENSG00000258561,NOT_FOUND,N/A
+ENSG00000258572,SYNE3-AS1,SYNE3 antisense RNA 1
+ENSG00000258677,NOT_FOUND,N/A
+ENSG00000258695,NOT_FOUND,N/A
+ENSG00000258760,NOT_FOUND,N/A
+ENSG00000258792,NOT_FOUND,N/A
+ENSG00000258850,NOT_FOUND,N/A
+ENSG00000258860,NOT_FOUND,N/A
+ENSG00000258959,NOT_FOUND,N/A
+ENSG00000258964,NOT_FOUND,N/A
+ENSG00000259084,NOT_FOUND,N/A
+ENSG00000259097,LOC105370654,uncharacterized LOC105370654
+ENSG00000259115,NOT_FOUND,N/A
+ENSG00000259241,SCG3-AS1,SCG3 antisense RNA 1
+ENSG00000259316,NOT_FOUND,N/A
+ENSG00000259336,NOT_FOUND,N/A
+ENSG00000259345,NOT_FOUND,N/A
+ENSG00000259383,NOT_FOUND,N/A
+ENSG00000259410,NOT_FOUND,N/A
+ENSG00000259543,NOT_FOUND,N/A
+ENSG00000259678,NOT_FOUND,N/A
+ENSG00000259692,LINC01418,long intergenic non-protein coding RNA 1418
+ENSG00000259697,LOC107984784,uncharacterized LOC107984784
+ENSG00000259755,LRRK1-AS1,LRRK1 antisense RNA 1
+ENSG00000259772,LINC03034,long intergenic non-protein coding RNA 3034
+ENSG00000259782,NOT_FOUND,N/A
+ENSG00000259827,NOT_FOUND,N/A
+ENSG00000259921,NOT_FOUND,N/A
+ENSG00000260041,NOT_FOUND,N/A
+ENSG00000260120,NOT_FOUND,N/A
+ENSG00000260177,NOT_FOUND,N/A
+ENSG00000260335,NOT_FOUND,N/A
+ENSG00000260337,NOT_FOUND,N/A
+ENSG00000260466,SLC7A5-AS1,SLC7A5 antisense RNA 1
+ENSG00000260498,NOT_FOUND,N/A
+ENSG00000260601,NOT_FOUND,N/A
+ENSG00000260871,NOT_FOUND,N/A
+ENSG00000261204,NOT_FOUND,N/A
+ENSG00000261227,NOT_FOUND,N/A
+ENSG00000261402,NOT_FOUND,N/A
+ENSG00000262151,NOT_FOUND,N/A
+ENSG00000262837,NOT_FOUND,N/A
+ENSG00000263305,NOT_FOUND,N/A
+ENSG00000263427,NOT_FOUND,N/A
+ENSG00000263489,NOT_FOUND,N/A
+ENSG00000263612,NOT_FOUND,N/A
+ENSG00000263786,NOT_FOUND,N/A
+ENSG00000264281,NOT_FOUND,N/A
+ENSG00000264985,SDK2-AS1,SDK2 antisense RNA 1
+ENSG00000265257,NOT_FOUND,N/A
+ENSG00000265334,NOT_FOUND,N/A
+ENSG00000265487,NOT_FOUND,N/A
+ENSG00000265643,NOT_FOUND,N/A
+ENSG00000266155,NOT_FOUND,N/A
+ENSG00000266311,NOT_FOUND,N/A
+ENSG00000266865,NOT_FOUND,N/A
+ENSG00000266923,NOT_FOUND,N/A
+ENSG00000266938,LOC100419704,zinc finger protein 57 pseudogene
+ENSG00000266957,NOT_FOUND,N/A
+ENSG00000266978,LIMASI,"lncRNA inflammatory and mucous response associated, antisense to ICAM1"
+ENSG00000267011,NOT_FOUND,N/A
+ENSG00000267015,LOC124904332,uncharacterized LOC124904332
+ENSG00000267055,NOT_FOUND,N/A
+ENSG00000267079,LOC101927511,uncharacterized LOC101927511
+ENSG00000267088,NOT_FOUND,N/A
+ENSG00000267197,NOT_FOUND,N/A
+ENSG00000267249,NOT_FOUND,N/A
+ENSG00000267412,NOT_FOUND,N/A
+ENSG00000267568,LOC105371899,uncharacterized LOC105371899
+ENSG00000267582,NOT_FOUND,N/A
+ENSG00000267646,NOT_FOUND,N/A
+ENSG00000267655,NOT_FOUND,N/A
+ENSG00000267695,NOT_FOUND,N/A
+ENSG00000267740,NOT_FOUND,N/A
+ENSG00000267780,NOT_FOUND,N/A
+ENSG00000267881,NOT_FOUND,N/A
+ENSG00000267922,NOT_FOUND,N/A
+ENSG00000268083,NOT_FOUND,N/A
+ENSG00000268112,NOT_FOUND,N/A
+ENSG00000269371,NOT_FOUND,N/A
+ENSG00000270240,CCL5-AS1,CCL5 regulatory antisense RNA 1
+ENSG00000270302,NOT_FOUND,N/A
+ENSG00000270352,NOT_FOUND,N/A
+ENSG00000270571,TACR1-AS1,TACR1 antisense RNA 1
+ENSG00000270902,NOT_FOUND,N/A
+ENSG00000271253,NOT_FOUND,N/A
+ENSG00000271364,LOC100420205,ribonucleotide reductase regulatory subunit M2 pseudogene
+ENSG00000271774,NOT_FOUND,N/A
+ENSG00000271830,NOT_FOUND,N/A
+ENSG00000271893,NOT_FOUND,N/A
+ENSG00000271933,NOT_FOUND,N/A
+ENSG00000272822,NOT_FOUND,N/A
+ENSG00000272967,NOT_FOUND,N/A
+ENSG00000272980,NOT_FOUND,N/A
+ENSG00000273012,NOT_FOUND,N/A
+ENSG00000273112,NOT_FOUND,N/A
+ENSG00000273118,NOT_FOUND,N/A
+ENSG00000273149,NOT_FOUND,N/A
+ENSG00000273184,NOT_FOUND,N/A
+ENSG00000273217,NOT_FOUND,N/A
+ENSG00000273269,NOT_FOUND,N/A
+ENSG00000273338,NOT_FOUND,N/A
+ENSG00000273381,NOT_FOUND,N/A
+ENSG00000273398,NOT_FOUND,N/A
+ENSG00000273532,NOT_FOUND,N/A
+ENSG00000273674,NOT_FOUND,N/A
+ENSG00000273727,LOC124904631,U1 spliceosomal RNA
+ENSG00000273734,NOT_FOUND,N/A
+ENSG00000273760,NOT_FOUND,N/A
+ENSG00000273971,NOT_FOUND,N/A
+ENSG00000273975,Metazoa_SRP,Metazoan signal recognition particle RNA
+ENSG00000274001,NOT_FOUND,N/A
+ENSG00000274075,NOT_FOUND,N/A
+ENSG00000274215,NOT_FOUND,N/A
+ENSG00000274238,NOT_FOUND,N/A
+ENSG00000274322,NOT_FOUND,N/A
+ENSG00000274346,NOT_FOUND,N/A
+ENSG00000274378,NOT_FOUND,N/A
+ENSG00000274441,NOT_FOUND,N/A
+ENSG00000274767,NOT_FOUND,N/A
+ENSG00000275005,NOT_FOUND,N/A
+ENSG00000275063,LOC102723407,immunoglobulin heavy variable 4-38-2-like
+ENSG00000275103,NOT_FOUND,N/A
+ENSG00000275119,NOT_FOUND,N/A
+ENSG00000275210,NOT_FOUND,N/A
+ENSG00000276216,NOT_FOUND,N/A
+ENSG00000276241,LOC102723851,uncharacterized LOC102723851
+ENSG00000276241,LOC128966710,uncharacterized LOC128966710
+ENSG00000276241,LOC128966682,uncharacterized LOC128966682
+ENSG00000276241,LOC124900636,uncharacterized LOC124900636
+ENSG00000276308,NOT_FOUND,N/A
+ENSG00000276476,LINC00540,long intergenic non-protein coding RNA 540
+ENSG00000276509,LOC105371254,uncharacterized LOC105371254
+ENSG00000276759,LINC03106,long intergenic non-protein coding RNA 3106
+ENSG00000277188,NOT_FOUND,N/A
+ENSG00000277836,NOT_FOUND,N/A
+ENSG00000277856,NOT_FOUND,N/A
+ENSG00000278002,NOT_FOUND,N/A
+ENSG00000278077,NOT_FOUND,N/A
+ENSG00000278095,NOT_FOUND,N/A
+ENSG00000278683,NOT_FOUND,N/A
+ENSG00000278732,Metazoa_SRP,Metazoan signal recognition particle RNA
+ENSG00000278775,NOT_FOUND,N/A
+ENSG00000278929,NOT_FOUND,N/A
+ENSG00000279022,NOT_FOUND,N/A
+ENSG00000279106,NOT_FOUND,N/A
+ENSG00000279166,NOT_FOUND,N/A
+ENSG00000279168,NOT_FOUND,N/A
+ENSG00000279204,NOT_FOUND,N/A
+ENSG00000279298,NOT_FOUND,N/A
+ENSG00000279306,NOT_FOUND,N/A
+ENSG00000279378,NOT_FOUND,N/A
+ENSG00000279483,NOT_FOUND,N/A
+ENSG00000279567,NOT_FOUND,N/A
+ENSG00000279639,LOC107987217,olfactory receptor 11H12-like
+ENSG00000279775,NOT_FOUND,N/A
+ENSG00000280057,NOT_FOUND,N/A
+ENSG00000280116,NOT_FOUND,N/A
+ENSG00000280194,NOT_FOUND,N/A
+ENSG00000280441,LOC105379507,uncharacterized LOC105379507
+ENSG00000280655,NOT_FOUND,N/A
+ENSG00000280778,NOT_FOUND,N/A
+ENSG00000280800,NOT_FOUND,N/A
+ENSG00000280828,NOT_FOUND,N/A
+ENSG00000280878,NOT_FOUND,N/A
+ENSG00000280881,NOT_FOUND,N/A
+ENSG00000281113,NOT_FOUND,N/A
+ENSG00000281383,NOT_FOUND,N/A
+ENSG00000282012,LOC124905092,uncharacterized LOC124905092
+ENSG00000282143,NOT_FOUND,N/A
+ENSG00000282849,LOC124900414,uncharacterized LOC124900414
+ENSG00000282943,PSG11-AS1,"PSG11, PSG2 and PSG5 antisense RNA 1"
+ENSG00000283041,LOC729998,eukaryotic translation elongation factor 1 gamma pseudogene
+ENSG00000283117,MGC4859,uncharacterized LOC79150
+ENSG00000283415,NOT_FOUND,N/A
+ENSG00000283674,LOC729732,uncharacterized LOC729732
+ENSG00000284626,NOT_FOUND,N/A
+ENSG00000284634,LOC374443,C-type lectin domain family 2 member D pseudogene
+ENSG00000284652,NOT_FOUND,N/A
+ENSG00000284686,NOT_FOUND,N/A
+ENSG00000284879,NCAL1,NK cell activity associated lncRNA 1
+ENSG00000284948,LOC254896,uncharacterized LOC254896
+ENSG00000284959,TSHR-AS1,TSHR antisense RNA 1
+ENSG00000284999,NOT_FOUND,N/A
+ENSG00000285016,NOT_FOUND,N/A
+ENSG00000285035,NOT_FOUND,N/A
+ENSG00000285190,NOT_FOUND,N/A
+ENSG00000285280,RGS2-AS1,RSG2 antisense RNA 1
+ENSG00000138185,ENTPD1,ectonucleoside triphosphate diphosphohydrolase 1
+ENSG00000079819,EPB41L2,erythrocyte membrane protein band 4.1 like 2
+ENSG00000082397,EPB41L3,erythrocyte membrane protein band 4.1 like 3
+ENSG00000166947,EPB42,erythrocyte membrane protein band 4.2
+ENSG00000182585,EPGN,epithelial mitogen
+ENSG00000116106,EPHA4,EPH receptor A4
+ENSG00000080224,EPHA6,EPH receptor A6
+ENSG00000154928,EPHB1,EPH receptor B1
+ENSG00000224271,EPIC1,epigenetically induced MYC interacting lncRNA 1
+ENSG00000249139,EPPIN-WFDC6,EPPIN-WFDC6 readthrough
+ENSG00000227070,EPS15-AS1,EPS15 antisense RNA 1
+ENSG00000082805,ERC1,ELKS/RAB6-interacting/CAST family member 1
+ENSG00000124882,EREG,epiregulin
+ENSG00000068912,ERLEC1,endoplasmic reticulum lectin 1
+ENSG00000178607,ERN1,endoplasmic reticulum to nucleus signaling 1
+ENSG00000244476,ERVFRD-1,"endogenous retrovirus group FRD member 1, envelope"
+ENSG00000171320,ESCO2,establishment of sister chromatid cohesion N-acetyltransferase 2
+ENSG00000091831,ESR1,estrogen receptor 1
+ENSG00000140009,ESR2,estrogen receptor 2
+ENSG00000139083,ETV6,ETS variant transcription factor 6
+ENSG00000067208,EVI5,ecotropic viral integration site 5
+ENSG00000144036,EXOC6B,exocyst complex component 6B
+ENSG00000182197,EXT1,exostosin glycosyltransferase 1
+ENSG00000064655,EYA2,EYA transcriptional coactivator and phosphatase 2
+ENSG00000106462,EZH2,enhancer of zeste 2 polycomb repressive complex 2 subunit
+ENSG00000124491,F13A1,coagulation factor XIII A chain
+ENSG00000127533,F2RL3,F2R like thrombin or trypsin receptor 3
+ENSG00000198734,F5,coagulation factor V
+ENSG00000165591,FAAH2,fatty acid amide hydrolase 2
+ENSG00000121769,FABP3,fatty acid binding protein 3
+ENSG00000170323,FABP4,fatty acid binding protein 4
+ENSG00000164687,FABP5,fatty acid binding protein 5
+ENSG00000236044,FABP5P2,fatty acid binding protein 5 pseudogene 2
+ENSG00000234964,FABP5P7,fatty acid binding protein 5 pseudogene 7
+ENSG00000221968,FADS3,fatty acid desaturase 3
+ENSG00000189057,FAM111B,FAM111 trypsin like peptidase B
+ENSG00000138439,FAM117B,family with sequence similarity 117 member B
+ENSG00000183055,FAM133CP,"family with sequence similarity 133 member C, pseudogene"
+ENSG00000138640,FAM13A,family with sequence similarity 13 member A
+ENSG00000183807,FAM162B,family with sequence similarity 162 member B
+ENSG00000054965,FAM168A,family with sequence similarity 168 member A
+ENSG00000047346,ATOSA,atos homolog A
+ENSG00000240487,ATOSBP1,ATOSB pseudogene 1
+ENSG00000226777,FAM30A,family with sequence similarity 30 member A
+ENSG00000188610,FAM72B,family with sequence similarity 72 member B
+ENSG00000263513,FAM72C,family with sequence similarity 72 member C
+ENSG00000215784,FAM72D,family with sequence similarity 72 member D
+ENSG00000064763,FAR2,fatty acyl-CoA reductase 2
+ENSG00000006607,FARP2,"FERM, ARH/RhoGEF and pleckstrin domain protein 2"
+ENSG00000165140,FBP1,fructose-bisphosphatase 1
+ENSG00000145743,FBXL17,F-box and leucine rich repeat protein 17
+ENSG00000177294,FBXO39,F-box protein 39
+ENSG00000109670,FBXW7,F-box and WD repeat domain containing 7
+ENSG00000179639,FCER1A,Fc epsilon receptor Ia
+ENSG00000158869,FCER1G,Fc epsilon receptor Ig
+ENSG00000104921,FCER2,Fc epsilon receptor II
+ENSG00000143226,FCGR2A,Fc gamma receptor IIa
+ENSG00000203747,FCGR3A,Fc gamma receptor IIIa
+ENSG00000137478,FCHSD2,FCH and double SH3 domains 2
+ENSG00000085265,FCN1,ficolin 1
+ENSG00000142748,FCN3,ficolin 3
+ENSG00000163534,FCRL1,Fc receptor like 1
+ENSG00000132704,FCRL2,Fc receptor like 2
+ENSG00000160856,FCRL3,Fc receptor like 3
+ENSG00000163518,FCRL4,Fc receptor like 4
+ENSG00000143297,FCRL5,Fc receptor like 5
+ENSG00000132185,FCRLA,Fc receptor like A
+ENSG00000181617,FDCSP,follicular dendritic cell secreted protein
+ENSG00000168496,FEN1,flap structure-specific endonuclease 1
+ENSG00000151422,FER,FER tyrosine kinase
+ENSG00000088340,FER1L4,fer-1 like family member 4 (pseudogene)
+ENSG00000185897,FFAR3,free fatty acid receptor 3
+ENSG00000139132,FGD4,"FYVE, RhoGEF and PH domain containing 4"
+ENSG00000180263,FGD6,"FYVE, RhoGEF and PH domain containing 6"
+ENSG00000129682,FGF13,fibroblast growth factor 13
+ENSG00000156427,FGF18,fibroblast growth factor 18
+ENSG00000137441,FGFBP2,fibroblast growth factor binding protein 2
+ENSG00000171557,FGG,fibrinogen gamma chain
+ENSG00000127951,FGL2,fibrinogen like 2
+ENSG00000164142,FHIP1A,FHF complex subunit HOOK interacting protein 1A
+ENSG00000189283,FHIT,fragile histidine triad diadenosine triphosphatase
+ENSG00000134285,FKBP11,FKBP prolyl isomerase 11
+ENSG00000173486,FKBP2,FKBP prolyl isomerase 2
+ENSG00000096060,FKBP5,FKBP prolyl isomerase 5
+ENSG00000126500,FLRT1,fibronectin leucine rich transmembrane protein 1
+ENSG00000122025,FLT3,fms related receptor tyrosine kinase 3
+ENSG00000119686,FLVCR2,FLVCR choline and putative heme transporter 2
+ENSG00000248905,FMN1,formin 1
+ENSG00000157827,FMNL2,formin like 2
+ENSG00000115414,FN1,fibronectin 1
+ENSG00000102531,FNDC3A,fibronectin type III domain containing 3A
+ENSG00000075420,FNDC3B,fibronectin type III domain containing 3B
+ENSG00000223592,FNDC3CP,"fibronectin type III domain containing 3C, pseudogene"
+ENSG00000052795,FNIP2,folliculin interacting protein 2
+ENSG00000170345,FOS,"Fos proto-oncogene, AP-1 transcription factor subunit"
+ENSG00000125740,FOSB,"FosB proto-oncogene, AP-1 transcription factor subunit"
+ENSG00000141568,FOXK2,forkhead box K2
+ENSG00000150907,FOXO1,forkhead box O1
+ENSG00000118689,FOXO3,forkhead box O3
+ENSG00000128573,FOXP2,forkhead box P2
+ENSG00000049768,FOXP3,forkhead box P3
+ENSG00000179772,FOXS1,forkhead box S1
+ENSG00000172159,FRMD3,FERM domain containing 3
+ENSG00000151474,FRMD4A,FERM domain containing 4A
+ENSG00000114541,FRMD4B,FERM domain containing 4B
+ENSG00000171877,FRMD5,FERM domain containing 5
+ENSG00000169933,FRMPD4,FERM and PDZ domain containing 4
+ENSG00000073910,FRY,FRY microtubule binding protein
+ENSG00000162998,FRZB,frizzled related protein
+ENSG00000053108,FSTL4,follistatin like 4
+ENSG00000167996,FTH1,ferritin heavy chain 1
+ENSG00000087086,FTL,ferritin light chain
+ENSG00000230590,FTX,"FTX transcript, XIST regulator"
+ENSG00000033170,FUT8,fucosyltransferase 8
+ENSG00000137731,FXYD2,FXYD domain containing ion transport regulator 2
+ENSG00000123689,G0S2,G0/G1 switch 2
+ENSG00000109458,GAB1,GRB2 associated binding protein 1
+ENSG00000033327,GAB2,GRB2 associated binding protein 2
+ENSG00000265962,GACAT2,gastric cancer associated transcript 2
+ENSG00000116717,GADD45A,growth arrest and DNA damage inducible alpha
+ENSG00000099860,GADD45B,growth arrest and DNA damage inducible beta
+ENSG00000130222,GADD45G,growth arrest and DNA damage inducible gamma
+ENSG00000069482,GAL,galanin and GMAP prepropeptide
+ENSG00000143641,GALNT2,polypeptide N-acetylgalactosaminyltransferase 2
+ENSG00000174473,GALNTL6,polypeptide N-acetylgalactosaminyltransferase like 6
+ENSG00000182687,GALR2,galanin receptor 2
+ENSG00000111640,GAPDH,glyceraldehyde-3-phosphate dehydrogenase
+ENSG00000141441,GAREM1,GRB2 associated regulator of MAPK1 subtype 1
+ENSG00000139354,GAS2L3,growth arrest specific 2 like 3
+ENSG00000234741,GAS5,growth arrest specific 5
+ENSG00000183087,GAS6,growth arrest specific 6
+ENSG00000007237,GAS7,growth arrest specific 7
+ENSG00000248429,GASK1B-AS1,GASK1B antisense RNA 1
+ENSG00000160766,GBA1LP,"glucosylceramidase beta 1 like, pseudogene"
+ENSG00000215644,GCGR,glucagon receptor
+ENSG00000131979,GCH1,GTP cyclohydrolase 1
+ENSG00000137880,GCHFR,GTP cyclohydrolase I feedback regulator
+ENSG00000111846,GCNT2,glucosaminyl (N-acetyl) transferase 2 (I blood group)
+ENSG00000174500,GCSAM,germinal center associated signaling and motility
+ENSG00000164949,GEM,GTP binding protein overexpressed in skeletal muscle
+ENSG00000131459,GFPT2,glutamine--fructose-6-phosphate transaminase 2
+ENSG00000168546,GFRA2,GDNF family receptor alpha 2
+ENSG00000146013,GFRA3,GDNF family receptor alpha 3
+ENSG00000137563,GGH,gamma-glutamyl hydrolase
+ENSG00000259384,GH1,growth hormone 1
+ENSG00000131153,GINS2,GINS complex subunit 2
+ENSG00000152661,GJA1,gap junction protein alpha 1
+ENSG00000165474,GJB2,gap junction protein beta 2
+ENSG00000198814,GK,glycerol kinase
+ENSG00000102393,GLA,galactosidase alpha
+ENSG00000106415,GLCCI1,glucocorticoid induced 1
+ENSG00000186417,GLDN,gliomedin
+ENSG00000107249,GLIS3,GLIS family zinc finger 3
+ENSG00000112699,GMDS,"GDP-mannose 4,6-dehydratase"
+ENSG00000250903,GMDS-DT,GMDS divergent transcript
+ENSG00000112312,GMNN,geminin DNA replication inhibitor
+ENSG00000173540,GMPPB,GDP-mannose pyrophosphorylase B
+ENSG00000060558,GNA15,G protein subunit alpha 15
+ENSG00000141404,GNAL,G protein subunit alpha L
+ENSG00000156052,GNAQ,G protein subunit alpha q
+ENSG00000127588,GNG13,G protein subunit gamma 13
+ENSG00000168243,GNG4,G protein subunit gamma 4
+ENSG00000176533,GNG7,G protein subunit gamma 7
+ENSG00000167414,GNG8,G protein subunit gamma 8
+ENSG00000115523,GNLY,granulysin
+ENSG00000159289,GOLGA6A,golgin A6 family member A
+ENSG00000140478,GOLGA6D,golgin A6 family member D
+ENSG00000261649,GOLGA6L7,golgin A6 family like 7
+ENSG00000183629,GOLGA8G,golgin A8 family member G
+ENSG00000135052,GOLM1,golgi membrane protein 1
+ENSG00000169347,GP2,glycoprotein 2
+ENSG00000267265,GP6-AS1,GP6 antisense RNA 1
+ENSG00000138678,GPAT3,glycerol-3-phosphate acyltransferase 3
+ENSG00000125772,GPCPD1,glycerophosphocholine phosphodiesterase 1
+ENSG00000167588,GPD1,glycerol-3-phosphate dehydrogenase 1
+ENSG00000171723,GPHN,gephyrin
+ENSG00000136235,GPNMB,glycoprotein nmb
+ENSG00000187037,GPR141,G protein-coupled receptor 141
+ENSG00000154165,GPR15,G protein-coupled receptor 15
+ENSG00000173890,GPR160,G protein-coupled receptor 160
+ENSG00000166073,GPR176,G protein-coupled receptor 176
+ENSG00000170128,GPR25,G protein-coupled receptor 25
+ENSG00000126251,GPR42,G protein-coupled receptor 42
+ENSG00000111291,GPRC5D,G protein-coupled receptor class C group 5 member D
+ENSG00000233276,GPX1,glutathione peroxidase 1
+ENSG00000023171,GRAMD1B,GRAM domain containing 1B
+ENSG00000196208,GREB1,growth regulating estrogen receptor binding 1
+ENSG00000180875,GREM2,"gremlin 2, DAN family BMP antagonist"
+ENSG00000164418,GRIK2,glutamate ionotropic receptor kainate type subunit 2
+ENSG00000149403,GRIK4,glutamate ionotropic receptor kainate type subunit 4
+ENSG00000155974,GRIP1,glutamate receptor interacting protein 1
+ENSG00000100077,GRK3,G protein-coupled receptor kinase 3
+ENSG00000198873,GRK5,G protein-coupled receptor kinase 5
+ENSG00000226258,GRM7-AS3,GRM7 antisense RNA 3
+ENSG00000030582,GRN,granulin precursor
+ENSG00000134443,GRP,gastrin releasing peptide
+ENSG00000148180,GSN,gelsolin
+ENSG00000220377,GSTA8P,"glutathione S-transferase alpha 8, pseudogene"
+ENSG00000084207,GSTP1,glutathione S-transferase pi 1
+ENSG00000075218,GTSE1,G2 and S-phase expressed 1
+ENSG00000048545,GUCA1A,guanylate cyclase activator 1A
+ENSG00000214772,GUCY2C-AS1,GUCY2C antisense RNA 1
+ENSG00000183666,GUSBP1,GUSB pseudogene 1
+ENSG00000215158,GUSBP18,GUSB pseudogene 18
+ENSG00000197465,GYPE,glycophorin E (MNS blood group)
+ENSG00000100453,GZMB,granzyme B
+ENSG00000113088,GZMK,granzyme K
+ENSG00000124610,H1-1,"H1.1 linker histone, cluster member"
+ENSG00000184897,H1-10,H1.10 linker histone
+ENSG00000206417,H1-10-AS1,H1-10 antisense RNA 1
+ENSG00000187837,H1-2,"H1.2 linker histone, cluster member"
+ENSG00000124575,H1-3,"H1.3 linker histone, cluster member"
+ENSG00000168298,H1-4,"H1.4 linker histone, cluster member"
+ENSG00000184357,H1-5,"H1.5 linker histone, cluster member"
+ENSG00000277745,H2AB3,H2A.B variant histone 3
+ENSG00000196787,H2AC11,H2A clustered histone 11
+ENSG00000274997,H2AC12,H2A clustered histone 12
+ENSG00000196747,H2AC13,H2A clustered histone 13
+ENSG00000276368,H2AC14,H2A clustered histone 14
+ENSG00000276903,H2AC16,H2A clustered histone 16
+ENSG00000184270,H2AC21,H2A clustered histone 21
+ENSG00000180573,H2AC6,H2A clustered histone 6
+ENSG00000277075,H2AC8,H2A clustered histone 8
+ENSG00000188486,H2AX,H2A.X variant histone
+ENSG00000164032,H2AZ1,H2A.Z variant histone 1
+ENSG00000105968,H2AZ2,H2A.Z variant histone 2
+ENSG00000124635,H2BC11,H2B clustered histone 11
+ENSG00000273703,H2BC14,H2B clustered histone 14
+ENSG00000203814,H2BC18,H2B clustered histone 18
+ENSG00000276410,H2BC3,H2B clustered histone 3
+ENSG00000180596,H2BC4,H2B clustered histone 4
+ENSG00000158373,H2BC5,H2B clustered histone 5
+ENSG00000277224,H2BC7,H2B clustered histone 7
+ENSG00000275713,H2BC9,H2B clustered histone 9
+ENSG00000132475,H3-3B,H3.3 histone B
+ENSG00000273213,H3-7,H3.7 histone (putative)
+ENSG00000278828,H3C10,H3 clustered histone 10
+ENSG00000183598,H3C13,H3 clustered histone 13
+ENSG00000286522,H3C2,H3 clustered histone 2
+ENSG00000287080,H3C3,H3 clustered histone 3
+ENSG00000197409,H3C4,H3 clustered histone 4
+ENSG00000277775,H3C7,H3 clustered histone 7
+ENSG00000273983,H3C8,H3 clustered histone 8
+ENSG00000270433,H3P37,H3 histone pseudogene 37
+ENSG00000270276,H4C15,H4 clustered histone 15
+ENSG00000197061,H4C3,H4 clustered histone 3
+ENSG00000274618,H4C6,H4 clustered histone 6
+ENSG00000084110,HAL,histidine ammonia-lyase
+ENSG00000105697,HAMP,hepcidin antimicrobial peptide
+ENSG00000135077,HAVCR2,hepatitis A virus cellular receptor 2
+ENSG00000206172,HBA1,hemoglobin subunit alpha 1
+ENSG00000188536,HBA2,hemoglobin subunit alpha 2
+ENSG00000244734,HBB,hemoglobin subunit beta
+ENSG00000223609,HBD,hemoglobin subunit delta
+ENSG00000113070,HBEGF,heparin binding EGF like growth factor
+ENSG00000213934,HBG1,hemoglobin subunit gamma 1
+ENSG00000206177,HBM,hemoglobin subunit mu
+ENSG00000234129,HCCS-DT,HCCS divergent transcript
+ENSG00000048052,HDAC9,histone deacetylase 9
+ENSG00000115677,HDLBP,high density lipoprotein binding protein
+ENSG00000270379,HEATR9,HEAT repeat containing 9
+ENSG00000119969,HELLS,"helicase, lymphoid specific"
+ENSG00000188175,HEPACAM2,HEPACAM family member 2
+ENSG00000281909,HERC2P7,HERC2 pseudogene 7
+ENSG00000051108,HERPUD1,homocysteine inducible ER protein with ubiquitin like domain 1
+ENSG00000114315,HES1,hes family bHLH transcription factor 1
+ENSG00000188290,HES4,hes family bHLH transcription factor 4
+ENSG00000197921,HES5,hes family bHLH transcription factor 5
+ENSG00000019991,HGF,hepatocyte growth factor
+ENSG00000127946,HIP1,huntingtin interacting protein 1
+ENSG00000064393,HIPK2,homeodomain interacting protein kinase 2
+ENSG00000095951,HIVEP1,HIVEP zinc finger 1
+ENSG00000010818,HIVEP2,HIVEP zinc finger 2
+ENSG00000127124,HIVEP3,HIVEP zinc finger 3
+ENSG00000123485,HJURP,Holliday junction recognition protein
+ENSG00000168509,HJV,hemojuvelin BMP co-receptor
+ENSG00000179344,HLA-DQB1,"major histocompatibility complex, class II, DQ beta 1"
+ENSG00000232629,HLA-DQB2,"major histocompatibility complex, class II, DQ beta 2"
+ENSG00000198502,HLA-DRB5,"major histocompatibility complex, class II, DR beta 5"
+ENSG00000229391,HLA-DRB6,"major histocompatibility complex, class II, DR beta 6 (pseudogene)"
+ENSG00000183624,HMCES,"5-hydroxymethylcytosine binding, ES cell specific"
+ENSG00000137309,HMGA1,high mobility group AT-hook 1
+ENSG00000189403,HMGB1,high mobility group box 1
+ENSG00000132967,HMGB1P5,high mobility group box 1 pseudogene 5
+ENSG00000164104,HMGB2,high mobility group box 2
+ENSG00000029993,HMGB3,high mobility group box 3
+ENSG00000205581,HMGN1,high mobility group nucleosome binding domain 1
+ENSG00000198830,HMGN2,high mobility group nucleosomal binding domain 2
+ENSG00000072571,HMMR,hyaluronan mediated motility receptor
+ENSG00000100292,HMOX1,heme oxygenase 1
+ENSG00000241388,HNF1A-AS1,HNF1A antisense RNA 1
+ENSG00000139675,HNRNPA1L2,heterogeneous nuclear ribonucleoprotein A1 like 2
+ENSG00000224578,HNRNPA1L3,heterogeneous nuclear ribonucleoprotein A1 like 3
+ENSG00000197451,HNRNPAB,heterogeneous nuclear ribonucleoprotein A/B
+ENSG00000152413,HOMER1,homer scaffold protein 1
+ENSG00000106031,HOXA13,homeobox A13
+ENSG00000128645,HOXD1,homeobox D1
+ENSG00000257017,HP,haptoglobin
+ENSG00000164120,HPGD,15-hydroxyprostaglandin dehydrogenase
+ENSG00000163106,HPGDS,hematopoietic prostaglandin D synthase
+ENSG00000182601,HS3ST4,heparan sulfate-glucosamine 3-sulfotransferase 4
+ENSG00000176387,HSD11B2,hydroxysteroid 11-beta dehydrogenase 2
+ENSG00000080824,HSP90AA1,heat shock protein 90 alpha family class A member 1
+ENSG00000224411,HSP90AA2P,"heat shock protein 90 alpha family class A member 2, pseudogene"
+ENSG00000166598,HSP90B1,heat shock protein 90 beta family member 1
+ENSG00000044574,HSPA5,heat shock protein family A (Hsp70) member 5
+ENSG00000173110,HSPA6,heat shock protein family A (Hsp70) member 6
+ENSG00000225217,HSPA7,heat shock protein family A (Hsp70) member 7 (pseudogene)
+ENSG00000106211,HSPB1,heat shock protein family B (small) member 1
+ENSG00000236060,HSPB1P1,heat shock protein family B (small) member 1 pseudogene 1
+ENSG00000144381,HSPD1,heat shock protein family D (Hsp60) member 1
+ENSG00000270757,HSPE1-MOB4,HSPE1-MOB4 readthrough
+ENSG00000142798,HSPG2,heparan sulfate proteoglycan 2
+ENSG00000120694,HSPH1,heat shock protein family H (Hsp110) member 1
+ENSG00000166736,HTR3A,5-hydroxytryptamine receptor 3A
+ENSG00000142149,HUNK,hormonally up-regulated Neu-associated kinase
+ENSG00000122986,HVCN1,hydrogen voltage gated channel 1
+ENSG00000003147,ICA1,islet cell autoantigen 1
+ENSG00000090339,ICAM1,intercellular adhesion molecule 1
+ENSG00000163600,ICOS,inducible T cell costimulator
+ENSG00000125968,ID1,inhibitor of DNA binding 1
+ENSG00000117318,ID3,inhibitor of DNA binding 3
+ENSG00000131203,IDO1,"indoleamine 2,3-dioxygenase 1"
+ENSG00000188676,IDO2,"indoleamine 2,3-dioxygenase 2"
+ENSG00000162783,IER5,immediate early response 5
+ENSG00000188483,IER5L,immediate early response 5 like
+ENSG00000216490,IFI30,IFI30 lysosomal thiol reductase
+ENSG00000137959,IFI44L,interferon induced protein 44 like
+ENSG00000126709,IFI6,interferon alpha inducible protein 6
+ENSG00000119922,IFIT2,interferon induced protein with tetratricopeptide repeats 2
+ENSG00000119917,IFIT3,interferon induced protein with tetratricopeptide repeats 3
+ENSG00000185885,IFITM1,interferon induced transmembrane protein 1
+ENSG00000244242,IFITM10,interferon induced transmembrane protein 10
+ENSG00000188379,IFNA2,interferon alpha 2
+ENSG00000171855,IFNB1,interferon beta 1
+ENSG00000111537,IFNG,interferon gamma
+ENSG00000255733,IFNG-AS1,IFNG regulatory antisense RNA 1
+ENSG00000250325,IGBP1P4,IGBP1 pseudogene 4
+ENSG00000017427,IGF1,insulin like growth factor 1
+ENSG00000140443,IGF1R,insulin like growth factor 1 receptor
+ENSG00000136231,IGF2BP3,insulin like growth factor 2 mRNA binding protein 3
+ENSG00000115461,IGFBP5,insulin like growth factor binding protein 5
+ENSG00000163453,IGFBP7,insulin like growth factor binding protein 7
+ENSG00000204866,IGFL2,IGF like family member 2
+ENSG00000211895,IGHA1,immunoglobulin heavy constant alpha 1
+ENSG00000211890,IGHA2,immunoglobulin heavy constant alpha 2 (A2m marker)
+ENSG00000211898,IGHD,immunoglobulin heavy constant delta
+ENSG00000211891,IGHE,immunoglobulin heavy constant epsilon
+ENSG00000211896,IGHG1,immunoglobulin heavy constant gamma 1 (G1m marker)
+ENSG00000211893,IGHG2,immunoglobulin heavy constant gamma 2 (G2m marker)
+ENSG00000211897,IGHG3,immunoglobulin heavy constant gamma 3 (G3m marker)
+ENSG00000211892,IGHG4,immunoglobulin heavy constant gamma 4 (G4m marker)
+ENSG00000253755,IGHGP,immunoglobulin heavy constant gamma P (non-functional)
+ENSG00000211904,IGHJ2,immunoglobulin heavy joining 2
+ENSG00000242887,IGHJ3,immunoglobulin heavy joining 3
+ENSG00000240041,IGHJ4,immunoglobulin heavy joining 4
+ENSG00000242472,IGHJ5,immunoglobulin heavy joining 5
+ENSG00000211900,IGHJ6,immunoglobulin heavy joining 6
+ENSG00000211899,IGHM,immunoglobulin heavy constant mu
+ENSG00000254174,IGHV1-12,immunoglobulin heavy variable 1-12 (pseudogene)
+ENSG00000253709,IGHV1-14,immunoglobulin heavy variable 1-14 (pseudogene)
+ENSG00000254046,IGHV1-17,immunoglobulin heavy variable 1-17 (pseudogene)
+ENSG00000211945,IGHV1-18,immunoglobulin heavy variable 1-18
+ENSG00000211950,IGHV1-24,immunoglobulin heavy variable 1-24
+ENSG00000211935,IGHV1-3,immunoglobulin heavy variable 1-3
+ENSG00000211961,IGHV1-45,immunoglobulin heavy variable 1-45
+ENSG00000211962,IGHV1-46,immunoglobulin heavy variable 1-46
+ENSG00000211973,IGHV1-69,immunoglobulin heavy variable 1-69
+ENSG00000280411,IGHV1-69D,immunoglobulin heavy variable 1-69D
+ENSG00000270505,IGHV1OR15-1,immunoglobulin heavy variable 1/OR15-1 (non-functional)
+ENSG00000259337,IGHV1OR15-2,immunoglobulin heavy variable 1/OR15-2 (pseudogene)
+ENSG00000270356,IGHV1OR15-4,immunoglobulin heavy variable 1/OR15-4 (pseudogene)
+ENSG00000188403,IGHV1OR15-9,immunoglobulin heavy variable 1/OR15-9 (non-functional)
+ENSG00000261704,IGHV1OR16-1,immunoglobulin heavy variable 1/OR16-1 (pseudogene)
+ENSG00000260048,IGHV1OR16-3,immunoglobulin heavy variable 1/OR16-3 (pseudogene)
+ENSG00000277282,IGHV1OR21-1,immunoglobulin heavy variable 1/OR21-1 (non-functional)
+ENSG00000211951,IGHV2-26,immunoglobulin heavy variable 2-26
+ENSG00000211974,IGHV2-70D,immunoglobulin heavy variable 2-70D
+ENSG00000211941,IGHV3-11,immunoglobulin heavy variable 3-11
+ENSG00000211942,IGHV3-13,immunoglobulin heavy variable 3-13
+ENSG00000211943,IGHV3-15,immunoglobulin heavy variable 3-15
+ENSG00000211944,IGHV3-16,immunoglobulin heavy variable 3-16 (non-functional)
+ENSG00000253883,IGHV3-19,immunoglobulin heavy variable 3-19 (pseudogene)
+ENSG00000211946,IGHV3-20,immunoglobulin heavy variable 3-20
+ENSG00000211947,IGHV3-21,immunoglobulin heavy variable 3-21
+ENSG00000253957,IGHV3-22,immunoglobulin heavy variable 3-22 (pseudogene)
+ENSG00000270550,IGHV3-30,immunoglobulin heavy variable 3-30
+ENSG00000211955,IGHV3-33,immunoglobulin heavy variable 3-33
+ENSG00000211957,IGHV3-35,immunoglobulin heavy variable 3-35 (non-functional)
+ENSG00000211958,IGHV3-38,immunoglobulin heavy variable 3-38 (non-functional)
+ENSG00000232216,IGHV3-43,immunoglobulin heavy variable 3-43
+ENSG00000211964,IGHV3-48,immunoglobulin heavy variable 3-48
+ENSG00000211965,IGHV3-49,immunoglobulin heavy variable 3-49
+ENSG00000253545,IGHV3-52,immunoglobulin heavy variable 3-52 (pseudogene)
+ENSG00000253763,IGHV3-6,immunoglobulin heavy variable 3-6 (pseudogene)
+ENSG00000253132,IGHV3-62,immunoglobulin heavy variable 3-62 (pseudogene)
+ENSG00000282639,IGHV3-64D,immunoglobulin heavy variable 3-64D
+ENSG00000253209,IGHV3-65,immunoglobulin heavy variable 3-65 (pseudogene)
+ENSG00000211972,IGHV3-66,immunoglobulin heavy variable 3-66
+ENSG00000211938,IGHV3-7,immunoglobulin heavy variable 3-7
+ENSG00000254056,IGHV3-71,immunoglobulin heavy variable 3-71 (pseudogene)
+ENSG00000211976,IGHV3-73,immunoglobulin heavy variable 3-73
+ENSG00000224650,IGHV3-74,immunoglobulin heavy variable 3-74
+ENSG00000259490,IGHV3OR15-7,immunoglobulin heavy variable 3/OR15-7 (pseudogene)
+ENSG00000233732,IGHV3OR16-10,immunoglobulin heavy variable 3/OR16-10 (non-functional)
+ENSG00000271178,IGHV3OR16-13,immunoglobulin heavy variable 3/OR16-13 (non-functional)
+ENSG00000261834,IGHV3OR16-15,immunoglobulin heavy variable 3/OR16-15 (pseudogene)
+ENSG00000271620,IGHV3OR16-7,immunoglobulin heavy variable 3/OR16-7 (pseudogene)
+ENSG00000271130,IGHV3OR16-8,immunoglobulin heavy variable 3/OR16-8 (non-functional)
+ENSG00000270472,IGHV3OR16-9,immunoglobulin heavy variable 3/OR16-9 (non-functional)
+ENSG00000211952,IGHV4-28,immunoglobulin heavy variable 4-28
+ENSG00000231475,IGHV4-30-2,immunoglobulin heavy variable 4-30-2
+ENSG00000211956,IGHV4-34,immunoglobulin heavy variable 4-34
+ENSG00000211959,IGHV4-39,immunoglobulin heavy variable 4-39
+ENSG00000254395,IGHV4-55,immunoglobulin heavy variable 4-55 (pseudogene)
+ENSG00000211970,IGHV4-61,immunoglobulin heavy variable 4-61
+ENSG00000259261,IGHV4OR15-8,immunoglobulin heavy variable 4/OR15-8 (non-functional)
+ENSG00000282651,IGHV5-10-1,immunoglobulin heavy variable 5-10-1
+ENSG00000211966,IGHV5-51,immunoglobulin heavy variable 5-51
+ENSG00000211978,IGHV5-78,immunoglobulin heavy variable 5-78 (pseudogene)
+ENSG00000211933,IGHV6-1,immunoglobulin heavy variable 6-1
+ENSG00000254326,IGHV7-27,immunoglobulin heavy variable 7-27 (pseudogene)
+ENSG00000282122,IGHV7-4-1,immunoglobulin heavy variable 7-4-1
+ENSG00000211979,IGHV7-81,immunoglobulin heavy variable 7-81 (non-functional)
+ENSG00000254215,IGHVIII-11-1,immunoglobulin heavy variable (III)-11-1 (pseudogene)
+ENSG00000211592,IGKC,immunoglobulin kappa constant
+ENSG00000211595,IGKJ3,immunoglobulin kappa joining 3
+ENSG00000211594,IGKJ4,immunoglobulin kappa joining 4
+ENSG00000211593,IGKJ5,immunoglobulin kappa joining 5
+ENSG00000243290,IGKV1-12,immunoglobulin kappa variable 1-12
+ENSG00000253497,IGKV1-13,immunoglobulin kappa variable 1-13
+ENSG00000239862,IGKV1-37,immunoglobulin kappa variable 1-37 (non-functional)
+ENSG00000242371,IGKV1-39,immunoglobulin kappa variable 1-39
+ENSG00000243466,IGKV1-5,immunoglobulin kappa variable 1-5
+ENSG00000239855,IGKV1-6,immunoglobulin kappa variable 1-6
+ENSG00000241755,IGKV1-9,immunoglobulin kappa variable 1-9
+ENSG00000278857,IGKV1D-12,immunoglobulin kappa variable 1D-12
+ENSG00000276566,IGKV1D-13,immunoglobulin kappa variable 1D-13
+ENSG00000241244,IGKV1D-16,immunoglobulin kappa variable 1D-16
+ENSG00000242766,IGKV1D-17,immunoglobulin kappa variable 1D-17
+ENSG00000224607,IGKV1D-27,immunoglobulin kappa variable 1D-27 (pseudogene)
+ENSG00000239975,IGKV1D-33,immunoglobulin kappa variable 1D-33
+ENSG00000250036,IGKV1D-37,immunoglobulin kappa variable 1D-37 (non-functional)
+ENSG00000251546,IGKV1D-39,immunoglobulin kappa variable 1D-39
+ENSG00000211633,IGKV1D-42,immunoglobulin kappa variable 1D-42 (non-functional)
+ENSG00000242580,IGKV1D-43,immunoglobulin kappa variable 1D-43
+ENSG00000231292,IGKV1OR2-108,immunoglobulin kappa variable 1/OR2-108 (non-functional)
+ENSG00000270999,IGKV1OR2-118,immunoglobulin kappa variable 1/OR2-118 (pseudogene)
+ENSG00000230481,IGKV1OR22-5,immunoglobulin kappa variable 1/OR22-5 (pseudogene)
+ENSG00000253278,IGKV2-10,immunoglobulin kappa variable 2-10 (pseudogene)
+ENSG00000254157,IGKV2-18,immunoglobulin kappa variable 2-18 (pseudogene)
+ENSG00000241294,IGKV2-24,immunoglobulin kappa variable 2-24
+ENSG00000254098,IGKV2-26,immunoglobulin kappa variable 2-26 (pseudogene)
+ENSG00000243238,IGKV2-30,immunoglobulin kappa variable 2-30
+ENSG00000273962,IGKV2-40,immunoglobulin kappa variable 2-40
+ENSG00000241566,IGKV2D-24,immunoglobulin kappa variable 2D-24 (non-functional)
+ENSG00000211623,IGKV2D-26,immunoglobulin kappa variable 2D-26
+ENSG00000242534,IGKV2D-28,immunoglobulin kappa variable 2D-28
+ENSG00000243264,IGKV2D-29,immunoglobulin kappa variable 2D-29
+ENSG00000239571,IGKV2D-30,immunoglobulin kappa variable 2D-30
+ENSG00000251039,IGKV2D-40,immunoglobulin kappa variable 2D-40
+ENSG00000253691,IGKV2OR22-4,immunoglobulin kappa variable 2/OR22-4 (pseudogene)
+ENSG00000244437,IGKV3-15,immunoglobulin kappa variable 3-15
+ENSG00000239951,IGKV3-20,immunoglobulin kappa variable 3-20
+ENSG00000243063,IGKV3-7,immunoglobulin kappa variable 3-7 (non-functional)
+ENSG00000211632,IGKV3D-11,immunoglobulin kappa variable 3D-11
+ENSG00000224041,IGKV3D-15,immunoglobulin kappa variable 3D-15
+ENSG00000211625,IGKV3D-20,immunoglobulin kappa variable 3D-20
+ENSG00000228325,IGKV3D-7,immunoglobulin kappa variable 3D-7
+ENSG00000233999,IGKV3OR2-268,immunoglobulin kappa variable 3/OR2-268 (non-functional)
+ENSG00000211598,IGKV4-1,immunoglobulin kappa variable 4-1
+ENSG00000211599,IGKV5-2,immunoglobulin kappa variable 5-2
+ENSG00000211611,IGKV6-21,immunoglobulin kappa variable 6-21 (non-functional)
+ENSG00000225523,IGKV6D-21,immunoglobulin kappa variable 6D-21 (non-functional)
+ENSG00000211626,IGKV6D-41,immunoglobulin kappa variable 6D-41 (non-functional)
+ENSG00000197794,IGKV7-3,immunoglobulin kappa variable 7-3 (pseudogene)
+ENSG00000211675,IGLC1,immunoglobulin lambda constant 1
+ENSG00000211677,IGLC2,immunoglobulin lambda constant 2
+ENSG00000211679,IGLC3,immunoglobulin lambda constant 3 (Kern-Oz+ marker)
+ENSG00000254030,IGLC5,immunoglobulin lambda constant 5 (pseudogene)
+ENSG00000222037,IGLC6,immunoglobulin lambda constant 6
+ENSG00000211685,IGLC7,immunoglobulin lambda constant 7
+ENSG00000211676,IGLJ2,immunoglobulin lambda joining 2
+ENSG00000211678,IGLJ3,immunoglobulin lambda joining 3
+ENSG00000128322,IGLL1,immunoglobulin lambda like polypeptide 1
+ENSG00000254709,IGLL5,immunoglobulin lambda like polypeptide 5
+ENSG00000211653,IGLV1-40,immunoglobulin lambda variable 1-40
+ENSG00000253818,IGLV1-41,immunoglobulin lambda variable 1-41 (pseudogene)
+ENSG00000211651,IGLV1-44,immunoglobulin lambda variable 1-44
+ENSG00000211648,IGLV1-47,immunoglobulin lambda variable 1-47
+ENSG00000211645,IGLV1-50,immunoglobulin lambda variable 1-50 (non-functional)
+ENSG00000211644,IGLV1-51,immunoglobulin lambda variable 1-51
+ENSG00000211642,IGLV10-54,immunoglobulin lambda variable 10-54
+ENSG00000211668,IGLV2-11,immunoglobulin lambda variable 2-11
+ENSG00000211666,IGLV2-14,immunoglobulin lambda variable 2-14
+ENSG00000211664,IGLV2-18,immunoglobulin lambda variable 2-18
+ENSG00000211660,IGLV2-23,immunoglobulin lambda variable 2-23
+ENSG00000253451,IGLV2-28,immunoglobulin lambda variable 2-28 (pseudogene)
+ENSG00000253120,IGLV2-34,immunoglobulin lambda variable 2-34 (pseudogene)
+ENSG00000253234,IGLV2-5,immunoglobulin lambda variable 2-5 (pseudogene)
+ENSG00000278196,IGLV2-8,immunoglobulin lambda variable 2-8
+ENSG00000211673,IGLV3-1,immunoglobulin lambda variable 3-1
+ENSG00000211669,IGLV3-10,immunoglobulin lambda variable 3-10
+ENSG00000211667,IGLV3-12,immunoglobulin lambda variable 3-12
+ENSG00000211665,IGLV3-16,immunoglobulin lambda variable 3-16
+ENSG00000211663,IGLV3-19,immunoglobulin lambda variable 3-19
+ENSG00000211662,IGLV3-21,immunoglobulin lambda variable 3-21
+ENSG00000211661,IGLV3-22,immunoglobulin lambda variable 3-22
+ENSG00000211659,IGLV3-25,immunoglobulin lambda variable 3-25
+ENSG00000211658,IGLV3-27,immunoglobulin lambda variable 3-27
+ENSG00000211657,IGLV3-32,immunoglobulin lambda variable 3-32 (non-functional)
+ENSG00000253448,IGLV3-6,immunoglobulin lambda variable 3-6 (pseudogene)
+ENSG00000211670,IGLV3-9,immunoglobulin lambda variable 3-9
+ENSG00000211672,IGLV4-3,immunoglobulin lambda variable 4-3
+ENSG00000211639,IGLV4-60,immunoglobulin lambda variable 4-60
+ENSG00000211637,IGLV4-69,immunoglobulin lambda variable 4-69
+ENSG00000211654,IGLV5-37,immunoglobulin lambda variable 5-37
+ENSG00000211650,IGLV5-45,immunoglobulin lambda variable 5-45
+ENSG00000211647,IGLV5-48,immunoglobulin lambda variable 5-48 (non-functional)
+ENSG00000211643,IGLV5-52,immunoglobulin lambda variable 5-52
+ENSG00000211640,IGLV6-57,immunoglobulin lambda variable 6-57
+ENSG00000253631,IGLV7-35,immunoglobulin lambda variable 7-35 (pseudogene)
+ENSG00000211652,IGLV7-43,immunoglobulin lambda variable 7-43
+ENSG00000211649,IGLV7-46,immunoglobulin lambda variable 7-46
+ENSG00000211638,IGLV8-61,immunoglobulin lambda variable 8-61
+ENSG00000223350,IGLV9-49,immunoglobulin lambda variable 9-49
+ENSG00000253239,IGLVI-70,immunoglobulin lambda variable (I)-70 (pseudogene)
+ENSG00000117154,IGSF21,immunoglobin superfamily member 21
+ENSG00000030419,IKZF2,IKAROS family zinc finger 2
+ENSG00000136634,IL10,interleukin 10
+ENSG00000081985,IL12RB2,interleukin 12 receptor subunit beta 2
+ENSG00000169194,IL13,interleukin 13
+ENSG00000112115,IL17A,interleukin 17A
+ENSG00000124391,IL17C,interleukin 17C
+ENSG00000112116,IL17F,interleukin 17F
+ENSG00000056736,IL17RB,interleukin 17 receptor B
+ENSG00000125538,IL1B,interleukin 1 beta
+ENSG00000115594,IL1R1,interleukin 1 receptor type 1
+ENSG00000115590,IL1R2,interleukin 1 receptor type 2
+ENSG00000115602,IL1RL1,interleukin 1 receptor like 1
+ENSG00000136689,IL1RN,interleukin 1 receptor antagonist
+ENSG00000109471,IL2,interleukin 2
+ENSG00000138684,IL21,interleukin 21
+ENSG00000127318,IL22,interleukin 22
+ENSG00000110944,IL23A,interleukin 23 subunit alpha
+ENSG00000111536,IL26,interleukin 26
+ENSG00000134460,IL2RA,interleukin 2 receptor subunit alpha
+ENSG00000164399,IL3,interleukin 3
+ENSG00000204671,IL31,interleukin 31
+ENSG00000113520,IL4,interleukin 4
+ENSG00000104951,IL4I1,interleukin 4 induced 1
+ENSG00000113525,IL5,interleukin 5
+ENSG00000136244,IL6,interleukin 6
+ENSG00000134352,IL6ST,interleukin 6 cytokine family signal transducer
+ENSG00000168685,IL7R,interleukin 7 receptor
+ENSG00000145839,IL9,interleukin 9
+ENSG00000270269,IMMP1LP1,inner mitochondrial membrane peptidase subunit 1 pseudogene 1
+ENSG00000184903,IMMP2L,inner mitochondrial membrane peptidase subunit 2
+ENSG00000122641,INHBA,inhibin subunit beta A
+ENSG00000224116,INHBA-AS1,INHBA antisense RNA 1
+ENSG00000241644,INMT,indolethylamine N-methyltransferase
+ENSG00000109452,INPP4B,inositol polyphosphate-4-phosphatase type II B
+ENSG00000068383,INPP5A,inositol polyphosphate-5-phosphatase A
+ENSG00000198825,INPP5F,inositol polyphosphate-5-phosphatase F
+ENSG00000171105,INSR,insulin receptor
+ENSG00000119509,INVS,inversin
+ENSG00000130518,IQCN,IQ motif containing N
+ENSG00000120645,IQSEC3,IQ motif and Sec7 domain ArfGEF 3
+ENSG00000118308,IRAG2,"inositol 1,4,5-triphosphate receptor associated 2"
+ENSG00000134070,IRAK2,interleukin 1 receptor associated kinase 2
+ENSG00000090376,IRAK3,interleukin 1 receptor associated kinase 3
+ENSG00000137265,IRF4,interferon regulatory factor 4
+ENSG00000140968,IRF8,interferon regulatory factor 8
+ENSG00000213949,ITGA1,integrin subunit alpha 1
+ENSG00000164171,ITGA2,integrin subunit alpha 2
+ENSG00000091409,ITGA6,integrin subunit alpha 6
+ENSG00000077943,ITGA8,integrin subunit alpha 8
+ENSG00000156886,ITGAD,integrin subunit alpha D
+ENSG00000140678,ITGAX,integrin subunit alpha X
+ENSG00000105855,ITGB8,integrin subunit beta 8
+ENSG00000113263,ITK,IL2 inducible T cell kinase
+ENSG00000135916,ITM2C,integral membrane protein 2C
+ENSG00000205726,ITSN1,intersectin 1
+ENSG00000102221,JADE3,jade family PHD finger 3
+ENSG00000008083,JARID2,jumonji and AT-rich interaction domain containing 2
+ENSG00000153814,JAZF1,JAZF zinc finger 1
+ENSG00000132465,JCHAIN,joining chain of multimeric IgA and IgM
+ENSG00000152409,JMY,"junction mediating and regulatory protein, p53 cofactor"
+ENSG00000167476,JSRP1,junctional sarcoplasmic reticulum protein 1
+ENSG00000177606,JUN,"Jun proto-oncogene, AP-1 transcription factor subunit"
+ENSG00000130522,JUND,"JunD proto-oncogene, AP-1 transcription factor subunit"
+ENSG00000107104,KANK1,KN motif and ankyrin repeat domains 1
+ENSG00000189337,KAZN,"kazrin, periplakin interacting protein"
+ENSG00000162975,KCNF1,potassium voltage-gated channel modifier subfamily F member 1
+ENSG00000185774,KCNIP4,potassium voltage-gated channel interacting protein 4
+ENSG00000280650,KCNIP4-IT1,KCNIP4 intronic transcript 1
+ENSG00000156113,KCNMA1,potassium calcium-activated channel subfamily M alpha 1
+ENSG00000237978,KCNMB2-AS1,KCNMB2 antisense RNA 1
+ENSG00000269821,KCNQ1OT1,KCNQ1 opposite strand/antisense transcript 1
+ENSG00000184156,KCNQ3,potassium voltage-gated channel subfamily Q member 3
+ENSG00000185760,KCNQ5,potassium voltage-gated channel subfamily Q member 5
+ENSG00000243335,KCTD7,potassium channel tetramerization domain containing 7
+ENSG00000136240,KDELR2,KDEL endoplasmic reticulum protein retention receptor 2
+ENSG00000112232,KHDRBS2,"KH RNA binding domain containing, signal transduction associated 2"
+ENSG00000122548,KIAA0087,KIAA0087 lncRNA
+ENSG00000185261,KIAA0825,KIAA0825
+ENSG00000232766,KIAA1143P2,KIAA1143 pseudogene 2
+ENSG00000120549,KIAA1217,KIAA1217
+ENSG00000138160,KIF11,kinesin family member 11
+ENSG00000137177,KIF13A,kinesin family member 13A
+ENSG00000197892,KIF13B,kinesin family member 13B
+ENSG00000118193,KIF14,kinesin family member 14
+ENSG00000112984,KIF20A,kinesin family member 20A
+ENSG00000079616,KIF22,kinesin family member 22
+ENSG00000137807,KIF23,kinesin family member 23
+ENSG00000229921,KIF25-AS1,KIF25 antisense RNA 1
+ENSG00000142945,KIF2C,kinesin family member 2C
+ENSG00000231079,KIF5C-AS1,KIF5C antisense RNA 1
+ENSG00000149571,KIRREL3,kirre like nephrin family adhesion molecule 3
+ENSG00000116014,KISS1R,KISS1 receptor
+ENSG00000157404,KIT,"KIT proto-oncogene, receptor tyrosine kinase"
+ENSG00000127528,KLF2,KLF transcription factor 2
+ENSG00000136826,KLF4,KLF transcription factor 4
+ENSG00000197705,KLHL14,kelch like family member 14
+ENSG00000119771,KLHL29,kelch like family member 29
+ENSG00000172578,KLHL6,kelch like family member 6
+ENSG00000167748,KLK1,kallikrein 1
+ENSG00000197588,KLKP1,kallikrein pseudogene 1
+ENSG00000134545,KLRC1,killer cell lectin like receptor C1
+ENSG00000205809,KLRC2,killer cell lectin like receptor C2
+ENSG00000205810,KLRC3,killer cell lectin like receptor C3
+ENSG00000255819,KLRC4-KLRK1,KLRC4-KLRK1 readthrough
+ENSG00000256797,KLRF2,killer cell lectin like receptor F2
+ENSG00000245648,KLRK1-AS1,KLRK1 antisense RNA 1
+ENSG00000137812,KNL1,kinetochore scaffold 1
+ENSG00000182481,KPNA2,karyopherin subunit alpha 2
+ENSG00000184619,KRABD2,KRAB domain containing 2
+ENSG00000167768,KRT1,keratin 1
+ENSG00000128422,KRT17,keratin 17
+ENSG00000215606,KRT18P35,keratin 18 pseudogene 35
+ENSG00000171345,KRT19,keratin 19
+ENSG00000205426,KRT81,keratin 81
+ENSG00000161849,KRT84,keratin 84
+ENSG00000170442,KRT86,keratin 86
+ENSG00000212721,KRTAP4-11,keratin associated protein 4-11
+ENSG00000115919,KYNU,kynureninase
+ENSG00000154655,L3MBTL4,L3MBTL histone methyl-lysine binding protein 4
+ENSG00000089692,LAG3,lymphocyte activating 3
+ENSG00000196569,LAMA2,laminin subunit alpha 2
+ENSG00000125869,LAMP5,lysosomal associated membrane protein family member 5
+ENSG00000133424,LARGE1,LARGE xylosyl- and glucuronyltransferase 1
+ENSG00000148346,LCN2,lipocalin 2
+ENSG00000169744,LDB2,LIM domain binding 2
+ENSG00000179241,LDLRAD3,low density lipoprotein receptor class A domain containing 3
+ENSG00000168675,LDLRAD4,low density lipoprotein receptor class A domain containing 4
+ENSG00000138795,LEF1,lymphoid enhancer binding factor 1
+ENSG00000100097,LGALS1,galectin 1
+ENSG00000100079,LGALS2,galectin 2
+ENSG00000131981,LGALS3,galectin 3
+ENSG00000119862,LGALSL,galectin like
+ENSG00000223935,LGALSL-DT,LGALSL divergent transcript
+ENSG00000100600,LGMN,legumain
+ENSG00000183722,LHFPL6,LHFPL tetraspan subfamily member 6
+ENSG00000128342,LIF,LIF interleukin 6 family cytokine
+ENSG00000239961,LILRA4,leukocyte immunoglobulin like receptor A4
+ENSG00000186818,LILRB4,leukocyte immunoglobulin like receptor B4
+ENSG00000203896,LIME1,Lck interacting transmembrane adaptor 1
+ENSG00000231721,LINC-PINT,"long intergenic non-protein coding RNA, p53 induced transcript"
+ENSG00000231535,LINC00278,long intergenic non-protein coding RNA 278
+ENSG00000236790,LINC00299,long intergenic non-protein coding RNA 299
+ENSG00000230923,LINC00309,long intergenic non-protein coding RNA 309
+ENSG00000235660,LINC00345,long intergenic non-protein coding RNA 345
+ENSG00000231428,LINC00396,long intergenic non-protein coding RNA 396
+ENSG00000177338,LINC00469,long intergenic non-protein coding RNA 469
+ENSG00000230876,LINC00486,long intergenic non-protein coding RNA 486
+ENSG00000227036,LINC00511,long intergenic non-protein coding RNA 511
+ENSG00000233559,LINC00513,long intergenic non-protein coding RNA 513
+ENSG00000235770,LINC00607,long intergenic non-protein coding RNA 607
+ENSG00000186369,SERTAD4BP,"SERTA domain containing 4B, pseudogene"
+ENSG00000255494,LINC00681,long intergenic non-protein coding RNA 681
+ENSG00000230891,LINC00692,long intergenic non-protein coding RNA 692
+ENSG00000203721,LINC00862,long intergenic non-protein coding RNA 862
+ENSG00000241163,LINC00877,long intergenic non-protein coding RNA 877
+ENSG00000233093,LINC00892,long intergenic non-protein coding RNA 892
+ENSG00000267586,LINC00907,long intergenic non-protein coding RNA 907
+ENSG00000247982,LINC00926,long intergenic non-protein coding RNA 926
+ENSG00000230426,LINC01036,long intergenic non-protein coding RNA 1036
+ENSG00000235366,LINC01055,long intergenic non-protein coding RNA 1055
+ENSG00000251442,LOC101928893,uncharacterized LOC101928893
+ENSG00000175772,LINC01106,long intergenic non-protein coding RNA 1106
+ENSG00000237667,LINC01115,long intergenic non-protein coding RNA 1115
+ENSG00000215808,LINC01139,long intergenic non-protein coding RNA 1139
+ENSG00000261082,LINC01228,long intergenic non-protein coding RNA 1228
+ENSG00000260876,LINC01229,long intergenic non-protein coding RNA 1229
+ENSG00000228262,LINC01317,long intergenic non-protein coding RNA 1317
+ENSG00000281327,LOC124901020,uncharacterized LOC124901020
+ENSG00000230817,LINC01362,long intergenic non-protein coding RNA 1362
+ENSG00000270164,LINC01480,long intergenic non-protein coding RNA 1480
+ENSG00000254211,LINC01485,long intergenic non-protein coding RNA 1485
+ENSG00000229613,LINC01501,long intergenic non-protein coding RNA 1501
+ENSG00000234323,LINC01505,long intergenic non-protein coding RNA 1505
+ENSG00000261008,LINC01572,long intergenic non-protein coding RNA 1572
+ENSG00000205293,LINC01602,long intergenic non-protein coding RNA 1602
+ENSG00000257242,LINC01619,long intergenic non-protein coding RNA 1619
+ENSG00000230133,LINC01721,long intergenic non-protein coding RNA 1721
+ENSG00000233008,LINC01725,long intergenic non-protein coding RNA 1725
+ENSG00000233154,LINC01762,long intergenic non-protein coding RNA 1762
+ENSG00000234184,LINC01781,long intergenic non-protein coding RNA 1781
+ENSG00000226320,LINC01811,long intergenic non-protein coding RNA 1811
+ENSG00000229621,LINC01822,long intergenic non-protein coding RNA 1822
+ENSG00000236780,LINC01829,long intergenic non-protein coding RNA 1829
+ENSG00000253311,LINC01847,long intergenic non-protein coding RNA 1847
+ENSG00000224137,LINC01857,long intergenic non-protein coding RNA 1857
+ENSG00000226383,LINC01876,long intergenic non-protein coding RNA 1876
+ENSG00000234663,LINC01934,long intergenic non-protein coding RNA 1934
+ENSG00000280721,LINC01943,long intergenic non-protein coding RNA 1943
+ENSG00000241544,LINC02029,long intergenic non-protein coding RNA 2029
+ENSG00000254101,LINC02055,long intergenic non-protein coding RNA 2055
+ENSG00000253490,LINC02099,long intergenic non-protein coding RNA 2099
+ENSG00000271334,LINC02104,long intergenic non-protein coding RNA 2104
+ENSG00000261231,LINC02133,long intergenic non-protein coding RNA 2133
+ENSG00000235385,LINC02154,long intergenic non-protein coding RNA 2154
+ENSG00000236481,LINC02195,long intergenic non-protein coding RNA 2195
+ENSG00000249662,LINC02218,long intergenic non-protein coding RNA 2218
+ENSG00000276778,LINC02227,long intergenic non-protein coding RNA 2227
+ENSG00000258859,LINC02296,long intergenic non-protein coding RNA 2296
+ENSG00000258404,LINC02320,long intergenic non-protein coding RNA 2320
+ENSG00000258556,LINC02322,long intergenic non-protein coding RNA 2322
+ENSG00000258733,LINC02328,long intergenic non-protein coding RNA 2328
+ENSG00000258770,LINC02330,long intergenic non-protein coding RNA 2330
+ENSG00000283314,LINC02357,long intergenic non-protein coding RNA 2357
+ENSG00000249096,LINC02362,long intergenic non-protein coding RNA 2362
+ENSG00000251301,LINC02384,long intergenic non-protein coding RNA 2384
+ENSG00000257259,LINC02388,long intergenic non-protein coding RNA 2388
+ENSG00000205056,LINC02397,long intergenic non-protein coding RNA 2397
+ENSG00000271538,LINC02427,long intergenic non-protein coding RNA 2427
+ENSG00000256039,LINC02446,long intergenic non-protein coding RNA 2446
+ENSG00000283052,LINC02456,long intergenic non-protein coding RNA 2456
+ENSG00000251129,LINC02506,long intergenic non-protein coding RNA 2506
+ENSG00000226194,LINC02519,long intergenic non-protein coding RNA 2519
+ENSG00000235142,LINC02532,long intergenic non-protein coding RNA 2532
+ENSG00000230943,LINC02541,long intergenic non-protein coding RNA 2541
+ENSG00000226453,LINC02542,long intergenic non-protein coding RNA 2542
+ENSG00000271584,LINC02550,long intergenic non-protein coding RNA 2550
+ENSG00000233858,LINC02599,long intergenic non-protein coding RNA 2599
+ENSG00000232591,LINC02642,long intergenic non-protein coding RNA 2642
+ENSG00000215244,LINC02649,long intergenic non-protein coding RNA 2649
+ENSG00000175779,LINC02694,long intergenic non-protein coding RNA 2694
+ENSG00000245522,LINC02709,long intergenic non-protein coding RNA 2709
+ENSG00000273409,LINC02712,long intergenic non-protein coding RNA 2712
+ENSG00000255382,LINC02734,long intergenic non-protein coding RNA 2734
+ENSG00000284237,LINC02767,long intergenic non-protein coding RNA 2767
+ENSG00000237980,LINC02773,long intergenic non-protein coding RNA 2773
+ENSG00000258100,LINC02823,long intergenic non-protein coding RNA 2823
+ENSG00000254119,LINC02842,long intergenic non-protein coding RNA 2842
+ENSG00000236039,LINC02889,long intergenic non-protein coding RNA 2889
+ENSG00000253182,LINC02948,long intergenic non-protein coding RNA 2948
+ENSG00000249364,LINC02997,long intergenic non-protein coding RNA 2997
+ENSG00000250564,LINC02999,long intergenic non-protein coding RNA 2999
+ENSG00000232310,LINC03002,long intergenic non-protein coding RNA 3002
+ENSG00000227544,LINC03013,long intergenic non-protein coding RNA 3013
+ENSG00000254584,LINC03031,long intergenic non-protein coding RNA 3031
+ENSG00000169783,LINGO1,leucine rich repeat and Ig domain containing 1
+ENSG00000174482,LINGO2,leucine rich repeat and Ig domain containing 2
+ENSG00000251513,LIX1-AS1,LIX1 and RIOK2 antisense RNA 1
+ENSG00000074695,LMAN1,"lectin, mannose binding 1"
+ENSG00000160789,LMNA,lamin A/C
+ENSG00000113368,LMNB1,lamin B1
+ENSG00000135363,LMO2,LIM domain only 2
+ENSG00000136944,LMX1B,LIM homeobox transcription factor 1 beta
+ENSG00000245552,LNCRNA-IUR,lncRNA imatinib upregulated
+ENSG00000198121,LPAR1,lysophosphatidic acid receptor 1
+ENSG00000175445,LPL,lipoprotein lipase
+ENSG00000145012,LPP,LIM domain containing preferred translocation partner in lipoma
+ENSG00000144749,LRIG1,leucine rich repeats and immunoglobulin like domains 1
+ENSG00000148655,LRMDA,leucine rich melanocyte differentiation associated
+ENSG00000162494,LRRC38,leucine rich repeat containing 38
+ENSG00000148948,LRRC4C,leucine rich repeat containing 4C
+ENSG00000108829,LRRC59,leucine rich repeat containing 59
+ENSG00000171488,LRRC8C,leucine rich repeat containing 8 VRAC subunit C
+ENSG00000154237,LRRK1,leucine rich repeat kinase 1
+ENSG00000173114,LRRN3,leucine rich repeat neuronal 3
+ENSG00000198739,LRRTM3,leucine rich repeat transmembrane neuronal 3
+ENSG00000185565,LSAMP,limbic system associated membrane protein
+ENSG00000204482,LST1,leukocyte specific transcript 1
+ENSG00000226979,LTA,lymphotoxin alpha
+ENSG00000227507,LTB,lymphotoxin beta
+ENSG00000012223,LTF,lactotransferrin
+ENSG00000112799,LY86,lymphocyte antigen 86
+ENSG00000216863,LY86-AS1,LY86 antisense RNA 1
+ENSG00000122224,LY9,lymphocyte antigen 9
+ENSG00000154589,LY96,lymphocyte antigen 96
+ENSG00000254087,LYN,"LYN proto-oncogene, Src family tyrosine kinase"
+ENSG00000150551,LYPD1,LY6/PLAUR domain containing 1
+ENSG00000197353,LYPD2,LY6/PLAUR domain containing 2
+ENSG00000150556,LYPD6B,LY6/PLAUR domain containing 6B
+ENSG00000090382,LYZ,lysozyme
+ENSG00000183742,MACC1,MET transcriptional regulator MACC1
+ENSG00000172264,MACROD2,mono-ADP ribosylhydrolase 2
+ENSG00000164109,MAD2L1,mitotic arrest deficient 2 like 1
+ENSG00000250938,MAD2L1-DT,MAD2L1 divergent transcript
+ENSG00000178573,MAF,MAF bZIP transcription factor
+ENSG00000204103,MAFB,MAF bZIP transcription factor B
+ENSG00000151276,MAGI1,"membrane associated guanylate kinase, WW and PDZ domain containing 1"
+ENSG00000081026,MAGI3,"membrane associated guanylate kinase, WW and PDZ domain containing 3"
+ENSG00000172005,MAL,"mal, T cell differentiation protein (MAL blood group)"
+ENSG00000184384,MAML2,mastermind like transcriptional coactivator 2
+ENSG00000196782,MAML3,mastermind like transcriptional coactivator 3
+ENSG00000013619,MAMLD1,mastermind like domain containing 1
+ENSG00000111885,MAN1A1,mannosidase alpha class 1A member 1
+ENSG00000117643,MAN1C1,mannosidase alpha class 1C member 1
+ENSG00000109323,MANBA,mannosidase beta
+ENSG00000145050,MANF,mesencephalic astrocyte derived neurotrophic factor
+ENSG00000197442,MAP3K5,mitogen-activated protein kinase kinase kinase 5
+ENSG00000011566,MAP4K3,mitogen-activated protein kinase kinase kinase kinase 3
+ENSG00000071054,MAP4K4,mitogen-activated protein kinase kinase kinase kinase 4
+ENSG00000145416,MARCHF1,membrane associated ring-CH-type finger 1
+ENSG00000173926,MARCHF3,membrane associated ring-CH-type finger 3
+ENSG00000277443,MARCKS,myristoylated alanine rich protein kinase C substrate
+ENSG00000175130,MARCKSL1,MARCKS like 1
+ENSG00000019169,MARCO,macrophage receptor with collagenous structure
+ENSG00000069020,MAST4,microtubule associated serine/threonine kinase family member 4
+ENSG00000198125,MB,myoglobin
+ENSG00000180611,MB21D2,Mab-21 domain containing 2
+ENSG00000183019,MCEMP1,mast cell expressed membrane protein 1
+ENSG00000053524,MCF2L2,MCF.2 cell line derived transforming sequence-like 2
+ENSG00000073111,MCM2,minichromosome maintenance complex component 2
+ENSG00000112118,MCM3,minichromosome maintenance complex component 3
+ENSG00000104738,MCM4,minichromosome maintenance complex component 4
+ENSG00000100297,MCM5,minichromosome maintenance complex component 5
+ENSG00000166508,MCM7,minichromosome maintenance complex component 7
+ENSG00000140563,MCTP2,multiple C2 and transmembrane domain containing 2
+ENSG00000156026,MCU,mitochondrial calcium uniporter
+ENSG00000197880,MDS2,myelodysplastic syndrome 2 translocation associated
+ENSG00000144893,MED12L,mediator complex subunit 12L
+ENSG00000123066,MED13L,mediator complex subunit 13L
+ENSG00000068305,MEF2A,myocyte enhancer factor 2A
+ENSG00000213999,MEF2B,myocyte enhancer factor 2B
+ENSG00000081189,MEF2C,myocyte enhancer factor 2C
+ENSG00000248309,MEF2C-AS1,MEF2C antisense RNA 1
+ENSG00000214548,MEG3,maternally expressed 3
+ENSG00000134138,MEIS2,Meis homeobox 2
+ENSG00000153208,MERTK,"MER proto-oncogene, tyrosine kinase"
+ENSG00000147324,MFHAS1,multifunctional ROCO family signaling regulator 1
+ENSG00000250827,SLC60A2P1,SLC60A2 pseudogene 1
+ENSG00000152127,MGAT5,"alpha-1,6-mannosylglycoprotein 6-beta-N-acetylglucosaminyltransferase"
+ENSG00000111341,MGP,matrix Gla protein
+ENSG00000085871,MGST2,microsomal glutathione S-transferase 2
+ENSG00000243156,MICAL3,"microtubule associated monooxygenase, calponin and LIM domain containing 3"
+ENSG00000240972,MIF,macrophage migration inhibitory factor
+ENSG00000245975,MINDY2-DT,MINDY2 divergent transcript
+ENSG00000283498,MIR1244-2,microRNA 1244-2
+ENSG00000234883,MIR155HG,MIR155 host gene
+ENSG00000229989,MIR181A1HG,MIR181A1 host gene
+ENSG00000262454,MIR193BHG,MIR193b-365a host gene
+ENSG00000230937,MIR205HG,MIR205 host gene
+ENSG00000270069,MIR222HG,miR222/221 cluster host gene
+ENSG00000267519,MIR23AHG,miR-23a/27a/24-2 cluster host gene
+ENSG00000284387,MIR24-2,microRNA 24-2
+ENSG00000283797,MIR29B1,microRNA 29b-1
+ENSG00000203709,MIR29B2CHG,MIR29B2 and MIR29C host gene
+ENSG00000228526,MIR34AHG,MIR34A host gene
+ENSG00000188511,MIR3667HG,MIR3667 host gene
+ENSG00000277437,NOT_FOUND,N/A
+ENSG00000251230,MIR3945HG,MIR3945 host gene
+ENSG00000265724,MIR4284,microRNA 4284
+ENSG00000245832,MIR4300HG,MIR4300 host gene
+ENSG00000172965,MIR4435-2HG,MIR4435-2 host gene
+ENSG00000271899,MIR4466,microRNA 4466
+ENSG00000283813,MIR4485,microRNA 4485
+ENSG00000284388,MIR4496,microRNA 4496
+ENSG00000266276,MIR4743,microRNA 4743
+ENSG00000283682,MIR548AH,microRNA 548ah
+ENSG00000265653,MIR548AK,microRNA 548ak
+ENSG00000264056,MIR5685,microRNA 5685
+ENSG00000207991,MIR601,microRNA 601
+ENSG00000228340,MIR646HG,MIR646 host gene
+ENSG00000284049,MIR650,microRNA 650
+ENSG00000176840,MIR7-3HG,MIR7-3 host gene
+ENSG00000267374,MIR924HG,MIR924 host gene
+ENSG00000187098,MITF,melanocyte inducing transcription factor
+ENSG00000148773,MKI67,marker of proliferation Ki-67
+ENSG00000171843,MLLT3,MLLT3 super elongation complex subunit
+ENSG00000231969,MMADHC-DT,MMADHC divergent transcript
+ENSG00000196549,MME,membrane metalloendopeptidase
+ENSG00000166670,MMP10,matrix metallopeptidase 10
+ENSG00000262406,MMP12,matrix metallopeptidase 12
+ENSG00000123342,MMP19,matrix metallopeptidase 19
+ENSG00000087245,MMP2,matrix metallopeptidase 2
+ENSG00000260135,LOC105371279,uncharacterized LOC105371279
+ENSG00000137673,MMP7,matrix metallopeptidase 7
+ENSG00000118113,MMP8,matrix metallopeptidase 8
+ENSG00000121211,MND1,meiotic nuclear divisions 1
+ENSG00000163563,MNDA,myeloid cell nuclear differentiation antigen
+ENSG00000120162,MOB3B,MOB kinase activator 3B
+ENSG00000124003,MOGAT1,monoacylglycerol O-acyltransferase 1
+ENSG00000114487,MORC1,MORC family CW-type zinc finger 1
+ENSG00000005381,MPO,myeloperoxidase
+ENSG00000150054,MPP7,MAGUK p55 scaffold protein 7
+ENSG00000260314,MRC1,mannose receptor C-type 1
+ENSG00000117501,MROH9,maestro heat like repeat family member 9
+ENSG00000262814,MRPL12,mitochondrial ribosomal protein L12
+ENSG00000228807,MRPS18CP6,MRPS18C pseudogene 6
+ENSG00000062582,MRPS24,mitochondrial ribosomal protein S24
+ENSG00000156738,MS4A1,membrane spanning 4-domains A1
+ENSG00000149534,MS4A2,membrane spanning 4-domains A2
+ENSG00000214787,MS4A4E,membrane spanning 4-domains A4E
+ENSG00000110077,MS4A6A,membrane spanning 4-domains A6A
+ENSG00000166926,MS4A6E,membrane spanning 4-domains A6E
+ENSG00000166927,MS4A7,membrane spanning 4-domains A7
+ENSG00000235531,MSC-AS1,MSC antisense RNA 1
+ENSG00000263639,MSMB,microseminoprotein beta
+ENSG00000038945,MSR1,macrophage scavenger receptor 1
+ENSG00000228253,MT-ATP8,ATP synthase F0 subunit 8
+ENSG00000211459,MT-RNR1,s-rRNA
+ENSG00000210082,MT-RNR2,l-rRNA
+ENSG00000210194,MT-TE,tRNA-Glu
+ENSG00000209082,MT-TL1,tRNA-Leu
+ENSG00000210112,MT-TM,tRNA-Met
+ENSG00000210196,MT-TP,tRNA-Pro
+ENSG00000210107,MT-TQ,tRNA-Gln
+ENSG00000210184,MT-TS2,tRNA-Ser
+ENSG00000210077,MT-TV,tRNA-Val
+ENSG00000205362,MT1A,metallothionein 1A
+ENSG00000169715,MT1E,metallothionein 1E
+ENSG00000198417,MT1F,metallothionein 1F
+ENSG00000125144,MT1G,metallothionein 1G
+ENSG00000205358,MT1H,metallothionein 1H
+ENSG00000255986,MT1JP,"metallothionein 1J, pseudogene"
+ENSG00000205364,MT1M,metallothionein 1M
+ENSG00000187193,MT1X,metallothionein 1X
+ENSG00000125148,MT2A,metallothionein 2A
+ENSG00000248527,MTATP6P1,MT-ATP6 pseudogene 1
+ENSG00000240409,MTATP8P1,MT-ATP8 pseudogene 1
+ENSG00000237973,MTCO1P12,MT-CO1 pseudogene 12
+ENSG00000262902,MTCO1P40,MT-CO1 pseudogene 40
+ENSG00000229344,MTCO2P12,MT-CO2 pseudogene 12
+ENSG00000254895,MTCO3P15,MT-CO3 pseudogene 15
+ENSG00000120254,MTHFD1L,methylenetetrahydrofolate dehydrogenase (NADP+ dependent) 1 like
+ENSG00000225972,MTND1P23,MT-ND1 pseudogene 23
+ENSG00000225630,MTND2P28,MT-ND2 pseudogene 28
+ENSG00000247627,MTND4P12,MT-ND4 pseudogene 12
+ENSG00000170873,MTSS1,MTSS I-BAR domain containing 1
+ENSG00000181143,MUC16,"mucin 16, cell surface associated"
+ENSG00000198788,MUC2,"mucin 2, oligomeric mucus/gel-forming"
+ENSG00000215182,MUC5AC,"mucin 5AC, oligomeric mucus/gel-forming"
+ENSG00000117983,MUC5B,"mucin 5B, oligomeric mucus/gel-forming"
+ENSG00000171195,MUC7,"mucin 7, secreted"
+ENSG00000168631,MUCL3,mucin like 3
+ENSG00000157601,MX1,MX dynamin like GTPase 1
+ENSG00000213347,MXD3,MAX dimerization protein 3
+ENSG00000239649,MYADML,myeloid associated differentiation marker like (pseudogene)
+ENSG00000118513,MYB,"MYB proto-oncogene, transcription factor"
+ENSG00000101057,MYBL2,MYB proto-oncogene like 2
+ENSG00000133055,MYBPH,myosin binding protein H
+ENSG00000136997,MYC,"MYC proto-oncogene, bHLH transcription factor"
+ENSG00000074842,MYDGF,myeloid derived growth factor
+ENSG00000106631,MYL7,myosin light chain 7
+ENSG00000101335,MYL9,myosin light chain 9
+ENSG00000041515,MYO16,myosin XVI
+ENSG00000176658,MYO1D,myosin ID
+ENSG00000157483,MYO1E,myosin IE
+ENSG00000170011,MYRIP,myosin VIIA and Rab interacting protein
+ENSG00000170476,MZB1,marginal zone B and B1 cell specific protein
+ENSG00000077616,NAALAD2,N-acetylated alpha-linked acidic dipeptidase 2
+ENSG00000226779,NAALADL2-AS2,NAALADL2 antisense RNA 2
+ENSG00000204442,NALF1,NALCN channel auxiliary factor 1
+ENSG00000105835,NAMPT,nicotinamide phosphoribosyltransferase
+ENSG00000270813,NANOGNBP3,NANOGNB pseudogene 3
+ENSG00000176654,NANOGP1,Nanog homeobox pseudogene 1
+ENSG00000131400,NAPSA,napsin A aspartic peptidase
+ENSG00000131401,NAPSB,napsin B aspartic peptidase (pseudogene)
+ENSG00000166833,NAV2,neuron navigator 2
+ENSG00000240667,NBPF18P,"NBPF member 18, pseudogene"
+ENSG00000196427,NBPF4,NBPF member 4
+ENSG00000104490,NCALD,neurocalcin delta
+ENSG00000149294,NCAM1,neural cell adhesion molecule 1
+ENSG00000109805,NCAPG,non-SMC condensin I complex subunit G
+ENSG00000121152,NCAPH,non-SMC condensin I complex subunit H
+ENSG00000170935,NCBP2L,nuclear cap binding protein subunit 2 like
+ENSG00000158517,NCF1,neutrophil cytosolic factor 1
+ENSG00000176771,NCKAP5,NCK associated protein 5
+ENSG00000184454,NCMAP,non-compact myelin associated protein
+ENSG00000124151,NCOA3,nuclear receptor coactivator 3
+ENSG00000096264,NCR2,natural cytotoxicity triggering receptor 2
+ENSG00000080986,NDC80,NDC80 kinetochore complex component
+ENSG00000138653,NDST4,N-deacetylase and N-sulfotransferase 4
+ENSG00000185633,COXFA4L2,cytochrome c oxidase hypoxia associated subunit FA4L2
+ENSG00000156170,NDUFAF6,NADH:ubiquinone oxidoreductase complex assembly factor 6
+ENSG00000078114,NEBL,nebulette
+ENSG00000242242,NECTIN3-AS1,NECTIN3 antisense RNA 1
+ENSG00000049759,NEDD4L,NEDD4 like E3 ubiquitin protein ligase
+ENSG00000277586,NEFL,neurofilament light chain
+ENSG00000104722,NEFM,neurofilament medium chain
+ENSG00000172260,NEGR1,neuronal growth regulator 1
+ENSG00000140398,NEIL1,nei like DNA glycosylase 1
+ENSG00000109674,NEIL3,nei like DNA glycosylase 3
+ENSG00000163491,NEK10,NIMA related kinase 10
+ENSG00000117650,NEK2,NIMA related kinase 2
+ENSG00000184613,NELL2,neural EGFL like 2
+ENSG00000240057,NEPRO-AS1,NEPRO antisense RNA 1
+ENSG00000166342,NETO1,neuropilin and tolloid like 1
+ENSG00000171208,NETO2,neuropilin and tolloid like 2
+ENSG00000050030,NEXMIF,neurite extension and migration factor
+ENSG00000163531,NFASC,neurofascin
+ENSG00000123405,NFE2,"nuclear factor, erythroid 2"
+ENSG00000050344,NFE2L3,NFE2 like bZIP transcription factor 3
+ENSG00000162599,NFIA,nuclear factor I A
+ENSG00000109320,NFKB1,nuclear factor kappa B subunit 1
+ENSG00000167604,NFKBID,NFKB inhibitor delta
+ENSG00000135540,NHSL1,NHS like 1
+ENSG00000135842,NIBAN1,niban apoptosis regulator 1
+ENSG00000167483,NIBAN3,niban apoptosis regulator 3
+ENSG00000188580,NKAIN2,sodium/potassium transporting ATPase interacting 2
+ENSG00000165066,NKX6-3,NK6 homeobox 3
+ENSG00000228787,NLGN4Y-AS1,NLGN4Y antisense RNA 1
+ENSG00000087095,NLK,nemo like kinase
+ENSG00000197696,NMB,neuromedin B
+ENSG00000239672,NME1,NME/NM23 nucleoside diphosphate kinase 1
+ENSG00000011052,NME1-NME2,NME1-NME2 readthrough
+ENSG00000243678,NME2,NME/NM23 nucleoside diphosphate kinase 2
+ENSG00000109255,NMU,neuromedin U
+ENSG00000101746,NOL4,nucleolar protein 4
+ENSG00000151322,NPAS3,neuronal PAS domain protein 3
+ENSG00000183979,NPB,neuropeptide B
+ENSG00000169246,NPIPB3,nuclear pore complex interacting protein family member B3
+ENSG00000185864,NPIPB4,nuclear pore complex interacting protein family member B4
+ENSG00000163273,NPPC,natriuretic peptide C
+ENSG00000106236,NPTX2,neuronal pentraxin 2
+ENSG00000183971,NPW,neuropeptide W
+ENSG00000122585,NPY,neuropeptide Y
+ENSG00000247809,NR2F2-AS1,NR2F2 antisense RNA 1
+ENSG00000151623,NR3C2,nuclear receptor subfamily 3 group C member 2
+ENSG00000123358,NR4A1,nuclear receptor subfamily 4 group A member 1
+ENSG00000119508,NR4A3,nuclear receptor subfamily 4 group A member 3
+ENSG00000198435,NRARP,NOTCH regulated ankyrin repeat protein
+ENSG00000270427,NRBF2P5,nuclear receptor binding factor 2 pseudogene 5
+ENSG00000157168,NRG1,neuregulin 1
+ENSG00000185737,NRG3,neuregulin 3
+ENSG00000099250,NRP1,neuropilin 1
+ENSG00000171119,NRTN,neurturin
+ENSG00000179915,NRXN1,neurexin 1
+ENSG00000260075,LRRC37A2,leucine rich repeat containing 37 member A2
+ENSG00000156831,NSMCE2,NSE2 SUMO ligase component of SMC5/6 complex
+ENSG00000182667,NTM,neurotrimin
+ENSG00000162631,NTNG1,netrin G1
+ENSG00000148053,NTRK2,neurotrophic receptor tyrosine kinase 2
+ENSG00000133636,NTS,neurotensin
+ENSG00000166321,NUDT13,nudix hydrolase 13
+ENSG00000143228,NUF2,NUF2 component of NDC80 kinetochore complex
+ENSG00000189233,NUGGC,"nuclear GTPase, germinal center associated"
+ENSG00000110713,NUP98,nucleoporin 98 and 96 precursor
+ENSG00000176046,NUPR1,"nuclear protein 1, transcriptional regulator"
+ENSG00000137804,NUSAP1,nucleolar and spindle associated protein 1
+ENSG00000182379,NXPH4,neurexophilin 4
+ENSG00000144460,NYAP2,neuronal tyrosine-phosphorylated phosphoinositide-3-kinase adaptor 2
+ENSG00000224367,OACYLP,"O-acyltransferase like, pseudogene"
+ENSG00000122136,OBP2A,odorant binding protein 2A
+ENSG00000171102,OBP2B,odorant binding protein 2B
+ENSG00000174792,ODAPH,odontogenesis associated phosphoprotein
+ENSG00000115758,ODC1,ornithine decarboxylase 1
+ENSG00000102837,OLFM4,olfactomedin 4
+ENSG00000173391,OLR1,oxidized low density lipoprotein receptor 1
+ENSG00000203907,OOEP,oocyte expressed protein
+ENSG00000176510,OR10AC1,olfactory receptor family 10 subfamily AC member 1 (gene/pseudogene)
+ENSG00000262628,OR1D5,olfactory receptor family 1 subfamily D member 5
+ENSG00000221858,OR2A12,olfactory receptor family 2 subfamily A member 12
+ENSG00000171561,OR2AT4,olfactory receptor family 2 subfamily AT member 4
+ENSG00000258822,OR4K16P,olfactory receptor family 4 subfamily K member 16 pseudogene
+ENSG00000181017,OR56B2,olfactory receptor family 56 subfamily B member 2
+ENSG00000197403,OR6N1,olfactory receptor family 6 subfamily N member 1
+ENSG00000188340,OR6N2,olfactory receptor family 6 subfamily N member 2
+ENSG00000091651,ORC6,origin recognition complex subunit 6
+ENSG00000184792,OSBP2,oxysterol binding protein 2
+ENSG00000144645,OSBPL10,oxysterol binding protein like 10
+ENSG00000070882,OSBPL3,oxysterol binding protein like 3
+ENSG00000099985,OSM,oncostatin M
+ENSG00000188729,OSTN,osteocrin
+ENSG00000233308,OSTN-AS1,OSTN antisense RNA 1
+ENSG00000171540,OTP,orthopedia homeobox
+ENSG00000165312,OTUD1,OTU deubiquitinase 1
+ENSG00000105261,OVOL3,ovo like zinc finger 3
+ENSG00000108405,P2RX1,purinergic receptor P2X 1
+ENSG00000135124,P2RX4,purinergic receptor P2X 4
+ENSG00000174944,P2RY14,purinergic receptor P2Y14
+ENSG00000171631,P2RY6,pyrimidinergic receptor P2Y6
+ENSG00000122884,P4HA1,prolyl 4-hydroxylase subunit alpha 1
+ENSG00000175115,PACS1,phosphofurin acidic cluster sorting protein 1
+ENSG00000117115,PADI2,peptidyl arginine deiminase 2
+ENSG00000128050,PAICS,phosphoribosylaminoimidazole carboxylase and phosphoribosylaminoimidazolesuccinocarboxamide synthase
+ENSG00000124374,PAIP2B,poly(A) binding protein interacting protein 2B
+ENSG00000157654,PALM2AKAP2,PALM2 and AKAP2 fusion
+ENSG00000145730,PAM,peptidylglycine alpha-amidating monooxygenase
+ENSG00000198682,PAPSS2,3'-phosphoadenosine 5'-phosphosulfate synthase 2
+ENSG00000243961,PARAL1,PPARG activating RBM14 associated lncRNA 1
+ENSG00000148498,PARD3,par-3 family cell polarity regulator
+ENSG00000267270,PARD6G-AS1,PARD6G antisense RNA 1
+ENSG00000143799,PARP1,poly(ADP-ribose) polymerase 1
+ENSG00000138617,PARP16,poly(ADP-ribose) polymerase family member 16
+ENSG00000115687,PASK,PAS domain containing serine/threonine kinase
+ENSG00000132849,PATJ,PATJ crumbs cell polarity complex component
+ENSG00000196092,PAX5,paired box 5
+ENSG00000168078,NOT_FOUND,N/A
+ENSG00000167081,PBX3,PBX homeobox 3
+ENSG00000105717,PBX4,PBX homeobox 4
+ENSG00000253438,PCAT1,prostate cancer associated transcript 1
+ENSG00000179818,PCBP1-AS1,PCBP1 antisense RNA 1
+ENSG00000183570,PCBP3,poly(rC) binding protein 3
+ENSG00000184226,PCDH9,protocadherin 9
+ENSG00000166803,PCLAF,PCNA clamp associated factor
+ENSG00000132646,PCNA,proliferating cell nuclear antigen
+ENSG00000100731,PCNX1,pecanex 1
+ENSG00000135749,PCNX2,pecanex 2
+ENSG00000258553,PCNX4-DT,PCNX4 divergent transcript
+ENSG00000175426,PCSK1,proprotein convertase subtilisin/kexin type 1
+ENSG00000102109,PCSK1N,proprotein convertase subtilisin/kexin type 1 inhibitor
+ENSG00000099139,PCSK5,proprotein convertase subtilisin/kexin type 5
+ENSG00000152270,PDE3B,phosphodiesterase 3B
+ENSG00000065989,PDE4A,phosphodiesterase 4A
+ENSG00000105650,PDE4C,phosphodiesterase 4C
+ENSG00000113448,PDE4D,phosphodiesterase 4D
+ENSG00000171408,PDE7B,phosphodiesterase 7B
+ENSG00000113231,PDE8B,phosphodiesterase 8B
+ENSG00000170962,PDGFD,platelet derived growth factor D
+ENSG00000134853,PDGFRA,platelet derived growth factor receptor alpha
+ENSG00000270772,PDHA1P1,PDHA1 pseudogene 1
+ENSG00000155660,PDIA4,protein disulfide isomerase family A member 4
+ENSG00000143870,PDIA6,protein disulfide isomerase family A member 6
+ENSG00000152256,PDK1,pyruvate dehydrogenase kinase 1
+ENSG00000004799,PDK4,pyruvate dehydrogenase kinase 4
+ENSG00000154553,PDLIM3,PDZ and LIM domain 3
+ENSG00000255185,PDXDC2P,"pyridoxal dependent decarboxylase domain containing 2, pseudogene"
+ENSG00000133401,PDZD2,PDZ domain containing 2
+ENSG00000173517,PEAK1,pseudopodium enriched atypical kinase 1
+ENSG00000261371,PECAM1,platelet and endothelial cell adhesion molecule 1
+ENSG00000242265,PEG10,paternally expressed 10
+ENSG00000197329,PELI1,pellino E3 ubiquitin protein ligase 1
+ENSG00000181195,PENK,proenkephalin
+ENSG00000163737,PF4,platelet factor 4
+ENSG00000178921,PFAS,phosphoribosylformylglycinamidine synthase
+ENSG00000170525,PFKFB3,"6-phosphofructo-2-kinase/fructose-2,6-biphosphatase 3"
+ENSG00000213061,PFN1P11,profilin 1 pseudogene 11
+ENSG00000197121,PGAP1,post-GPI attachment to proteins inositol deacylase 1
+ENSG00000096088,PGC,progastricsin
+ENSG00000112137,PHACTR1,phosphatase and actin regulator 1
+ENSG00000112419,PHACTR2,phosphatase and actin regulator 2
+ENSG00000179899,PHC1P1,polyhomeotic homolog 1 pseudogene 1
+ENSG00000233246,PHC2-AS1,PHC2 antisense RNA 1
+ENSG00000102174,PHEX,phosphate regulating endopeptidase X-linked
+ENSG00000119403,PHF19,PHD finger protein 19
+ENSG00000092621,PHGDH,phosphoglycerate dehydrogenase
+ENSG00000139289,PHLDA1,pleckstrin homology like domain family A member 1
+ENSG00000181649,PHLDA2,pleckstrin homology like domain family A member 2
+ENSG00000144824,PHLDB2,pleckstrin homology like domain family B member 2
+ENSG00000081913,PHLPP1,PH domain and leucine rich repeat protein phosphatase 1
+ENSG00000116793,PHTF1,putative homeodomain transcription factor 1
+ENSG00000124102,PI3,peptidase inhibitor 3
+ENSG00000153823,PID1,phosphotyrosine interaction domain containing 1
+ENSG00000140451,PIF1,PIF1 5'-to-3' DNA helicase
+ENSG00000162896,PIGR,polymeric immunoglobulin receptor
+ENSG00000228839,PIK3IP1-DT,PIK3IP1 divergent transcript
+ENSG00000105647,PIK3R2,phosphoinositide-3-kinase regulatory subunit 2
+ENSG00000102096,PIM2,"Pim-2 proto-oncogene, serine/threonine kinase"
+ENSG00000129195,PIMREG,PICALM interacting mitotic regulator
+ENSG00000107242,PIP5K1B,phosphatidylinositol-4-phosphate 5-kinase type 1 beta
+ENSG00000154217,PITPNC1,phosphatidylinositol transfer protein cytoplasmic 1
+ENSG00000251497,PITPNM2-AS1,PITPNM2 antisense RNA 1
+ENSG00000136275,PKD1L1-AS1,PKD1L1 antisense RNA 1
+ENSG00000254266,PKIA-AS1,PKIA antisense RNA 1
+ENSG00000067225,PKM,pyruvate kinase M1/2
+ENSG00000127564,PKMYT1,"protein kinase, membrane associated tyrosine/threonine 1"
+ENSG00000057294,PKP2,plakophilin 2
+ENSG00000188257,PLA2G2A,phospholipase A2 group IIA
+ENSG00000117215,PLA2G2D,phospholipase A2 group IID
+ENSG00000116711,PLA2G4A,phospholipase A2 group IVA
+ENSG00000133328,PLAAT2,phospholipase A and acyltransferase 2
+ENSG00000011422,PLAUR,"plasminogen activator, urokinase receptor"
+ENSG00000182621,PLCB1,phospholipase C beta 1
+ENSG00000101333,PLCB4,phospholipase C beta 4
+ENSG00000197943,PLCG2,phospholipase C gamma 2
+ENSG00000115896,PLCL1,phospholipase C like 1 (inactive)
+ENSG00000166428,PLD4,phospholipase D family member 4
+ENSG00000052126,PLEKHA5,pleckstrin homology domain containing A5
+ENSG00000143850,PLEKHA6,pleckstrin homology domain containing A6
+ENSG00000166689,PLEKHA7,pleckstrin homology domain containing A7
+ENSG00000120278,PLEKHG1,pleckstrin homology and RhoGEF domain containing G1
+ENSG00000090924,PLEKHG2,pleckstrin homology and RhoGEF domain containing G2
+ENSG00000147872,PLIN2,perilipin 2
+ENSG00000166851,PLK1,polo like kinase 1
+ENSG00000147535,PLPP5,phospholipid phosphatase 5
+ENSG00000120594,PLXDC2,plexin domain containing 2
+ENSG00000183395,PMCH,pro-melanin concentrating hormone
+ENSG00000260238,PMF1-BGLAP,PMF1-BGLAP readthrough
+ENSG00000147588,PMP2,peripheral myelin protein 2
+ENSG00000168081,PNOC,prepronociceptin
+ENSG00000175482,POLD4,"DNA polymerase delta 4, accessory subunit"
+ENSG00000105849,POLR1F,RNA polymerase I subunit F
+ENSG00000133110,POSTN,periostin
+ENSG00000110777,POU2AF1,POU class 2 homeobox associating factor 1
+ENSG00000028277,POU2F2,POU class 2 homeobox 2
+ENSG00000112033,PPARD,peroxisome proliferator activated receptor delta
+ENSG00000132170,PPARG,peroxisome proliferator activated receptor gamma
+ENSG00000109819,PPARGC1A,PPARG coactivator 1 alpha
+ENSG00000163736,PPBP,pro-platelet basic protein
+ENSG00000166387,PPFIBP2,PPFIB scaffold protein 2
+ENSG00000166794,PPIB,peptidylprolyl isomerase B
+ENSG00000163590,PPM1L,"protein phosphatase, Mg2+/Mn2+ dependent 1L"
+ENSG00000167641,PPP1R14A,protein phosphatase 1 regulatory inhibitor subunit 14A
+ENSG00000173457,PPP1R14B,protein phosphatase 1 regulatory inhibitor subunit 14B
+ENSG00000101445,PPP1R16B,protein phosphatase 1 regulatory subunit 16B
+ENSG00000106341,PPP1R17,protein phosphatase 1 regulatory subunit 17
+ENSG00000102055,PPP1R2C,PPP1R2 family member C
+ENSG00000198901,PRC1,protein regulator of cytokinesis 1
+ENSG00000117450,PRDX1,peroxiredoxin 1
+ENSG00000165672,PRDX3,peroxiredoxin 3
+ENSG00000123131,PRDX4,peroxiredoxin 4
+ENSG00000116690,PRG4,proteoglycan 4
+ENSG00000231887,PRH1,proline rich protein HaeIII subfamily 1
+ENSG00000154229,PRKCA,protein kinase C alpha
+ENSG00000166501,PRKCB,protein kinase C beta
+ENSG00000171132,PRKCE,protein kinase C epsilon
+ENSG00000228481,PRKCE-AS1,PRKCE antisense RNA 1
+ENSG00000185532,PRKG1,protein kinase cGMP-dependent 1
+ENSG00000236671,PRKG1-AS1,PRKG1 antisense RNA 1
+ENSG00000185345,PRKN,parkin RBR E3 ubiquitin protein ligase
+ENSG00000099725,PRKY,protein kinase Y-linked (pseudogene)
+ENSG00000172179,PRL,prolactin
+ENSG00000113494,PRLR,prolactin receptor
+ENSG00000171864,PRND,prion like protein doppel
+ENSG00000100890,PRORP,protein only RNase P catalytic subunit
+ENSG00000257052,PRPF19-DT,PRPF19 divergent transcript
+ENSG00000141127,PRPSAP2,phosphoribosyl pyrophosphate synthetase associated protein 2
+ENSG00000184838,PRR16,proline rich 16
+ENSG00000116132,PRRX1,paired related homeobox 1
+ENSG00000275896,PRSS2,serine protease 2
+ENSG00000103355,PRSS33,serine protease 33
+ENSG00000237412,PRSS56,serine protease 56
+ENSG00000196415,PRTN3,proteinase 3
+ENSG00000135069,PSAT1,phosphoserine aminotransferase 1
+ENSG00000167653,PSCA,prostate stem cell antigen
+ENSG00000156011,PSD3,pleckstrin and Sec7 domain containing 3
+ENSG00000134222,PSRC1,proline and serine rich coiled-coil 1
+ENSG00000117425,PTCH2,patched 2
+ENSG00000233067,PHEX-AS1,PHEX antisense RNA 1
+ENSG00000107317,PTGDS,prostaglandin D2 synthase
+ENSG00000073756,PTGS2,prostaglandin-endoperoxide synthase 2
+ENSG00000142538,PTH2,parathyroid hormone 2
+ENSG00000087494,PTHLH,parathyroid hormone like hormone
+ENSG00000169398,PTK2,protein tyrosine kinase 2
+ENSG00000255105,PTMAP15,prothymosin alpha pseudogene 15
+ENSG00000214182,PTMAP5,prothymosin alpha pseudogene 5
+ENSG00000184489,PTP4A3,protein tyrosine phosphatase 4A3
+ENSG00000196396,PTPN1,protein tyrosine phosphatase non-receptor type 1
+ENSG00000127947,PTPN12,protein tyrosine phosphatase non-receptor type 12
+ENSG00000163629,PTPN13,protein tyrosine phosphatase non-receptor type 13
+ENSG00000213402,PTPRCAP,protein tyrosine phosphatase receptor type C associated protein
+ENSG00000144724,PTPRG,protein tyrosine phosphatase receptor type G
+ENSG00000149177,PTPRJ,protein tyrosine phosphatase receptor type J
+ENSG00000227945,PTPRK-AS1,PTPRK antisense RNA 1
+ENSG00000173482,PTPRM,protein tyrosine phosphatase receptor type M
+ENSG00000164611,PTTG1,"PTTG1 regulator of sister chromatid separation, securin"
+ENSG00000163661,PTX3,pentraxin 3
+ENSG00000249859,PVT1,Pvt1 oncogene
+ENSG00000147485,PXDNL,peroxidasin like
+ENSG00000126838,PZP,PZP alpha-2-macroglobulin like
+ENSG00000112531,QKI,"QKI, KH domain containing RNA binding"
+ENSG00000115828,QPCT,glutaminyl-peptide cyclotransferase
+ENSG00000103485,QPRT,quinolinate phosphoribosyltransferase
+ENSG00000129646,QRICH2,glutamine rich 2
+ENSG00000137502,RAB30,"RAB30, member RAS oncogene family"
+ENSG00000168461,RAB31,"RAB31, member RAS oncogene family"
+ENSG00000167994,RAB3IL1,RAB3A interacting protein like 1
+ENSG00000276600,RAB7B,"RAB7B, member RAS oncogene family"
+ENSG00000152061,RABGAP1L,RAB GTPase activating protein 1 like
+ENSG00000111247,RAD51AP1,RAD51 associated protein 1
+ENSG00000182185,RAD51B,RAD51 paralog B
+ENSG00000116191,RALGPS2,Ral GEF with PH domain and SH3 binding motif 2
+ENSG00000132341,RAN,"RAN, member RAS oncogene family"
+ENSG00000099901,RANBP1,RAN binding protein 1
+ENSG00000132359,RAP1GAP2,RAP1 GTPase activating protein 2
+ENSG00000107263,RAPGEF1,Rap guanine nucleotide exchange factor 1
+ENSG00000109756,RAPGEF2,Rap guanine nucleotide exchange factor 2
+ENSG00000091428,RAPGEF4,Rap guanine nucleotide exchange factor 4
+ENSG00000136237,RAPGEF5,Rap guanine nucleotide exchange factor 5
+ENSG00000158987,RAPGEF6,Rap guanine nucleotide exchange factor 6
+ENSG00000145715,RASA1,RAS p21 protein activator 1
+ENSG00000075391,RASAL2,RAS protein activator like 2
+ENSG00000108551,RASD1,ras related dexamethasone induced 1
+ENSG00000113319,RASGRF2,Ras protein specific guanine nucleotide releasing factor 2
+ENSG00000152689,RASGRP3,RAS guanyl releasing protein 3
+ENSG00000169435,RASSF6,Ras association domain family member 6
+ENSG00000123094,RASSF8,Ras association domain family member 8
+ENSG00000101773,RBBP8,"RB binding protein 8, endonuclease"
+ENSG00000100320,RBFOX2,RNA binding fox-1 homolog 2
+ENSG00000171174,RBKS,ribokinase
+ENSG00000163694,RBM47,RNA binding motif protein 47
+ENSG00000138207,RBP4,retinol binding protein 4
+ENSG00000168214,RBPJ,recombination signal binding protein for immunoglobulin kappa J region
+ENSG00000089902,RCOR1,REST corepressor 1
+ENSG00000104918,RETN,resistin
+ENSG00000223638,RFPL4A,ret finger protein like 4A
+ENSG00000229292,RFPL4AL1,ret finger protein like 4A like 1
+ENSG00000087903,RFX2,regulatory factor X2
+ENSG00000080298,RFX3,regulatory factor X3
+ENSG00000232104,RFX3-DT,RFX3 divergent transcript
+ENSG00000102760,RGCC,regulator of cell cycle
+ENSG00000187627,RGPD1,RANBP2 like and GRIP domain containing 1
+ENSG00000185304,RGPD2,RANBP2 like and GRIP domain containing 2
+ENSG00000090104,RGS1,regulator of G protein signaling 1
+ENSG00000127074,RGS13,regulator of G protein signaling 13
+ENSG00000143333,RGS16,regulator of G protein signaling 16
+ENSG00000116741,RGS2,regulator of G protein signaling 2
+ENSG00000143248,RGS5,regulator of G protein signaling 5
+ENSG00000232892,RGS5-AS1,RGS5 antisense RNA 1
+ENSG00000263961,RHEX,regulator of hemoglobinization and erythroid cell expansion
+ENSG00000143878,RHOB,ras homolog family member B
+ENSG00000107036,RIC1,RIC1 partner of RAB6A GEF complex
+ENSG00000117016,RIMS3,regulating synaptic membrane exocytosis 3
+ENSG00000101098,RIMS4,regulating synaptic membrane exocytosis 4
+ENSG00000042062,RIPOR3,RIPOR family member 3
+ENSG00000175643,RMI2,RecQ mediated genome instability 2
+ENSG00000201078,RN7SKP214,RN7SK pseudogene 214
+ENSG00000275014,RN7SL166P,"RNA, 7SL, cytoplasmic 166, pseudogene"
+ENSG00000264322,RN7SL448P,"RNA, 7SL, cytoplasmic 448, pseudogene"
+ENSG00000278746,RN7SL660P,"RNA, 7SL, cytoplasmic 660, pseudogene"
+ENSG00000239710,RN7SL692P,"RNA, 7SL, cytoplasmic 692, pseudogene"
+ENSG00000264251,RN7SL819P,"RNA, 7SL, cytoplasmic 819, pseudogene"
+ENSG00000277739,RNA5-8SP10,"RNA, 5.8S ribosomal pseudogene 10"
+ENSG00000251705,LOC124907582,5.8S ribosomal RNA
+ENSG00000200114,RNA5SP123,"RNA, 5S ribosomal pseudogene 123"
+ENSG00000200058,RNA5SP218,"RNA, 5S ribosomal pseudogene 218"
+ENSG00000200301,RNA5SP483,"RNA, 5S ribosomal pseudogene 483"
+ENSG00000129538,RNASE1,"ribonuclease A family member 1, pancreatic"
+ENSG00000169413,RNASE6,ribonuclease A family member 6
+ENSG00000115963,RND3,Rho family GTPase 3
+ENSG00000133874,RNF122,ring finger protein 122
+ENSG00000137393,RNF144B,ring finger protein 144B
+ENSG00000145428,RNF175,ring finger protein 175
+ENSG00000034677,RNF19A,"ring finger protein 19A, RBR E3 ubiquitin protein ligase"
+ENSG00000206652,RNU1-1,"RNA, U1 small nuclear 1"
+ENSG00000207513,RNU1-3,"RNA, U1 small nuclear 3"
+ENSG00000274978,RNU11,"RNA, U11 small nuclear"
+ENSG00000276027,RNU12,"RNA, U12 small nuclear"
+ENSG00000201659,RNU12-2P,"RNA, U12 small nuclear 2, pseudogene"
+ENSG00000222724,RNU2-63P,"RNA, U2 small nuclear 63, pseudogene"
+ENSG00000200795,RNU4-1,"RNA, U4 small nuclear 1"
+ENSG00000199377,RNU5F-1,"RNA, U5F small nuclear 1"
+ENSG00000207287,RNU6-1274P,"RNA, U6 small nuclear 1274, pseudogene"
+ENSG00000199594,RNU6-1301P,"RNA, U6 small nuclear 1301, pseudogene"
+ENSG00000200648,RNU6-226P,"RNA, U6 small nuclear 226, pseudogene"
+ENSG00000206747,RNU6-245P,"RNA, U6 small nuclear 245, pseudogene"
+ENSG00000200926,RNU6-960P,"RNA, U6 small nuclear 960, pseudogene"
+ENSG00000252220,RNU6-977P,"RNA, U6 small nuclear 977, pseudogene"
+ENSG00000251839,RNU7-12P,"RNA, U7 small nuclear 12 pseudogene"
+ENSG00000252174,RNU7-18P,"RNA, U7 small nuclear 18 pseudogene"
+ENSG00000275538,RNVU1-19,"RNA, variant U1 small nuclear 19"
+ENSG00000274428,LOC124904634,U1 spliceosomal RNA
+ENSG00000275291,RNVU1-26,"RNA, variant U1 small nuclear 26"
+ENSG00000201183,RNVU1-3,"RNA, variant U1 small nuclear 3"
+ENSG00000206585,RNVU1-7,"RNA, variant U1 small nuclear 7"
+ENSG00000252147,RNY3P16,RNY3 pseudogene 16
+ENSG00000185008,ROBO2,roundabout guidance receptor 2
+ENSG00000185483,ROR1,receptor tyrosine kinase like orphan receptor 1
+ENSG00000245534,RORA-AS1,RORA antisense RNA 1
+ENSG00000226360,RPL10AP6,ribosomal protein L10a pseudogene 6
+ENSG00000178464,RPL10P16,ribosomal protein L10 pseudogene 16
+ENSG00000230076,RPL10P6,ribosomal protein L10 pseudogene 6
+ENSG00000233913,RPL10P9,ribosomal protein L10 pseudogene 9
+ENSG00000185834,RPL12P4,ribosomal protein L12 pseudogene 4
+ENSG00000234498,RPL13AP20,ribosomal protein L13a pseudogene 20
+ENSG00000136149,RPL13AP25,ribosomal protein L13a pseudogene 25
+ENSG00000236552,RPL13AP5,ribosomal protein L13a pseudogene 5
+ENSG00000213885,RPL13AP7,ribosomal protein L13a pseudogene 7
+ENSG00000215030,RPL13P12,ribosomal protein L13 pseudogene 12
+ENSG00000139239,RPL14P1,ribosomal protein L14 pseudogene 1
+ENSG00000212802,RPL15P3,ribosomal protein L15 pseudogene 3
+ENSG00000233045,RPL15P5,ribosomal protein L15 pseudogene 5
+ENSG00000265681,RPL17,ribosomal protein L17
+ENSG00000215472,RPL17-C18orf32,RPL17-C18orf32 readthrough
+ENSG00000213442,RPL18AP3,ribosomal protein L18a pseudogene 3
+ENSG00000220793,RPL21P119,ribosomal protein L21 pseudogene 119
+ENSG00000220842,RPL21P16,ribosomal protein L21 pseudogene 16
+ENSG00000220749,RPL21P28,ribosomal protein L21 pseudogene 28
+ENSG00000229503,RPL21P37,ribosomal protein L21 pseudogene 37
+ENSG00000213860,RPL21P75,ribosomal protein L21 pseudogene 75
+ENSG00000225067,RPL23AP2,ribosomal protein L23a pseudogene 2
+ENSG00000225991,RPL23AP34,ribosomal protein L23a pseudogene 34
+ENSG00000234851,RPL23AP42,ribosomal protein L23a pseudogene 42
+ENSG00000230370,RPL23AP52,ribosomal protein L23a pseudogene 52
+ENSG00000227694,RPL23AP74,ribosomal protein L23a pseudogene 74
+ENSG00000226221,RPL26P19,ribosomal protein L26 pseudogene 19
+ENSG00000225912,RPL26P36,ribosomal protein L26 pseudogene 36
+ENSG00000229659,RPL26P6,ribosomal protein L26 pseudogene 6
+ENSG00000244573,RPL30P11,ribosomal protein L30 pseudogene 11
+ENSG00000237676,RPL30P4,ribosomal protein L30 pseudogene 4
+ENSG00000146677,RPL32P18,ribosomal protein L32 pseudogene 18
+ENSG00000240509,RPL34P18,ribosomal protein L34 pseudogene 18
+ENSG00000257529,RPL36A-HNRNPH2,RPL36A-HNRNPH2 readthrough
+ENSG00000239559,RPL37P2,ribosomal protein L37 pseudogene 2
+ENSG00000250562,RPL38P4,RPL38 pseudogene 4
+ENSG00000235174,RPL39P3,ribosomal protein L39 pseudogene 3
+ENSG00000232573,RPL3P4,ribosomal protein L3 pseudogene 4
+ENSG00000227063,RPL41P1,ribosomal protein L41 pseudogene 1
+ENSG00000229638,RPL4P4,ribosomal protein L4 pseudogene 4
+ENSG00000235552,RPL6P27,ribosomal protein L6 pseudogene 27
+ENSG00000214485,RPL7P1,ribosomal protein L7 pseudogene 1
+ENSG00000244363,RPL7P23,ribosomal protein L7 pseudogene 23
+ENSG00000137970,RPL7P9,ribosomal protein L7 pseudogene 9
+ENSG00000229119,RPLP0P9,ribosomal protein lateral stalk subunit P0 pseudogene 9
+ENSG00000252350,RPPH1-3P,"ribonuclease P RNA component H1, 3 pseudogene"
+ENSG00000270800,RPS10-NUDT3,RPS10-NUDT3 readthrough
+ENSG00000217716,RPS10P3,ribosomal protein S10 pseudogene 3
+ENSG00000240724,RPS12P15,ribosomal protein S12 pseudogene 15
+ENSG00000226216,RPS12P5,ribosomal protein S12 pseudogene 5
+ENSG00000228929,RPS13P2,ribosomal protein S13 pseudogene 2
+ENSG00000225405,RPS15AP17,ribosomal protein S15a pseudogene 17
+ENSG00000233762,RPS15P4,ribosomal protein S15 pseudogene 4
+ENSG00000230629,RPS23P8,ribosomal protein S23 pseudogene 8
+ENSG00000227008,RPS24P19,ribosomal protein S24 pseudogene 19
+ENSG00000196933,RPS26P11,ribosomal protein S26 pseudogene 11
+ENSG00000235459,RPS26P31,ribosomal protein S26 pseudogene 31
+ENSG00000225071,RPS26P58,ribosomal protein S26 pseudogene 58
+ENSG00000212994,RPS26P6,ribosomal protein S26 pseudogene 6
+ENSG00000224631,RPS27AP16,RPS27A pseudogene 16
+ENSG00000227097,RPS28P7,ribosomal protein S28 pseudogene 7
+ENSG00000244253,RPS29P24,ribosomal protein S29 pseudogene 24
+ENSG00000189343,RPS2P46,ribosomal protein S2 pseudogene 46
+ENSG00000240342,RPS2P5,ribosomal protein S2 pseudogene 5
+ENSG00000216866,RPS2P55,ribosomal protein S2 pseudogene 55
+ENSG00000214784,RPS3AP21,RPS3A pseudogene 21
+ENSG00000234797,RPS3AP6,RPS3A pseudogene 6
+ENSG00000072133,RPS6KA6,ribosomal protein S6 kinase A6
+ENSG00000263266,RPS7P1,ribosomal protein S7 pseudogene 1
+ENSG00000230384,RPSAP25,ribosomal protein SA pseudogene 25
+ENSG00000234618,RPSAP9,ribosomal protein SA pseudogene 9
+ENSG00000166592,RRAD,"RRAD, Ras related glycolysis inhibitor and calcium channel regulator"
+ENSG00000125844,RRBP1,ribosome binding protein 1
+ENSG00000167325,RRM1,ribonucleotide reductase catalytic subunit M1
+ENSG00000171848,RRM2,ribonucleotide reductase regulatory subunit M2
+ENSG00000052749,RRP12,ribosomal RNA processing 12 homolog
+ENSG00000263307,RSL1D1-DT,RSL1D1 divergent transcript
+ENSG00000100218,RSPH14,radial spoke head 14 homolog
+ENSG00000146374,RSPO3,R-spondin 3
+ENSG00000182010,RTKN2,rhotekin 2
+ENSG00000139970,RTN1,reticulon 1
+ENSG00000102445,RUBCNL,rubicon like autophagy enhancer
+ENSG00000159216,RUNX1,RUNX family transcription factor 1
+ENSG00000124813,RUNX2,RUNX family transcription factor 2
+ENSG00000198626,RYR2,ryanodine receptor 2
+ENSG00000163221,S100A12,S100 calcium binding protein A12
+ENSG00000196754,S100A2,S100 calcium binding protein A2
+ENSG00000188015,S100A3,S100 calcium binding protein A3
+ENSG00000143546,S100A8,S100 calcium binding protein A8
+ENSG00000163220,S100A9,S100 calcium binding protein A9
+ENSG00000160307,S100B,S100 calcium binding protein B
+ENSG00000171643,S100Z,S100 calcium binding protein Z
+ENSG00000173432,SAA1,serum amyloid A1
+ENSG00000168061,SAC3D1,SAC3 domain containing 1
+ENSG00000177570,SAMD12,sterile alpha motif domain containing 12
+ENSG00000020577,SAMD4A,sterile alpha motif domain containing 4A
+ENSG00000187033,SAMD7,sterile alpha motif domain containing 7
+ENSG00000111961,SASH1,SAM and SH3 domain containing 1
+ENSG00000133812,SBF2,SET binding factor 2
+ENSG00000214279,SCART1,scavenger receptor family member expressed on T cells 1
+ENSG00000184178,SCFD2,sec1 family domain containing 2
+ENSG00000171951,SCG2,secretogranin II
+ENSG00000241818,SCG5-AS1,SCG5 antisense RNA 1
+ENSG00000149021,SCGB1A1,secretoglobin family 1A member 1
+ENSG00000168515,SCGB1D1,secretoglobin family 1D member 1
+ENSG00000205209,SCGB2B2,secretoglobin family 2B member 2
+ENSG00000161055,SCGB3A1,secretoglobin family 3A member 1
+ENSG00000164265,SCGB3A2,secretoglobin family 3A member 2
+ENSG00000281131,SCHLAP1,SWI/SNF complex antagonist associated with prostate cancer 1
+ENSG00000161929,SCIMP,SLP adaptor and CSK interacting membrane protein
+ENSG00000010803,SCMH1,Scm polycomb group protein homolog 1
+ENSG00000271105,SCML2P2,SCML2 pseudogene 2
+ENSG00000136531,SCN2A,sodium voltage-gated channel alpha subunit 2
+ENSG00000153253,SCN3A,sodium voltage-gated channel alpha subunit 3
+ENSG00000136546,SCN7A,sodium voltage-gated channel alpha subunit 7
+ENSG00000168447,SCNN1B,sodium channel epithelial 1 subunit beta
+ENSG00000260428,SCX,scleraxis bHLH transcription factor
+ENSG00000115884,SDC1,syndecan 1
+ENSG00000169439,SDC2,syndecan 2
+ENSG00000128228,SDF2L1,stromal cell derived factor 2 like 1
+ENSG00000146555,SDK1,sidekick cell adhesion molecule 1
+ENSG00000135094,SDS,serine dehydratase
+ENSG00000166562,SEC11C,"SEC11 homolog C, signal peptidase complex subunit"
+ENSG00000214491,SEC14L6,SEC14 like lipid binding 6
+ENSG00000091490,SEL1L3,SEL1L family member 3
+ENSG00000007908,SELE,selectin E
+ENSG00000198832,SELENOM,selenoprotein M
+ENSG00000131871,SELENOS,selenoprotein S
+ENSG00000188404,SELL,selectin L
+ENSG00000196189,SEMA4A,semaphorin 4A
+ENSG00000277957,SENP3-EIF4A1,SENP3-EIF4A1 readthrough (NMD candidate)
+ENSG00000275562,SEPTIN7P12,septin 7 pseudogene 12
+ENSG00000263718,SEPTIN9-DT,SEPTIN9 divergent transcript
+ENSG00000164300,SERINC5,serine incorporator 5
+ENSG00000196136,SERPINA3,serpin family A member 3
+ENSG00000170054,SERPINA9,serpin family A member 9
+ENSG00000057149,SERPINB3,serpin family B member 3
+ENSG00000206073,SERPINB4,serpin family B member 4
+ENSG00000106366,SERPINE1,serpin family E member 1
+ENSG00000149131,SERPING1,serpin family G member 1
+ENSG00000149257,SERPINH1,serpin family H member 1
+ENSG00000080546,SESN1,sestrin 1
+ENSG00000187231,SESTD1,SEC14 and spectrin domain containing 1
+ENSG00000152217,SETBP1,SET binding protein 1
+ENSG00000266648,SETP3,SET pseudogene 3
+ENSG00000163935,SFMBT1,Scm like with four mbt domains 1
+ENSG00000198879,SFMBT2,Scm like with four mbt domains 2
+ENSG00000122852,SFTPA1,surfactant protein A1
+ENSG00000185303,SFTPA2,surfactant protein A2
+ENSG00000168878,SFTPB,surfactant protein B
+ENSG00000168484,SFTPC,surfactant protein C
+ENSG00000170624,SGCD,sarcoglycan delta
+ENSG00000118515,SGK1,serum/glucocorticoid regulated kinase 1
+ENSG00000129810,SGO1,shugoshin 1
+ENSG00000231304,SGO1-AS1,SGO1 antisense RNA 1
+ENSG00000163535,SGO2,shugoshin 2
+ENSG00000126821,SGPP1,sphingosine-1-phosphate phosphatase 1
+ENSG00000163082,SGPP2,sphingosine-1-phosphate phosphatase 2
+ENSG00000160999,SH2B2,SH2B adaptor protein 2
+ENSG00000174705,SH3PXD2B,SH3 and PX domains 2B
+ENSG00000171241,SHCBP1,SHC binding and spindle associated 1
+ENSG00000182199,SHMT2,serine hydroxymethyltransferase 2
+ENSG00000197046,SIGLEC15,sialic acid binding Ig like lectin 15
+ENSG00000170145,SIK2,salt inducible kinase 2
+ENSG00000160584,SIK3,SIK family kinase 3
+ENSG00000197555,SIPA1L1,signal induced proliferation associated 1 like 1
+ENSG00000105738,SIPA1L3,signal induced proliferation associated 1 like 3
+ENSG00000157933,SKI,SKI proto-oncogene
+ENSG00000163950,SLBP,stem-loop histone mRNA binding protein
+ENSG00000100652,SLC10A1,solute carrier family 10 member 1
+ENSG00000018280,SLC11A1,solute carrier family 11 member 1
+ENSG00000155380,SLC16A1,solute carrier family 16 member 1
+ENSG00000112394,SLC16A10,solute carrier family 16 member 10
+ENSG00000135917,SLC19A3,solute carrier family 19 member 3
+ENSG00000079215,SLC1A3,solute carrier family 1 member 3
+ENSG00000140090,SLC24A4,solute carrier family 24 member 4
+ENSG00000005022,SLC25A5,solute carrier family 25 member 5
+ENSG00000167114,SLC27A4,solute carrier family 27 member 4
+ENSG00000142583,SLC2A5,solute carrier family 2 member 5
+ENSG00000115194,SLC30A3,solute carrier family 30 member 3
+ENSG00000157765,SLC34A2,solute carrier family 34 member 2
+ENSG00000196376,SLC35F1,solute carrier family 35 member F1
+ENSG00000169507,SLC38A11,solute carrier family 38 member 11
+ENSG00000257261,SLC38A4-AS1,SLC38A4 antisense RNA 1
+ENSG00000133195,SLC39A11,solute carrier family 39 member 11
+ENSG00000070214,SLC44A1,solute carrier family 44 member 1
+ENSG00000138463,SLC49A4,solute carrier family 49 member 4
+ENSG00000242082,SLC5A4-AS1,SLC5A4 antisense RNA 1
+ENSG00000165970,SLC6A5,solute carrier family 6 member 5
+ENSG00000130876,SLC7A10,solute carrier family 7 member 10
+ENSG00000155465,SLC7A7,solute carrier family 7 member 7
+ENSG00000183023,SLC8A1,solute carrier family 8 member A1
+ENSG00000227028,SLC8A1-AS1,SLC8A1 antisense RNA 1
+ENSG00000181804,SLC9A9,solute carrier family 9 member A9
+ENSG00000137571,SLCO5A1,solute carrier organic anion transporter family member 5A1
+ENSG00000145147,SLIT2,slit guidance ligand 2
+ENSG00000170290,SLN,sarcolipin
+ENSG00000124107,SLPI,secretory leukocyte peptidase inhibitor
+ENSG00000250582,SMAD1-AS2,SMAD1 antisense RNA 2
+ENSG00000136824,SMC2,structural maintenance of chromosomes 2
+ENSG00000113810,SMC4,structural maintenance of chromosomes 4
+ENSG00000237296,SMG1P1,SMG1 pseudogene 1
+ENSG00000205534,SMG1P2,SMG1 pseudogene 2
+ENSG00000180747,SMG1P3,SMG1 pseudogene 3
+ENSG00000185710,SMG1P4,SMG1 pseudogene 4
+ENSG00000163683,SMIM14,small integral membrane protein 14
+ENSG00000198732,SMOC1,SPARC related modular calcium binding 1
+ENSG00000185420,SMYD3,SET and MYND domain containing 3
+ENSG00000226876,SMYD3-AS1,SMYD3 antisense RNA 1
+ENSG00000227906,SNAP25-AS1,SNAP25 antisense RNA 1
+ENSG00000162804,SNED1,"sushi, nidogen and EGF like domains 1"
+ENSG00000266402,SNHG25,small nucleolar RNA host gene 25
+ENSG00000175061,SNHG29,small nucleolar RNA host gene 29
+ENSG00000242125,SNHG3,small nucleolar RNA host gene 3
+ENSG00000229267,SNHG31,small nucleolar RNA host gene 31
+ENSG00000203875,SNHG5,small nucleolar RNA host gene 5
+ENSG00000245910,SNHG6,small nucleolar RNA host gene 6
+ENSG00000212232,SNORD17,"small nucleolar RNA, C/D box 17"
+ENSG00000264940,SNORD3C,"small nucleolar RNA, C/D box 3C"
+ENSG00000281000,SNORD3D,"small nucleolar RNA, C/D box 3D"
+ENSG00000200785,SNORD8,"small nucleolar RNA, C/D box 8"
+ENSG00000161981,SNRNP25,small nuclear ribonucleoprotein U11/U12 subunit 25
+ENSG00000172164,SNTB1,syntrophin beta 1
+ENSG00000172554,SNTG2,syntrophin gamma 2
+ENSG00000109762,SNX25,sorting nexin 25
+ENSG00000048471,SNX29,sorting nexin 29
+ENSG00000174226,SNX31,sorting nexin 31
+ENSG00000106266,SNX8,sorting nexin 8
+ENSG00000130340,SNX9,sorting nexin 9
+ENSG00000240350,SOCAR,serous ovarian cancer associated RNA
+ENSG00000184557,SOCS3,suppressor of cytokine signaling 3
+ENSG00000233110,SORBS2-AS1,SORBS2 antisense RNA 1
+ENSG00000259479,SORD2P,"sorbitol dehydrogenase 2, pseudogene"
+ENSG00000176887,SOX11,SRY-box transcription factor 11
+ENSG00000203883,SOX18,SRY-box transcription factor 18
+ENSG00000124766,SOX4,SRY-box transcription factor 4
+ENSG00000134532,SOX5,SRY-box transcription factor 5
+ENSG00000171056,SOX7,SRY-box transcription factor 7
+ENSG00000141316,SPACA3,sperm acrosome associated 3
+ENSG00000061656,SPAG4,sperm associated antigen 4
+ENSG00000076382,SPAG5,sperm associated antigen 5
+ENSG00000152583,SPARCL1,SPARC like 1
+ENSG00000149634,SPATA25,spermatogenesis associated 25
+ENSG00000164500,SPMIP7,sperm microtubule inner protein 7
+ENSG00000145375,AFG2A,AAA ATPase AFG2A
+ENSG00000123352,SPATS2,spermatogenesis associated serine rich 2
+ENSG00000161888,SPC24,SPC24 component of NDC80 kinetochore complex
+ENSG00000152253,SPC25,SPC25 component of NDC80 kinetochore complex
+ENSG00000129128,SPCS3,signal peptidase complex subunit 3
+ENSG00000066336,SPI1,Spi-1 proto-oncogene
+ENSG00000269404,SPIB,Spi-B transcription factor
+ENSG00000164808,SPIDR,scaffold protein involved in DNA repair
+ENSG00000128040,SPINK2,serine peptidase inhibitor Kazal type 2
+ENSG00000229453,SPINK8,serine peptidase inhibitor Kazal type 8 (putative)
+ENSG00000228043,SPOPL-DT,SPOPL divergent transcript
+ENSG00000118785,SPP1,secreted phosphoprotein 1
+ENSG00000198369,SPRED2,sprouty related EVH1 domain containing 2
+ENSG00000241794,SPRR2A,small proline rich protein 2A
+ENSG00000203785,SPRR2E,small proline rich protein 2E
+ENSG00000164056,SPRY1,sprouty RTK signaling antagonist 1
+ENSG00000196542,SPTSSB,serine palmitoyltransferase small subunit B
+ENSG00000196935,SRGAP1,SLIT-ROBO Rho GTPase activating protein 1
+ENSG00000266028,SRGAP2,SLIT-ROBO Rho GTPase activating protein 2
+ENSG00000196369,SRGAP2B,SLIT-ROBO Rho GTPase activating protein 2B
+ENSG00000171943,SRGAP2C,SLIT-ROBO Rho GTPase activating protein 2C
+ENSG00000270872,SRGAP2D,SLIT-ROBO Rho GTPase activating protein 2D (pseudogene)
+ENSG00000116649,SRM,spermidine synthase
+ENSG00000230832,SSBL4P,"small RNA binding exonuclease protection factor La like 4, pseudogene"
+ENSG00000145687,SSBP2,single stranded DNA binding protein 2
+ENSG00000123096,SSPN,sarcospan
+ENSG00000114850,SSR3,signal sequence receptor subunit 3
+ENSG00000180879,SSR4,signal sequence receptor subunit 4
+ENSG00000180616,SSTR2,somatostatin receptor 2
+ENSG00000225198,SSX13P,"SSX family member 13, pseudogene"
+ENSG00000064225,ST3GAL6,"ST3 beta-galactoside alpha-2,3-sialyltransferase 6"
+ENSG00000073849,ST6GAL1,"ST6 beta-galactoside alpha-2,6-sialyltransferase 1"
+ENSG00000184005,ST6GALNAC3,"ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 3"
+ENSG00000117069,ST6GALNAC5,"ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 5"
+ENSG00000004866,ST7,suppression of tumorigenicity 7
+ENSG00000111728,ST8SIA1,"ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 1"
+ENSG00000144681,STAC,SH3 and cysteine rich domain
+ENSG00000066923,STAG3,STAG3 cohesin complex component
+ENSG00000035720,STAP1,signal transducing adaptor family member 1
+ENSG00000133121,STARD13,StAR related lipid transfer domain containing 13
+ENSG00000105889,STEAP1B,STEAP family member 1B
+ENSG00000198648,STK39,serine/threonine kinase 39
+ENSG00000117632,STMN1,stathmin 1
+ENSG00000165209,STRBP,spermatid perinuclear RNA binding protein
+ENSG00000166900,STX3,syntaxin 3
+ENSG00000113387,SUB1,SUB1 regulator of transcription
+ENSG00000261612,SUB1P3,SUB1 pseudogene 3
+ENSG00000175600,SUGCT,succinyl-CoA:glutarate-CoA transferase
+ENSG00000203446,SUGCT-AS1,SUGCT antisense RNA 1
+ENSG00000226823,SUGT1P1,SUGT1 pseudogene 1
+ENSG00000196284,SUPT3H,"SPT3 homolog, SAGA and STAGA complex component"
+ENSG00000197321,SVIL,supervillin
+ENSG00000133789,SWAP70,switching B cell complex subunit SWAP70
+ENSG00000165025,SYK,spleen associated tyrosine kinase
+ENSG00000157152,SYN2,synapsin II
+ENSG00000185666,SYN3,synapsin III
+ENSG00000108639,SYNGR2,synaptogyrin 2
+ENSG00000067715,SYT1,synaptotagmin 1
+ENSG00000164674,SYTL3,synaptotagmin like 3
+ENSG00000162298,SYVN1,synoviolin 1
+ENSG00000006128,TAC1,tachykinin precursor 1
+ENSG00000013810,TACC3,transforming acidic coiled-coil containing protein 3
+ENSG00000184292,TACSTD2,tumor associated calcium signal transducer 2
+ENSG00000141384,TAF4B,TATA-box binding protein associated factor 4b
+ENSG00000183662,TAFA1,TAFA chemokine like family member 1
+ENSG00000271913,TAGAP-AS1,TAGAP antisense RNA 1
+ENSG00000149591,TAGLN,transgelin
+ENSG00000161835,TAMALIN,trafficking regulator and scaffold protein tamalin
+ENSG00000170921,TANC2,"tetratricopeptide repeat, ankyrin repeat and coiled-coil containing 2"
+ENSG00000224467,TANK-AS1,TANK antisense RNA 1
+ENSG00000186136,TAS2R42,taste 2 receptor member 42
+ENSG00000120280,TASL,TLR adaptor interacting with endolysosomal SLC15A4
+ENSG00000136111,TBC1D4,TBC1 domain family member 4
+ENSG00000109436,TBC1D9,TBC1 domain family member 9
+ENSG00000154114,TBCEL,tubulin folding cofactor E like
+ENSG00000101849,TBL1X,transducin beta like 1 X-linked
+ENSG00000164532,TBX20,T-box transcription factor 20
+ENSG00000059377,TBXAS1,thromboxane A synthase 1
+ENSG00000196628,TCF4,transcription factor 4
+ENSG00000148737,TCF7L2,transcription factor 7 like 2
+ENSG00000159450,TCHH,trichohyalin
+ENSG00000100721,TCL1A,TCL1 family AKT coactivator A
+ENSG00000213231,TCL1B,TCL1 family AKT coactivator B
+ENSG00000134827,TCN1,transcobalamin 1
+ENSG00000253978,TENM2-AS1,TENM2 antisense RNA 2
+ENSG00000121274,TENT4B,terminal nucleotidyltransferase 4B
+ENSG00000121101,TEX14,"testis expressed 14, intercellular bridge forming factor"
+ENSG00000105967,TFEC,transcription factor EC
+ENSG00000160180,TFF3,trefoil factor 3
+ENSG00000072274,TFRC,transferrin receptor
+ENSG00000042832,TG,thyroglobulin
+ENSG00000092969,TGFB2,transforming growth factor beta 2
+ENSG00000069702,TGFBR3,transforming growth factor beta receptor 3
+ENSG00000115970,THADA,THADA armadillo repeat containing
+ENSG00000173451,THAP2,THAP domain containing 2
+ENSG00000178726,THBD,thrombomodulin
+ENSG00000137801,THBS1,thrombospondin 1
+ENSG00000249825,THBS4-AS1,THBS4 antisense RNA 1
+ENSG00000172673,THEMIS,thymocyte selection associated
+ENSG00000151090,THRB,thyroid hormone receptor beta
+ENSG00000187720,THSD4,thrombospondin type 1 domain containing 4
+ENSG00000156299,TIAM1,TIAM Rac1 associated GEF 1
+ENSG00000146426,TIAM2,TIAM Rac1 associated GEF 2
+ENSG00000145850,TIMD4,T cell immunoglobulin and mucin domain containing 4
+ENSG00000102265,TIMP1,TIMP metallopeptidase inhibitor 1
+ENSG00000100234,TIMP3,TIMP metallopeptidase inhibitor 3
+ENSG00000167900,TK1,thymidine kinase 1
+ENSG00000007350,TKTL1,transketolase like 1
+ENSG00000196781,TLE1,"TLE family member 1, transcriptional corepressor"
+ENSG00000038295,TLL1,tolloid like 1
+ENSG00000169908,TM4SF1,transmembrane 4 L six family member 1
+ENSG00000232467,TMA16P2,translation machinery associated 16 homolog pseudogene 2
+ENSG00000259343,LOC105370921,uncharacterized LOC105370921
+ENSG00000172765,TMCC1,transmembrane and coiled-coil domain family 1
+ENSG00000134291,TMEM106C,transmembrane protein 106C
+ENSG00000144868,TMEM108,transmembrane protein 108
+ENSG00000139173,TMEM117,transmembrane protein 117
+ENSG00000121210,TMEM131L,transmembrane 131 like
+ENSG00000121895,TMEM156,transmembrane protein 156
+ENSG00000152128,TMEM163,transmembrane protein 163
+ENSG00000106565,TMEM176B,transmembrane protein 176B
+ENSG00000261115,TMEM178B,transmembrane protein 178B
+ENSG00000214128,TMEM213,transmembrane protein 213
+ENSG00000172738,TMEM217,transmembrane protein 217
+ENSG00000148483,TMEM236,transmembrane protein 236
+ENSG00000282881,TMEM275,transmembrane protein 275
+ENSG00000165685,TMEM52B,transmembrane protein 52B
+ENSG00000164983,TMEM65,transmembrane protein 65
+ENSG00000164841,TMEM74,transmembrane protein 74
+ENSG00000251179,TMEM92-AS1,TMEM92 antisense RNA 1
+ENSG00000120802,TMPO,thymopoietin
+ENSG00000087128,TMPRSS11E,transmembrane serine protease 11E
+ENSG00000223551,TMSB4XP4,TMSB4X pseudogene 4
+ENSG00000179104,TMTC2,transmembrane O-mannosyltransferase targeting cadherins 2
+ENSG00000185215,TNFAIP2,TNF alpha induced protein 2
+ENSG00000173535,TNFRSF10C,TNF receptor superfamily member 10c
+ENSG00000240505,TNFRSF13B,TNF receptor superfamily member 13B
+ENSG00000159958,TNFRSF13C,TNF receptor superfamily member 13C
+ENSG00000048462,TNFRSF17,TNF receptor superfamily member 17
+ENSG00000186891,TNFRSF18,TNF receptor superfamily member 18
+ENSG00000146072,TNFRSF21,TNF receptor superfamily member 21
+ENSG00000186827,TNFRSF4,TNF receptor superfamily member 4
+ENSG00000049249,TNFRSF9,TNF receptor superfamily member 9
+ENSG00000120659,TNFSF11,TNF superfamily member 11
+ENSG00000181634,TNFSF15,TNF superfamily member 15
+ENSG00000125657,TNFSF9,TNF superfamily member 9
+ENSG00000154310,TNIK,TRAF2 and NCK interacting kinase
+ENSG00000136205,TNS3,tensin 3
+ENSG00000141232,TOB1,"transducer of ERBB2, 1"
+ENSG00000214736,TOMM6,translocase of outer mitochondrial membrane 6
+ENSG00000131747,TOP2A,DNA topoisomerase II alpha
+ENSG00000198846,TOX,thymocyte selection associated high mobility group box
+ENSG00000124191,TOX2,TOX high mobility group box family member 2
+ENSG00000164938,TP53INP1,tumor protein p53 inducible nuclear protein 1
+ENSG00000073282,TP63,tumor protein p63
+ENSG00000076554,TPD52,tumor protein D52
+ENSG00000198467,TPM2,tropomyosin 2
+ENSG00000172236,TPSAB1,tryptase alpha/beta 1
+ENSG00000197253,TPSB2,tryptase beta 2
+ENSG00000169902,TPST1,tyrosylprotein sulfotransferase 1
+ENSG00000088325,TPX2,TPX2 microtubule nucleation factor
+ENSG00000131323,TRAF3,TNF receptor associated factor 3
+ENSG00000076604,TRAF4,TNF receptor associated factor 4
+ENSG00000211865,TRAJ24,T cell receptor alpha joining 24
+ENSG00000248366,TRAJ51,T cell receptor alpha joining 51 (pseudogene)
+ENSG00000182606,TRAK1,trafficking kinesin protein 1
+ENSG00000167632,TRAPPC9,trafficking protein particle complex subunit 9
+ENSG00000255569,TRAV1-1,T cell receptor alpha variable 1-1
+ENSG00000256553,TRAV1-2,T cell receptor alpha variable 1-2
+ENSG00000211784,TRAV10,T cell receptor alpha variable 10
+ENSG00000211785,TRAV12-1,T cell receptor alpha variable 12-1
+ENSG00000211789,TRAV12-2,T cell receptor alpha variable 12-2
+ENSG00000211794,TRAV12-3,T cell receptor alpha variable 12-3
+ENSG00000211788,TRAV13-1,T cell receptor alpha variable 13-1
+ENSG00000211791,TRAV13-2,T cell receptor alpha variable 13-2
+ENSG00000211792,TRAV14DV4,T cell receptor alpha variable 14/delta variable 4
+ENSG00000211796,TRAV16,T cell receptor alpha variable 16
+ENSG00000211797,TRAV17,T cell receptor alpha variable 17
+ENSG00000211799,TRAV19,T cell receptor alpha variable 19
+ENSG00000211776,TRAV2,T cell receptor alpha variable 2
+ENSG00000211800,TRAV20,T cell receptor alpha variable 20
+ENSG00000211801,TRAV21,T cell receptor alpha variable 21
+ENSG00000211802,TRAV22,T cell receptor alpha variable 22
+ENSG00000211803,TRAV23DV6,T cell receptor alpha variable 23/delta variable 6
+ENSG00000211805,TRAV24,T cell receptor alpha variable 24
+ENSG00000211806,TRAV25,T cell receptor alpha variable 25
+ENSG00000211807,TRAV26-1,T cell receptor alpha variable 26-1
+ENSG00000211812,TRAV26-2,T cell receptor alpha variable 26-2
+ENSG00000211809,TRAV27,T cell receptor alpha variable 27
+ENSG00000211810,TRAV29DV5,T cell receptor alpha variable 29/delta variable 5
+ENSG00000211777,TRAV3,T cell receptor alpha variable 3
+ENSG00000259092,TRAV30,T cell receptor alpha variable 30
+ENSG00000211813,TRAV34,T cell receptor alpha variable 34
+ENSG00000211814,TRAV35,T cell receptor alpha variable 35
+ENSG00000211815,TRAV36DV7,T cell receptor alpha variable 36/delta variable 7
+ENSG00000211816,TRAV38-1,T cell receptor alpha variable 38-1
+ENSG00000211817,TRAV38-2DV8,T cell receptor alpha variable 38-2/delta variable 8
+ENSG00000211818,TRAV39,T cell receptor alpha variable 39
+ENSG00000211778,TRAV4,T cell receptor alpha variable 4
+ENSG00000211819,TRAV40,T cell receptor alpha variable 40
+ENSG00000211820,TRAV41,T cell receptor alpha variable 41
+ENSG00000211779,TRAV5,T cell receptor alpha variable 5
+ENSG00000211780,TRAV6,T cell receptor alpha variable 6
+ENSG00000211782,TRAV8-1,T cell receptor alpha variable 8-1
+ENSG00000211786,TRAV8-2,T cell receptor alpha variable 8-2
+ENSG00000211787,TRAV8-3,T cell receptor alpha variable 8-3
+ENSG00000211790,TRAV8-4,T cell receptor alpha variable 8-4
+ENSG00000211795,TRAV8-6,T cell receptor alpha variable 8-6
+ENSG00000211793,TRAV9-2,T cell receptor alpha variable 9-2
+ENSG00000242736,TRBV1,T cell receptor beta variable 1 (pseudogene)
+ENSG00000211717,TRBV10-1,T cell receptor beta variable 10-1
+ENSG00000229769,TRBV10-2,T cell receptor beta variable 10-2
+ENSG00000211720,TRBV11-1,T cell receptor beta variable 11-1
+ENSG00000241657,TRBV11-2,T cell receptor beta variable 11-2
+ENSG00000276597,TRBV11-3,T cell receptor beta variable 11-3
+ENSG00000244661,TRBV12-1,T cell receptor beta variable 12-1 (pseudogene)
+ENSG00000211739,TRBV12-2,T cell receptor beta variable 12-2 (pseudogene)
+ENSG00000276405,TRBV13,T cell receptor beta variable 13
+ENSG00000275743,TRBV14,T cell receptor beta variable 14
+ENSG00000211746,TRBV19,T cell receptor beta variable 19
+ENSG00000226660,TRBV2,T cell receptor beta variable 2
+ENSG00000211747,TRBV20-1,T cell receptor beta variable 20-1
+ENSG00000251578,TRBV21-1,T cell receptor beta variable 21-1 (pseudogene)
+ENSG00000211749,TRBV23-1,T cell receptor beta variable 23-1 (non-functional)
+ENSG00000211750,TRBV24-1,T cell receptor beta variable 24-1
+ENSG00000211752,TRBV27,T cell receptor beta variable 27
+ENSG00000232869,TRBV29-1,T cell receptor beta variable 29-1
+ENSG00000237702,TRBV3-1,T cell receptor beta variable 3-1
+ENSG00000237254,TRBV30,T cell receptor beta variable 30
+ENSG00000211710,TRBV4-1,T cell receptor beta variable 4-1
+ENSG00000211745,TRBV4-2,T cell receptor beta variable 4-2
+ENSG00000211734,TRBV5-1,T cell receptor beta variable 5-1
+ENSG00000211715,TRBV5-3,T cell receptor beta variable 5-3 (non-functional)
+ENSG00000230099,TRBV5-4,T cell receptor beta variable 5-4
+ENSG00000211725,TRBV5-5,T cell receptor beta variable 5-5
+ENSG00000211728,TRBV5-6,T cell receptor beta variable 5-6
+ENSG00000211731,TRBV5-7,T cell receptor beta variable 5-7 (non-functional)
+ENSG00000211706,TRBV6-1,T cell receptor beta variable 6-1
+ENSG00000283063,TRBV6-3,T cell receptor beta variable 6-3
+ENSG00000211713,TRBV6-4,T cell receptor beta variable 6-4
+ENSG00000211721,TRBV6-5,T cell receptor beta variable 6-5
+ENSG00000211724,TRBV6-6,T cell receptor beta variable 6-6
+ENSG00000253188,TRBV6-7,T cell receptor beta variable 6-7 (non-functional)
+ENSG00000253534,TRBV6-8,T cell receptor beta variable 6-8
+ENSG00000211714,TRBV7-3,T cell receptor beta variable 7-3
+ENSG00000253409,TRBV7-4,T cell receptor beta variable 7-4
+ENSG00000211727,TRBV7-6,T cell receptor beta variable 7-6
+ENSG00000253291,TRBV7-7,T cell receptor beta variable 7-7
+ENSG00000211716,TRBV9,T cell receptor beta variable 9
+ENSG00000211829,TRDC,T cell receptor delta constant
+ENSG00000211825,TRDJ1,T cell receptor delta joining 1
+ENSG00000211804,TRDV1,T cell receptor delta variable 1
+ENSG00000211821,TRDV2,T cell receptor delta variable 2
+ENSG00000256590,TRDV3,T cell receptor delta variable 3
+ENSG00000124731,TREM1,triggering receptor expressed on myeloid cells 1
+ENSG00000095970,TREM2,triggering receptor expressed on myeloid cells 2
+ENSG00000124496,TRERF1,transcriptional regulating factor 1
+ENSG00000227191,TRGC2,T cell receptor gamma constant 2
+ENSG00000211701,TRGV1,T cell receptor gamma variable 1 (non-functional)
+ENSG00000211694,TRGV10,T cell receptor gamma variable 10 (non-functional)
+ENSG00000211693,TRGV11,T cell receptor gamma variable 11 (non-functional)
+ENSG00000233306,TRGV2,T cell receptor gamma variable 2
+ENSG00000211699,TRGV3,T cell receptor gamma variable 3
+ENSG00000211698,TRGV4,T cell receptor gamma variable 4
+ENSG00000211697,TRGV5,T cell receptor gamma variable 5
+ENSG00000249978,TRGV7,T cell receptor gamma variable 7 (pseudogene)
+ENSG00000211696,TRGV8,T cell receptor gamma variable 8
+ENSG00000211695,TRGV9,T cell receptor gamma variable 9
+ENSG00000072657,TRHDE,thyrotropin releasing hormone degrading enzyme
+ENSG00000173334,TRIB1,tribbles pseudokinase 1
+ENSG00000038382,TRIO,trio Rho guanine nucleotide exchange factor
+ENSG00000135451,TROAP,trophinin associated protein
+ENSG00000130529,TRPM4,transient receptor potential cation channel subfamily M member 4
+ENSG00000104447,TRPS1,transcriptional repressor GATA binding 1
+ENSG00000102804,TSC22D1,TSC22 domain family member 1
+ENSG00000182463,TSHZ2,teashirt zinc finger homeobox 2
+ENSG00000011105,TSPAN9,tetraspanin 9
+ENSG00000100154,TTC28,tetratricopeptide repeat domain 28
+ENSG00000214198,TTC41P,"tetratricopeptide repeat domain 41, pseudogene"
+ENSG00000112742,TTK,TTK protein kinase
+ENSG00000137941,TTLL7,tubulin tyrosine ligase like 7
+ENSG00000155657,TTN,titin
+ENSG00000118271,TTR,transthyretin
+ENSG00000176728,TTTY14,"testis expressed transcript, Y-linked 14"
+ENSG00000226906,TTTY4,"testis expressed transcript, Y-linked 4"
+ENSG00000123416,TUBA1B,tubulin alpha 1b
+ENSG00000167553,TUBA1C,tubulin alpha 1c
+ENSG00000198033,TUBA3C,tubulin alpha 3c
+ENSG00000075886,TUBA3D,tubulin alpha 3d
+ENSG00000196230,TUBB,tubulin beta class I
+ENSG00000137285,TUBB2B,tubulin beta 2B class IIb
+ENSG00000258947,TUBB3,tubulin beta 3 class III
+ENSG00000188229,TUBB4B,tubulin beta 4B class IVb
+ENSG00000104804,TULP2,TUB like protein 2
+ENSG00000122691,TWIST1,twist family bHLH transcription factor 1
+ENSG00000074966,TXK,TXK tyrosine kinase
+ENSG00000136810,TXN,thioredoxin
+ENSG00000153066,TXNDC11,thioredoxin domain containing 11
+ENSG00000239264,TXNDC5,thioredoxin domain containing 5
+ENSG00000198431,TXNRD1,thioredoxin reductase 1
+ENSG00000176890,TYMS,thymidylate synthetase
+ENSG00000160201,U2AF1,U2 small nuclear RNA auxiliary factor 1
+ENSG00000117143,UAP1,UDP-N-acetylglucosamine pyrophosphorylase 1
+ENSG00000154127,UBASH3B,ubiquitin associated and SH3 domain containing B
+ENSG00000263563,UBBP4,ubiquitin B pseudogene 4
+ENSG00000175063,UBE2C,ubiquitin conjugating enzyme E2 C
+ENSG00000182247,UBE2E2,ubiquitin conjugating enzyme E2 E2
+ENSG00000186591,UBE2H,ubiquitin conjugating enzyme E2 H
+ENSG00000198833,UBE2J1,ubiquitin conjugating enzyme E2 J1
+ENSG00000237550,NOT_FOUND,N/A
+ENSG00000108106,UBE2S,ubiquitin conjugating enzyme E2 S
+ENSG00000077152,UBE2T,ubiquitin conjugating enzyme E2 T
+ENSG00000154277,UCHL1,ubiquitin C-terminal hydrolase L1
+ENSG00000250919,UGT2B26P,"UDP glucuronosyltransferase family 2 member B26, pseudogene"
+ENSG00000135226,UGT2B28,UDP glucuronosyltransferase family 2 member B28
+ENSG00000276043,UHRF1,ubiquitin like with PHD and ring finger domains 1
+ENSG00000007001,UPP2,uridine phosphorylase 2
+ENSG00000055483,USP36,ubiquitin specific peptidase 36
+ENSG00000148429,USP6NL,USP6 N-terminal like
+ENSG00000226340,USP8P2,USP8 pseudogene 2
+ENSG00000111962,UST,uronyl 2-sulfotransferase
+ENSG00000134215,VAV3,vav guanine nucleotide exchange factor 3
+ENSG00000162692,VCAM1,vascular cell adhesion molecule 1
+ENSG00000038427,VCAN,versican
+ENSG00000213262,VDAC2P3,VDAC2 pseudogene 3
+ENSG00000026025,VIM,vimentin
+ENSG00000169575,VPREB1,V-set pre-B cell surrogate light chain 1
+ENSG00000128218,VPREB3,V-set pre-B cell surrogate light chain 3
+ENSG00000155659,VSIG4,V-set and immunoglobulin domain containing 4
+ENSG00000202111,VTRNA1-2,vault RNA 1-2
+ENSG00000202515,VTRNA1-3,vault RNA 1-3
+ENSG00000110799,VWF,von Willebrand factor
+ENSG00000237499,WAKMAR2,wound and keratinocyte migration associated lncRNA 2
+ENSG00000140105,WARS1,tryptophanyl-tRNA synthetase 1
+ENSG00000128815,WDFY4,WDFY family member 4
+ENSG00000143951,WDPCP,WD repeat containing planar cell polarity effector
+ENSG00000133316,WDR74,WD repeat domain 74
+ENSG00000171804,WDR87,WD repeat domain 87
+ENSG00000224311,WDTC1-DT,WDTC1 divergent transcript
+ENSG00000101443,WFDC2,WAP four-disulfide core domain 2
+ENSG00000261040,WFDC21P,"WAP four-disulfide core domain 21, pseudogene"
+ENSG00000173714,WFIKKN2,"WAP, follistatin/kazal, immunoglobulin, kunitz and netrin domain containing 2"
+ENSG00000122574,WIPF3,WAS/WASL interacting protein family member 3
+ENSG00000111186,WNT5B,Wnt family member 5B
+ENSG00000183242,WT1-AS,WT1 antisense RNA
+ENSG00000186153,WWOX,WW domain containing oxidoreductase
+ENSG00000241743,XACT,X active specific transcript
+ENSG00000100219,XBP1,X-box binding protein 1
+ENSG00000143184,XCL1,X-C motif chemokine ligand 1
+ENSG00000143185,XCL2,X-C motif chemokine ligand 2
+ENSG00000168334,XIRP1,xin actin binding repeat containing 1
+ENSG00000206579,XKR4,XK related 4
+ENSG00000171044,XKR6,XK related 6
+ENSG00000103489,XYLT1,xylosyltransferase 1
+ENSG00000224861,YBX1P1,Y-box binding protein 1 pseudogene 1
+ENSG00000060138,YBX3,Y-box binding protein 3
+ENSG00000176105,YES1,"YES proto-oncogene 1, Src family tyrosine kinase"
+ENSG00000177494,ZBED2,zinc finger BED-type containing 2
+ENSG00000250802,ZBED3-AS1,ZBED3 antisense RNA 1
+ENSG00000109906,ZBTB16,zinc finger and BTB domain containing 16
+ENSG00000181722,ZBTB20,zinc finger and BTB domain containing 20
+ENSG00000011590,ZBTB32,zinc finger and BTB domain containing 32
+ENSG00000174460,ZCCHC12,zinc finger CCHC-type containing 12
+ENSG00000206559,ZCWPW2,zinc finger CW-type and PWWP domain containing 2
+ENSG00000175048,ZDHHC14,zDHHC palmitoyltransferase 14
+ENSG00000148516,ZEB1,zinc finger E-box binding homeobox 1
+ENSG00000178381,ZFAND2A,zinc finger AN1-type containing 2A
+ENSG00000178764,ZHX2,zinc fingers and homeoboxes 2
+ENSG00000165061,ZMAT4,zinc finger matrin-type 4
+ENSG00000130844,ZNF331,zinc finger protein 331
+ENSG00000225192,ZNF33BP1,zinc finger protein 33B pseudogene 1
+ENSG00000178175,ZNF366,zinc finger protein 366
+ENSG00000144331,ZNF385B,zinc finger protein 385B
+ENSG00000151789,ZNF385D,zinc finger protein 385D
+ENSG00000215421,ZNF407,zinc finger protein 407
+ENSG00000165655,ZNF503,zinc finger protein 503
+ENSG00000171817,ZNF540,zinc finger protein 540
+ENSG00000168916,ZNF608,zinc finger protein 608
+ENSG00000180357,ZNF609,zinc finger protein 609
+ENSG00000176083,ZNF683,zinc finger protein 683
+ENSG00000164684,ZNF704,zinc finger protein 704
+ENSG00000170396,ZNF804A,zinc finger protein 804A
+ENSG00000267343,ZNF833P,"zinc finger protein 833, pseudogene"
+ENSG00000186187,ZNRF1,zinc and ring finger 1
+ENSG00000180233,ZNRF2,zinc and ring finger 2
+ENSG00000132003,ZSWIM4,zinc finger SWIM-type containing 4
+ENSG00000130449,ZSWIM6,zinc finger SWIM-type containing 6
+ENSG00000122952,ZWINT,ZW10 interacting kinetochore protein
+ENSG00000135679,MDM2,MDM2 proto-oncogene
+ENSG00000159167,STC1,stanniocalcin 1
+ENSG00000204381,LAYN,layilin

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments / caches
+.cache/
+.envs/
+.tmp/
+
+# Data, weights, run outputs (large; downloaded or regenerated)
+data/
+models/
+UCE/
+figures/
+logs/
+wandb/
+scib_benchmark_results*.csv
+
+# Binary artifacts, wherever they appear
+*.h5ad
+*.pt
+*.torch
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.parquet
+*.rdata
+*.RData
+*.rds
+
+# Cluster job scripts and their stdout/stderr (local only)
+jobs/
+*.out
+*.err
+
+# Local working notes
+docs/superpowers/
+responses/
+
+# Submitted paper source (kept locally, not published)
+paper.tex
